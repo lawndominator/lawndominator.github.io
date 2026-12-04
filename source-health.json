@@ -1,36 +1,35 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T19:27:27.588187+00:00",
-  "saved_source_limit": 12,
+  "generated_at": "2026-12-04T20:32:03.306825+00:00",
+  "saved_source_limit": 8,
   "totals": {
     "sources": 2761,
     "manual_verified_sources": 706,
-    "included_sources": 1466,
-    "not_included_sources": 687,
+    "included_sources": 1473,
+    "not_included_sources": 680,
     "invalid_sources": 608
   },
   "reason_counts": {
-    "included": 1466,
+    "included": 1473,
     "product_identity_mismatch": 595,
-    "no_extracted_offer": 298,
-    "duplicate retailer product-page offer": 148,
-    "not_checked_saved_source_limit": 100,
+    "no_extracted_offer": 290,
+    "duplicate retailer product-page offer": 147,
+    "not_checked_saved_source_limit": 109,
     "no_price": 27,
-    "price source is not independently quality-verified": 25,
+    "price source is not independently quality-verified": 24,
     "package size is ambiguous for a size-sensitive product": 23,
-    "implausible same-package price outlier": 18,
+    "implausible same-package price outlier": 17,
     "below $10.00 minimum for this category": 14,
     "above $500.00 maximum for this product": 9,
-    "price older than 48 hours": 7,
+    "above $400.00 maximum for this product": 6,
     "non_retail_or_laboratory_product": 6,
-    "above $400.00 maximum for this product": 5,
     "ambiguous product URL shared across catalog products": 5,
     "untrusted_retailer_domain": 5,
     "above $300.00 maximum for this product": 4,
+    "dry formulation package parsed as fluid ounces": 2,
     "insecure_retailer_url": 2,
     "above $200.00 maximum for this product": 1,
     "below $5.00 minimum for this category": 1,
-    "dry formulation package parsed as fluid ounces": 1,
     "offer does not match catalog product/formulation": 1
   },
   "products": [
@@ -408,7 +407,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 157.62,
+          "price": 158.0,
           "offer_url": "https://www.amazon.com/dp/B0051GXXPW?tag=lawndominator-20"
         },
         {
@@ -417,7 +416,7 @@
           "retailer_name": "Sod Solutions",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "price older than 48 hours",
+          "reason": "duplicate retailer product-page offer",
           "price": 164.95,
           "offer_url": "https://sodsolutions.com/shop/weed-control/pre-emergent-weed-control/dimension-2ew"
         },
@@ -586,8 +585,8 @@
           "retailer": "sod-solutions",
           "retailer_name": "Sod Solutions",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 164.95,
           "offer_url": "https://sodsolutions.com/shop/weed-control/pre-emergent-weed-control/dimension-2ew/?utm_source=google&utm_medium=google-shopping&srsltid=AfmBOoqvKvy3TlQDKjao92F5F_Rx7UKFOEgMprxUbovv8MxWrLQ4D7BUD4o"
         },
@@ -832,8 +831,8 @@
           "offer_url": "https://www.ebay.com/itm/336369383441?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AfmBOoofEaYHeZ3-O-w70pokvwDxDvUkjgX26pQpJLdpmfKhXIoByGED-XY"
         }
       ],
-      "included_sources": 18,
-      "not_included_sources": 16,
+      "included_sources": 19,
+      "not_included_sources": 15,
       "invalid_sources": 9
     },
     {
@@ -1670,9 +1669,9 @@
           "retailer_name": "D&L Farm and Home",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "reason": "dry formulation package parsed as fluid ounces",
+          "price": 199.99,
+          "offer_url": "https://shop.dandlfarmandhome.com/products/pendulum-2g-herbicide--2-5-gal-8501.html?srsltid=AfmBOoptAzLhZi1mtUkQyV5jwH1tY4n5WnokxGSpPF9_80Ms2fpXiHJxliM"
         },
         {
           "url": "https://bigirrigation.com/shop-products/turf-care/herbicides/basf-pendulum-aquacap-herbicide-2-5-gal-59049276/?srsltid=AfmBOooahm_qwWLnAUXaaf_3De6Rw-pSNYoQDEPS0wsIzsPVRLXd8sQZ7yE",
@@ -1971,7 +1970,7 @@
           "retailer_name": "Walmart - Home & Garden Supply",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "price older than 48 hours",
+          "reason": "duplicate retailer product-page offer",
           "price": 195.88,
           "offer_url": "https://www.walmart.com/ip/Gallery-75-DF-Herbicide-1-Lb/237857577?wmlspartner=wlpa&selectedSellerId=5972&veh=seo_fpl&cn=google"
         },
@@ -2040,14 +2039,14 @@
           "retailer": "walmart-solutions-pest-lawn",
           "retailer_name": "Walmart - Solutions Pest & Lawn",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 195.88,
           "offer_url": "https://www.walmart.com/ip/Gallery-75-DF-Herbicide-1-Lb/237857577?wmlspartner=wlpa&selectedSellerId=9396&veh=seo_fpl&cn=google"
         }
       ],
-      "included_sources": 19,
-      "not_included_sources": 10,
+      "included_sources": 20,
+      "not_included_sources": 9,
       "invalid_sources": 2
     },
     {
@@ -3364,8 +3363,8 @@
           "retailer": "walmart-lawn-pest-control-supply",
           "retailer_name": "Walmart - Lawn & Pest Control Supply",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 178.0,
           "offer_url": "https://www.walmart.com/ip/Celsius-WG-Postemergence-Herbicide-10-oz-Bottle-by-Envu/606383788?wmlspartner=wlpa&selectedSellerId=101444091&selectedOfferId=1A1F0164AC9F348286E1C76DE9A693F1&conditionGroupCode=1&veh=seo_fpl&cn=google"
         },
@@ -3385,13 +3384,13 @@
           "retailer_name": "Walmart - Solutions Pest & Lawn",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "price older than 48 hours",
+          "reason": "duplicate retailer product-page offer",
           "price": 178.0,
           "offer_url": "https://www.walmart.com/ip/Celsius-WG-Postemergence-Herbicide-10-oz-Bottle-by-Envu/606383788?wmlspartner=wlpa&selectedSellerId=9396&veh=seo_fpl&cn=google"
         }
       ],
-      "included_sources": 28,
-      "not_included_sources": 16,
+      "included_sources": 29,
+      "not_included_sources": 15,
       "invalid_sources": 0
     },
     {
@@ -7428,7 +7427,7 @@
           "retailer_name": "Walmart - Home & Garden Supply",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "price older than 48 hours",
+          "reason": "duplicate retailer product-page offer",
           "price": 389.99,
           "offer_url": "https://www.walmart.com/ip/Revolver-Post-Emergence-Herbicide-For-Grassy-Weeds-32-fl-oz-Bottle-by-Envu/5372923943?wmlspartner=wlpa&selectedSellerId=5972&veh=seo_fpl&cn=google"
         },
@@ -7507,8 +7506,8 @@
           "retailer": "walmart-solutions-pest-lawn",
           "retailer_name": "Walmart - Solutions Pest & Lawn",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 389.99,
           "offer_url": "https://www.walmart.com/ip/Revolver-Post-Emergence-Herbicide-For-Grassy-Weeds-32-fl-oz-Bottle-by-Envu/5372923943?wmlspartner=wlpa&selectedSellerId=9396&veh=seo_fpl&cn=google"
         },
@@ -7683,8 +7682,8 @@
           "offer_url": "https://www.amazon.com/dp/B00EQUN5XO?tag=lawndominator-20"
         }
       ],
-      "included_sources": 22,
-      "not_included_sources": 11,
+      "included_sources": 23,
+      "not_included_sources": 10,
       "invalid_sources": 0
     },
     {
@@ -9998,9 +9997,9 @@
           "retailer_name": "Pestrong",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "price source is not independently quality-verified",
-          "price": 34.95,
-          "offer_url": "https://pestrong.com/product/propiconazole-14-3-fungicide-ppz-pt-qt-1-2-5-gallon"
+          "reason": "no_extracted_offer",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://pestrong.com/product/dorado-fungicide-genric-banner-maxx-ii-ppz-2-gallon",
@@ -11111,7 +11110,7 @@
           "retailer_name": "Walmart - Home & Garden Supply",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "price older than 48 hours",
+          "reason": "duplicate retailer product-page offer",
           "price": 173.58,
           "offer_url": "https://www.walmart.com/ip/Armada-50-WDG-Fungicide-2-lbs-Jug-by-Envu/1390282634?wmlspartner=wlpa&selectedSellerId=5972&veh=seo_fpl&cn=google"
         },
@@ -11210,8 +11209,8 @@
           "retailer": "walmart-solutions-pest-lawn",
           "retailer_name": "Walmart - Solutions Pest & Lawn",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 173.58,
           "offer_url": "https://www.walmart.com/ip/Armada-50-WDG-Fungicide-2-lbs-Jug-by-Envu/1390282634?wmlspartner=wlpa&selectedSellerId=9396&veh=seo_fpl&cn=google"
         },
@@ -11316,8 +11315,8 @@
           "offer_url": "https://www.amazon.com/dp/B082BB3R17?tag=lawndominator-20"
         }
       ],
-      "included_sources": 20,
-      "not_included_sources": 9,
+      "included_sources": 21,
+      "not_included_sources": 8,
       "invalid_sources": 1
     },
     {
@@ -12606,9 +12605,9 @@
           "retailer_name": "Pestrong.com",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
-          "price": 159.95,
-          "offer_url": "https://pestrong.com/product/emerald-fungicide-for-golf-course-0-49-lbs/?srsltid=AfmBOoqo4A2FptL9VsPkCv227BGVbyYAh4L6TEq10mjA0RYvpKWAa_23d_s"
+          "reason": "no_extracted_offer",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://seedbarn.com/products/emerald-fungicide-0-49-lb?currency=USD&country=US&variant=12533628403812&stkn=fe2774b158dd&srsltid=AfmBOoqH7-Rw1ju3r7h0dBFXF7q3al9N9UezFVvGKdwQfOB3Or_ILzKwCiM",
@@ -13008,9 +13007,9 @@
           "retailer_name": "Pestrong",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "implausible same-package price outlier",
-          "price": 195.95,
-          "offer_url": "https://pestrong.com/product/subdue-maxx-superior-fungicide-qt-gal"
+          "reason": "no_extracted_offer",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://seedbarn.com/products/subdue-maxx-turf-fungicide-1-gallon",
@@ -13822,7 +13821,7 @@
           "retailer_name": "Growcycle",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "price older than 48 hours",
+          "reason": "duplicate retailer product-page offer",
           "price": 119.95,
           "offer_url": "https://growcycle.com/lawn-synergy-en/crop-protection/acelepryn-insecticide-liquid-grub-and-armyworm-control?srsltid=AfmBOorlcXh7iOOP0N1pkq3I0eG_IG9UGeTavZQ2MEXIY1WGntYmBQuszaI"
         },
@@ -13831,8 +13830,8 @@
           "retailer": "growcycle",
           "retailer_name": "Growcycle",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 119.95,
           "offer_url": "https://growcycle.com/lawn-synergy-en/crop-protection/acelepryn-insecticide-liquid-grub-and-armyworm-control?srsltid=AfmBOoo2bWaCSZXTbhp98Q7g3ahe1Cy4eWfEtHfd_ibiLNdaMLCVnA09610"
         },
@@ -13907,8 +13906,8 @@
           "offer_url": "https://www.walmart.com/ip/Acelepryn-Insecticide-For-Turf-Lawn-Landscape-Pests-4-fl-oz-Bottle-by-Syngenta/2667143658?wmlspartner=wlpa&selectedSellerId=5972&selectedOfferId=630148BD3E7345D5808867105D2815EA&conditionGroupCode=1&veh=seo_fpl&cn=google"
         }
       ],
-      "included_sources": 10,
-      "not_included_sources": 11,
+      "included_sources": 11,
+      "not_included_sources": 10,
       "invalid_sources": 1
     },
     {
@@ -13933,7 +13932,7 @@
           "retailer_name": "Amazon",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -13963,7 +13962,7 @@
           "retailer_name": "GCI Turf Academy",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -15468,7 +15467,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 45.06,
+          "price": 43.65,
           "offer_url": "https://www.amazon.com/dp/B006GHV9B0?tag=lawndominator-20"
         },
         {
@@ -18256,7 +18255,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 351.53,
+          "price": 355.08,
           "offer_url": "https://www.amazon.com/dp/B005BYRVKW?tag=lawndominator-20"
         }
       ],
@@ -18527,9 +18526,9 @@
           "retailer_name": "eBay",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "reason": "above $400.00 maximum for this product",
+          "price": 688.17,
+          "offer_url": "https://www.ebay.com/itm/336502144793"
         },
         {
           "url": "https://www.domyown.com/bayer-kontos-insecticide-p-21398.html",
@@ -19049,7 +19048,7 @@
           "retailer_name": "Lawn Synergy",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -19089,7 +19088,7 @@
           "retailer_name": "Arbico Organics",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -19099,7 +19098,7 @@
           "retailer_name": "Treehelp",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         }
@@ -19726,7 +19725,7 @@
           "retailer_name": "Target",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -21164,7 +21163,7 @@
           "retailer_name": "Walmart",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -22102,7 +22101,7 @@
           "retailer_name": "Siteone",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -22354,7 +22353,7 @@
           "retailer_name": "Homedepot",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -22960,7 +22959,7 @@
           "retailer_name": "Coredepots",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "price older than 48 hours",
+          "reason": "duplicate retailer product-page offer",
           "price": 40.83,
           "offer_url": "https://coredepots.com/products/lesco-moisture-manager-liquid-surfactant-32-oz-hose-end-spray-bottle"
         },
@@ -22989,8 +22988,8 @@
           "retailer": "coredepots",
           "retailer_name": "Coredepots",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 40.83,
           "offer_url": "https://coredepots.com/products/lesco-moisture-manager-liquid-surfactant-32-oz-hose-end-spray-bottle?variant=50489188712612"
         },
@@ -23065,8 +23064,8 @@
           "offer_url": "/goto?url=CAES3AIBxCJF1zwpVrgU6xkNF_y2IrHa8gZupb-1ZUQ4nCa_zDH1yHk6Ufc_qgukYeb6OrtO3gMAz68DF-wPkjcms8ZCz5cl-6An59zZwx3ZUvpkZ1I7OH-sxhwfom8NDNHw3AABRGuqM77WRCPGBc0aGL1z5XfTLAofB7LlxlSrL0iXoyv6_p91pumPJ7QS2E93fCvbamRUX0a_nb_IbinxNyS_aJNne65rtGZgr3aso4yC7Fp3Qo7LxQ4w2d8673diGoYKxIQV_zrKCtSoU_ZciZ3ZNVSQ5m5kWzlxKgessWp4fs1JpiNdQRb4_FhLm0-yWbP5gNI4jriV8C9Wu2DcOOIEPo3cIUI30OjrskYGWLb2WMsxVR1r1HGVibd36O9DefePuhR5Ir3XqdaBOSbaeRBDH07varCJmEK6Va89xS_U8vmibfLWhzKivW9g4jzJzf_kam-F9d2kVlNFjXg"
         }
       ],
-      "included_sources": 9,
-      "not_included_sources": 3,
+      "included_sources": 10,
+      "not_included_sources": 2,
       "invalid_sources": 0
     },
     {
@@ -28611,7 +28610,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 138.58,
+          "price": 139.42,
           "offer_url": "https://www.amazon.com/dp/B079G3Z2FH?tag=lawndominator-20"
         }
       ],
@@ -28716,7 +28715,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 52.3,
+          "price": 54.19,
           "offer_url": "https://www.amazon.com/dp/B01IRWSIUG?tag=lawndominator-20"
         }
       ],
@@ -29178,7 +29177,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 87.3,
+          "price": 84.63,
           "offer_url": "https://www.amazon.com/dp/B00FNYAFI0?tag=lawndominator-20"
         }
       ],
@@ -29262,7 +29261,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 91.17,
+          "price": 91.27,
           "offer_url": "https://www.amazon.com/dp/B000BX4VHE?tag=lawndominator-20"
         }
       ],
@@ -29556,7 +29555,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 40.04,
+          "price": 41.11,
           "offer_url": "https://www.amazon.com/dp/B001H1LR3A?tag=lawndominator-20"
         }
       ],
@@ -30207,7 +30206,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 53.8,
+          "price": 53.55,
           "offer_url": "https://www.amazon.com/dp/B000I1PKLK?tag=lawndominator-20"
         }
       ],
