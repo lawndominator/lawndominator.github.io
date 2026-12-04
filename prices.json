@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T09:39:28.691877+00:00",
+  "generated_at": "2026-12-04T10:02:32.613920+00:00",
   "product_count": 251,
   "products": [
     {
@@ -299,11 +299,11 @@
           "in_stock": true,
           "title": "Prodiamine 65 Wdg 5lbs Pre-emergent Grass Broadleaf Weeds ( Generic Barricade )",
           "image": "https://m.media-amazon.com/images/I/41YJyZ6Jo5L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:13.515019+00:00",
+          "last_checked": "2026-12-04T09:58:58.352246+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Pendelton",
-          "price_seen_at": "2026-12-04T09:36:13.515062+00:00",
+          "price_seen_at": "2026-12-04T09:58:58.352289+00:00",
           "manual_verified": true,
           "package_quantity": 5.0,
           "package_unit": "lb",
@@ -330,7 +330,7 @@
         "price_read_at": "2026-12-02T09:32:08.953598+00:00",
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:13.515269+00:00",
+      "updated_at": "2026-12-04T09:58:58.352515+00:00",
       "needs_size_review": true
     },
     {
@@ -360,7 +360,8 @@
           "package_unit": "fl oz",
           "package_label": "64 fl oz",
           "price_per_unit": 2.58,
-          "quality_verified": true
+          "excluded": true,
+          "exclude_reason": "price older than 48 hours"
         },
         {
           "retailer": "seedworldusa",
@@ -754,21 +755,21 @@
         {
           "retailer": "amazon",
           "retailer_name": "Amazon",
-          "price": 157.62,
+          "price": 158.0,
           "url": "https://www.amazon.com/dp/B0051GXXPW?tag=lawndominator-20",
           "in_stock": true,
           "title": "Dimension 2EW Herbicide - 0.5 Half Gallon (64 ounces)",
           "image": "https://m.media-amazon.com/images/I/41Tp97DV1QL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:13.854439+00:00",
+          "last_checked": "2026-12-04T09:58:59.140304+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Amazon.com",
-          "price_seen_at": "2026-12-04T09:36:13.854479+00:00",
+          "price_seen_at": "2026-12-04T09:58:59.140345+00:00",
           "manual_verified": true,
           "package_quantity": 64.0,
           "package_unit": "fl oz",
           "package_label": "64 fl oz",
-          "price_per_unit": 2.46,
+          "price_per_unit": 2.47,
           "quality_verified": true
         }
       ],
@@ -789,7 +790,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:13.854681+00:00",
+      "updated_at": "2026-12-04T09:58:59.140599+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -1970,11 +1971,11 @@
           "in_stock": true,
           "title": "BASF 31431 Pendulum 2G 20lbs Herbicide",
           "image": "https://m.media-amazon.com/images/I/41OvCdf7OKL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:14.744253+00:00",
+          "last_checked": "2026-12-04T09:58:59.997002+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Redwood Chemical Products",
-          "price_seen_at": "2026-12-04T09:36:14.744289+00:00",
+          "price_seen_at": "2026-12-04T09:58:59.997036+00:00",
           "package_quantity": 20.0,
           "package_unit": "lb",
           "package_label": "20 lb",
@@ -1999,7 +2000,7 @@
         "price_per_unit": 3.24,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:14.744494+00:00",
+      "updated_at": "2026-12-04T09:58:59.997240+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -2330,7 +2331,8 @@
           "package_unit": "lb",
           "package_label": "1 lb",
           "price_per_unit": 195.88,
-          "quality_verified": true
+          "excluded": true,
+          "exclude_reason": "price older than 48 hours"
         },
         {
           "retailer": "seed-barn",
@@ -2442,11 +2444,11 @@
           "in_stock": true,
           "title": "Gallery 75 DF Specialty Herbicide",
           "image": "https://m.media-amazon.com/images/I/31tjv7V2XwL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:15.761528+00:00",
+          "last_checked": "2026-12-04T09:59:01.040105+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "ePest",
-          "price_seen_at": "2026-12-04T09:36:15.761566+00:00",
+          "price_seen_at": "2026-12-04T09:59:01.040140+00:00",
           "manual_verified": true,
           "package_quantity": 1.0,
           "package_unit": "lb",
@@ -2472,7 +2474,7 @@
         "price_per_unit": 143.85,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:15.761770+00:00"
+      "updated_at": "2026-12-04T09:59:01.040357+00:00"
     },
     {
       "id": 7,
@@ -3601,11 +3603,11 @@
           "in_stock": true,
           "title": "BASF Pendulum Aqua Cap 2.5 gal Pre-Emergent Herbicide",
           "image": "https://m.media-amazon.com/images/I/41Mq5n9HQoL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:16.914024+00:00",
+          "last_checked": "2026-12-04T09:59:02.087278+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Jamlyn-Supply",
-          "price_seen_at": "2026-12-04T09:36:16.914063+00:00",
+          "price_seen_at": "2026-12-04T09:59:02.087315+00:00",
           "manual_verified": true,
           "package_quantity": 320.0,
           "package_unit": "fl oz",
@@ -3632,7 +3634,7 @@
         "price_read_at": "2026-12-02T09:35:13.808534+00:00",
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:16.914227+00:00",
+      "updated_at": "2026-12-04T09:59:02.087492+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -4219,7 +4221,8 @@
           "package_unit": "oz",
           "package_label": "10 oz",
           "price_per_unit": 17.8,
-          "quality_verified": true
+          "excluded": true,
+          "exclude_reason": "price older than 48 hours"
         },
         {
           "retailer": "amazon",
@@ -4229,11 +4232,11 @@
           "in_stock": true,
           "title": "Prime Source Celsius WG - 0.226 oz Easy Mix Packet-Post Emerge Weed Control",
           "image": "https://m.media-amazon.com/images/I/417ZdPB54iL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:17.892468+00:00",
+          "last_checked": "2026-12-04T09:59:03.181748+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "superstoredeals",
-          "price_seen_at": "2026-12-04T09:36:17.892512+00:00",
+          "price_seen_at": "2026-12-04T09:59:03.181789+00:00",
           "manual_verified": true,
           "package_quantity": 0.226,
           "package_unit": "oz",
@@ -4260,7 +4263,7 @@
         "price_read_at": "2026-12-02T09:35:45.803998+00:00",
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:17.892815+00:00",
+      "updated_at": "2026-12-04T09:59:03.182117+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -5326,11 +5329,11 @@
           "in_stock": true,
           "title": "BASF Drive XLR8 Crabgrass Killer for Lawn & Turf, Post Emergent Grassy & Broadleaf Weed Control, Active Ingredient Quinclorac, 30 Day Residual, Herbicide, Concentrate 64 Ounce",
           "image": "https://m.media-amazon.com/images/I/41sfNjwp+0L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:18.825136+00:00",
+          "last_checked": "2026-12-04T09:59:04.104828+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "JandSProducts",
-          "price_seen_at": "2026-12-04T09:36:18.825176+00:00",
+          "price_seen_at": "2026-12-04T09:59:04.104869+00:00",
           "manual_verified": true,
           "package_quantity": 64.0,
           "package_unit": "fl oz",
@@ -5357,7 +5360,7 @@
         "price_read_at": "2026-12-02T09:36:49.788138+00:00",
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:18.825428+00:00"
+      "updated_at": "2026-12-04T09:59:04.105111+00:00"
     },
     {
       "id": 18,
@@ -5748,11 +5751,11 @@
           "in_stock": true,
           "title": "Sedgehammer Plus Turf Herbicide, Nutsedge Killer for Lawns, 1 Pack, 13.5g | Purple & Yellow Types and Kyllinga | Surfactant Built In | 1 Packet per Gallon Treats 1,000 Sq Ft | Made in USA",
           "image": "https://m.media-amazon.com/images/I/51w5G6PEFFL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:19.773623+00:00",
+          "last_checked": "2026-12-04T09:59:05.071056+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "JandSProducts",
-          "price_seen_at": "2026-12-04T09:36:19.773664+00:00",
+          "price_seen_at": "2026-12-04T09:59:05.071095+00:00",
           "package_quantity": 128.0,
           "package_unit": "fl oz",
           "package_label": "1 gal",
@@ -5777,7 +5780,7 @@
         "price_per_unit": 0.94,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:19.773847+00:00",
+      "updated_at": "2026-12-04T09:59:05.071290+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -6089,11 +6092,11 @@
           "in_stock": true,
           "title": "PBI Gordon SpeedZone Southern EW Herbicide -128oz",
           "image": "https://m.media-amazon.com/images/I/410xRm9ZjCL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:20.844308+00:00",
+          "last_checked": "2026-12-04T09:59:06.100918+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "DIY Pest Control",
-          "price_seen_at": "2026-12-04T09:36:20.844369+00:00",
+          "price_seen_at": "2026-12-04T09:59:06.100958+00:00",
           "manual_verified": true,
           "package_quantity": 128.0,
           "package_unit": "fl oz",
@@ -6119,7 +6122,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:20.844546+00:00",
+      "updated_at": "2026-12-04T09:59:06.101149+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -6542,11 +6545,11 @@
           "in_stock": true,
           "title": "Tenacity Turf Herbicide - 8 ounces (Packaging may vary) | Syngenta Tenacity Herbicide, Pre and Post Emergent Weed Control, Liquid Weed Killer for Lawns and Turf Grasses - Mesotrione",
           "image": "https://m.media-amazon.com/images/I/41tEE7n3sRL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:21.947810+00:00",
+          "last_checked": "2026-12-04T09:59:06.950112+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "DIY Pest Control",
-          "price_seen_at": "2026-12-04T09:36:21.947850+00:00",
+          "price_seen_at": "2026-12-04T09:59:06.950148+00:00",
           "manual_verified": true,
           "package_quantity": 8.0,
           "package_unit": "fl oz",
@@ -6571,7 +6574,7 @@
         "price_per_unit": 6.31,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:21.948030+00:00",
+      "updated_at": "2026-12-04T09:59:06.950343+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -9161,7 +9164,8 @@
           "package_unit": "fl oz",
           "package_label": "32 fl oz",
           "price_per_unit": 12.19,
-          "quality_verified": true
+          "excluded": true,
+          "exclude_reason": "price older than 48 hours"
         },
         {
           "retailer": "veseris",
@@ -9499,11 +9503,11 @@
           "in_stock": true,
           "title": "Revolver Herbicide, 1 Quart",
           "image": "https://m.media-amazon.com/images/I/31WOrA5txtL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:23.781634+00:00",
+          "last_checked": "2026-12-04T09:59:09.053884+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Lawn & Pest Control Supply",
-          "price_seen_at": "2026-12-04T09:36:23.781674+00:00",
+          "price_seen_at": "2026-12-04T09:59:09.053922+00:00",
           "package_quantity": 32.0,
           "package_unit": "fl oz",
           "package_label": "32 fl oz",
@@ -9529,7 +9533,7 @@
         "price_read_at": "2026-12-02T09:39:24.551924+00:00",
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:23.781886+00:00",
+      "updated_at": "2026-12-04T09:59:09.054147+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -9935,11 +9939,11 @@
           "in_stock": true,
           "title": "Katana\u00ae Turf Herbicide, 5 Ounce, 5513076",
           "image": "https://m.media-amazon.com/images/I/310BTbtvENS._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:24.862842+00:00",
+          "last_checked": "2026-12-04T09:59:10.064293+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Jamlyn-Supply",
-          "price_seen_at": "2026-12-04T09:36:24.862882+00:00",
+          "price_seen_at": "2026-12-04T09:59:10.064332+00:00",
           "package_quantity": 5.0,
           "package_unit": "oz",
           "package_label": "5 oz",
@@ -9964,7 +9968,7 @@
         "price_per_unit": 42.97,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:24.863115+00:00",
+      "updated_at": "2026-12-04T09:59:10.064609+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -10818,11 +10822,11 @@
           "in_stock": true,
           "title": "Primo Maxx Plant Growth Regulator",
           "image": "https://m.media-amazon.com/images/I/41CDlacKWbL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:25.960410+00:00",
+          "last_checked": "2026-12-04T09:59:11.123380+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "ePest",
-          "price_seen_at": "2026-12-04T09:36:25.960449+00:00",
+          "price_seen_at": "2026-12-04T09:59:11.123420+00:00",
           "manual_verified": true,
           "package_quantity": 4.0,
           "package_unit": "fl oz",
@@ -10839,11 +10843,11 @@
         "in_stock": true,
         "title": "Primo Maxx Plant Growth Regulator",
         "image": "https://m.media-amazon.com/images/I/41CDlacKWbL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:36:25.960410+00:00",
+        "last_checked": "2026-12-04T09:59:11.123380+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "ePest",
-        "price_seen_at": "2026-12-04T09:36:25.960449+00:00",
+        "price_seen_at": "2026-12-04T09:59:11.123420+00:00",
         "manual_verified": true,
         "package_quantity": 4.0,
         "package_unit": "fl oz",
@@ -10851,7 +10855,7 @@
         "price_per_unit": 6.39,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:25.960632+00:00",
+      "updated_at": "2026-12-04T09:59:11.123648+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -12345,11 +12349,11 @@
           "in_stock": true,
           "title": "Atticus Pramaxis MEC Plant Growth Regulator (8oz) - Trinexapac-Ethyl 11.3% | Regulates Vertical Growth in Turfgrass, Enhancing Lateral Growth, Increasing Turf Density, and Decreasing Mowing Frequency",
           "image": "https://m.media-amazon.com/images/I/31LO0XxOhDL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:26.741989+00:00",
+          "last_checked": "2026-12-04T09:59:12.063149+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Atticus EcoCore",
-          "price_seen_at": "2026-12-04T09:36:26.742030+00:00",
+          "price_seen_at": "2026-12-04T09:59:12.063187+00:00",
           "manual_verified": true,
           "package_quantity": 8.0,
           "package_unit": "fl oz",
@@ -12375,7 +12379,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:26.742196+00:00",
+      "updated_at": "2026-12-04T09:59:12.063363+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -13729,11 +13733,11 @@
           "in_stock": true,
           "title": "Headway G Fungicide 30lb Bag- Azoxystrobin Propiconazole",
           "image": "https://m.media-amazon.com/images/I/41z4xelKlkL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:27.761167+00:00",
+          "last_checked": "2026-12-04T09:59:13.036579+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "DIY Pest Control",
-          "price_seen_at": "2026-12-04T09:36:27.761207+00:00",
+          "price_seen_at": "2026-12-04T09:59:13.036619+00:00",
           "package_quantity": 30.0,
           "package_unit": "lb",
           "package_label": "30 lb",
@@ -13757,7 +13761,7 @@
         "price_per_unit": 2.02,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:27.761458+00:00",
+      "updated_at": "2026-12-04T09:59:13.036877+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -13934,7 +13938,8 @@
           "package_unit": "lb",
           "package_label": "2 lb",
           "price_per_unit": 86.79,
-          "quality_verified": true
+          "excluded": true,
+          "exclude_reason": "price older than 48 hours"
         },
         {
           "retailer": "forestry-distributing",
@@ -14194,21 +14199,20 @@
         {
           "retailer": "amazon",
           "retailer_name": "Amazon",
-          "price": 166.11,
+          "price": 168.87,
           "url": "https://www.amazon.com/dp/B082BB3R17?tag=lawndominator-20",
           "in_stock": true,
           "title": "Armada 50 WDG Fungicide - 1 jug (2 lb.)",
           "image": "https://m.media-amazon.com/images/I/31GM4seuChL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:28.777148+00:00",
+          "last_checked": "2026-12-04T09:59:14.038996+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
-          "seller": "ePest",
-          "price_reading": 146.18,
-          "price_seen_at": "2026-12-04T09:17:10.598731+00:00",
+          "seller": "Amazon.com",
+          "price_seen_at": "2026-12-04T09:59:14.039036+00:00",
           "package_quantity": 2.0,
           "package_unit": "lb",
           "package_label": "2 lb",
-          "price_per_unit": 83.06,
+          "price_per_unit": 84.44,
           "quality_verified": true
         }
       ],
@@ -14230,7 +14234,7 @@
         "price_read_at": "2026-12-02T09:43:07.956421+00:00",
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:28.777623+00:00"
+      "updated_at": "2026-12-04T09:59:14.039278+00:00"
     },
     {
       "id": 54,
@@ -14677,20 +14681,20 @@
         {
           "retailer": "amazon",
           "retailer_name": "Amazon",
-          "price": 83.45,
+          "price": 81.78,
           "url": "https://www.amazon.com/dp/B004RVNT3I?tag=lawndominator-20",
           "in_stock": true,
           "title": "Cleary 3336F Fungicide - qt",
           "image": "https://m.media-amazon.com/images/I/31iDPCQprlL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:29.847294+00:00",
+          "last_checked": "2026-12-04T09:59:18.170126+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Jamlyn-Supply",
-          "price_seen_at": "2026-12-04T09:36:29.847357+00:00",
+          "price_seen_at": "2026-12-04T09:59:18.170169+00:00",
           "package_quantity": 32.0,
           "package_unit": "fl oz",
           "package_label": "32 fl oz",
-          "price_per_unit": 2.61,
+          "price_per_unit": 2.56,
           "quality_verified": true
         }
       ],
@@ -14710,7 +14714,7 @@
         "price_per_unit": 1.38,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:29.847438+00:00",
+      "updated_at": "2026-12-04T09:59:18.170253+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -15227,11 +15231,11 @@
           "in_stock": true,
           "title": "Dow AgroSciences 173917 Eagle 20EW Fungicide, 16oz-1 Pint",
           "image": "https://m.media-amazon.com/images/I/41EYxsmTwfL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:30.968452+00:00",
+          "last_checked": "2026-12-04T09:59:19.178871+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "eDealCentral",
-          "price_seen_at": "2026-12-04T09:36:30.968492+00:00",
+          "price_seen_at": "2026-12-04T09:59:19.178909+00:00",
           "package_quantity": 16.0,
           "package_unit": "fl oz",
           "package_label": "16 fl oz",
@@ -15256,7 +15260,7 @@
         "price_per_unit": 2.25,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:30.968701+00:00",
+      "updated_at": "2026-12-04T09:59:19.179138+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -15364,11 +15368,11 @@
           "in_stock": true,
           "title": "Daconil Ultrex Turf Care Fungicide",
           "image": "https://m.media-amazon.com/images/I/51KUZF0WqSL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:31.747808+00:00",
+          "last_checked": "2026-12-04T09:59:20.092576+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "TheLandscapersStore",
-          "price_seen_at": "2026-12-04T09:36:31.747844+00:00",
+          "price_seen_at": "2026-12-04T09:59:20.092612+00:00",
           "manual_verified": true,
           "excluded": true,
           "exclude_reason": "package size is ambiguous for a size-sensitive product"
@@ -15391,7 +15395,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:31.747941+00:00",
+      "updated_at": "2026-12-04T09:59:20.092715+00:00",
       "needs_size_review": true
     },
     {
@@ -17124,7 +17128,8 @@
           "package_unit": "fl oz",
           "package_label": "4 fl oz",
           "price_per_unit": 29.99,
-          "quality_verified": true
+          "excluded": true,
+          "exclude_reason": "price older than 48 hours"
         },
         {
           "retailer": "growcycle",
@@ -17252,7 +17257,7 @@
           "in_stock": true,
           "title": "Acelepryn SC Insecticide - 4 Ounce",
           "image": "https://m.media-amazon.com/images/I/411wp9Vad4L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:32.869315+00:00",
+          "last_checked": "2026-12-04T09:59:21.160070+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "SEJ Company LLC",
@@ -17284,7 +17289,7 @@
         "price_read_at": "2026-12-02T09:44:42.582149+00:00",
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:32.869684+00:00",
+      "updated_at": "2026-12-04T09:59:21.160420+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -17777,11 +17782,11 @@
           "in_stock": true,
           "title": "Bayer - Merit 0.5 Granular Systemic Insect Control - 30 Pound Bag",
           "image": "https://m.media-amazon.com/images/I/41qrUFGXkOL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:33.775209+00:00",
+          "last_checked": "2026-12-04T09:59:22.124585+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Jamlyn-Supply",
-          "price_seen_at": "2026-12-04T09:36:33.775249+00:00",
+          "price_seen_at": "2026-12-04T09:59:22.124624+00:00",
           "package_quantity": 30.0,
           "package_unit": "lb",
           "package_label": "30 lb",
@@ -17806,7 +17811,7 @@
         "price_per_unit": 1.33,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:33.775468+00:00"
+      "updated_at": "2026-12-04T09:59:22.124844+00:00"
     },
     {
       "id": 73,
@@ -19299,11 +19304,11 @@
           "in_stock": true,
           "title": "Talstar PL Granules Insecticide",
           "image": "https://m.media-amazon.com/images/I/41+Dba3f-uL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:34.792347+00:00",
+          "last_checked": "2026-12-04T09:59:23.226274+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "ePest",
-          "price_seen_at": "2026-12-04T09:36:34.792387+00:00",
+          "price_seen_at": "2026-12-04T09:59:23.226315+00:00",
           "package_quantity": 25.0,
           "package_unit": "lb",
           "package_label": "25 lb",
@@ -19329,7 +19334,7 @@
         "price_read_at": "2026-12-02T09:46:35.059403+00:00",
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:34.792645+00:00"
+      "updated_at": "2026-12-04T09:59:23.226615+00:00"
     },
     {
       "id": 76,
@@ -21791,11 +21796,11 @@
           "in_stock": true,
           "title": "Syngenta - 25837 - Avid 0.15EC - Miticide/Insecticide - 8 oz",
           "image": "https://m.media-amazon.com/images/I/41QMgxps25L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:35.864082+00:00",
+          "last_checked": "2026-12-04T09:59:24.146907+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Jamlyn-Supply",
-          "price_seen_at": "2026-12-04T09:36:35.864116+00:00",
+          "price_seen_at": "2026-12-04T09:59:24.146945+00:00",
           "manual_verified": true,
           "package_quantity": 8.0,
           "package_unit": "fl oz",
@@ -21812,11 +21817,11 @@
         "in_stock": true,
         "title": "Syngenta - 25837 - Avid 0.15EC - Miticide/Insecticide - 8 oz",
         "image": "https://m.media-amazon.com/images/I/41QMgxps25L._SL500_.jpg",
-        "last_checked": "2026-12-04T09:36:35.864082+00:00",
+        "last_checked": "2026-12-04T09:59:24.146907+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Jamlyn-Supply",
-        "price_seen_at": "2026-12-04T09:36:35.864116+00:00",
+        "price_seen_at": "2026-12-04T09:59:24.146945+00:00",
         "manual_verified": true,
         "package_quantity": 8.0,
         "package_unit": "fl oz",
@@ -21824,7 +21829,7 @@
         "price_per_unit": 8.96,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:35.864281+00:00",
+      "updated_at": "2026-12-04T09:59:24.147125+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -22161,11 +22166,11 @@
           "in_stock": true,
           "title": "Mainspring GNL 1 PT",
           "image": "https://m.media-amazon.com/images/I/31kOB4YdpaL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:36.713944+00:00",
+          "last_checked": "2026-12-04T09:59:25.111962+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "ePest",
-          "price_seen_at": "2026-12-04T09:36:36.713980+00:00",
+          "price_seen_at": "2026-12-04T09:59:25.111998+00:00",
           "package_quantity": 16.0,
           "package_unit": "fl oz",
           "package_label": "16 fl oz",
@@ -22193,7 +22198,7 @@
         "price_read_at": "2026-12-02T09:48:11.920962+00:00",
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:36.714100+00:00"
+      "updated_at": "2026-12-04T09:59:25.112126+00:00"
     },
     {
       "id": 83,
@@ -22635,20 +22640,20 @@
         {
           "retailer": "amazon",
           "retailer_name": "Amazon",
-          "price": 358.63,
+          "price": 355.04,
           "url": "https://www.amazon.com/dp/B005BYRVKW?tag=lawndominator-20",
           "in_stock": true,
           "title": "Forbid 4F Miticide 8 oz Bottle",
           "image": "https://m.media-amazon.com/images/I/311U20kmCSL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:37.748049+00:00",
+          "last_checked": "2026-12-04T09:59:26.115261+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
-          "seller": "ePest",
-          "price_seen_at": "2026-12-04T09:36:37.748087+00:00",
+          "seller": "ITS Supply",
+          "price_seen_at": "2026-12-04T09:59:26.115298+00:00",
           "package_quantity": 8.0,
           "package_unit": "fl oz",
           "package_label": "8 fl oz",
-          "price_per_unit": 44.83,
+          "price_per_unit": 44.38,
           "quality_verified": true
         }
       ],
@@ -22669,7 +22674,7 @@
         "price_per_unit": 33.37,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:37.748352+00:00"
+      "updated_at": "2026-12-04T09:59:26.115513+00:00"
     },
     {
       "id": 84,
@@ -22948,11 +22953,11 @@
           "in_stock": true,
           "title": "Tetrasan 5WDG Miticide - 1 Pound (Packaged as 8x2 Ounce pkgs)",
           "image": "https://m.media-amazon.com/images/I/41BzNwi15zL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:41.963728+00:00",
+          "last_checked": "2026-12-04T09:59:27.321781+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "ProSolutions LLC",
-          "price_seen_at": "2026-12-04T09:36:41.963766+00:00",
+          "price_seen_at": "2026-12-04T09:59:27.321817+00:00",
           "package_quantity": 1.0,
           "package_unit": "lb",
           "package_label": "1 lb",
@@ -22976,7 +22981,7 @@
         "price_per_unit": 129.95,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:41.963898+00:00"
+      "updated_at": "2026-12-04T09:59:27.321960+00:00"
     },
     {
       "id": 85,
@@ -23590,7 +23595,7 @@
           "in_stock": false,
           "title": "TriStar 8.5 SL",
           "image": "https://m.media-amazon.com/images/I/41JtuV5VzqL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:42.751256+00:00",
+          "last_checked": "2026-12-04T09:59:31.132009+00:00",
           "source": "amazon_creators_api",
           "package_quantity": 8.0,
           "package_unit": "fl oz",
@@ -23613,7 +23618,7 @@
         "price_per_unit": 5.58,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:42.751757+00:00",
+      "updated_at": "2026-12-04T09:59:31.132129+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -23733,11 +23738,11 @@
           "in_stock": true,
           "title": "Hydretain Moisture Manager - Fall Overseeding, 5,000 Sq Ft (32 oz RTS) | Improves Seed Germination, 3-Month Residual, Easy to Apply",
           "image": "https://m.media-amazon.com/images/I/41-UxaYLReL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:43.891998+00:00",
+          "last_checked": "2026-12-04T09:59:32.291663+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Sebago Distribution",
-          "price_seen_at": "2026-12-04T09:36:43.892037+00:00",
+          "price_seen_at": "2026-12-04T09:59:32.291704+00:00",
           "manual_verified": true,
           "package_quantity": 32.0,
           "package_unit": "fl oz",
@@ -23762,7 +23767,7 @@
         "price_per_unit": 0.87,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:43.892114+00:00"
+      "updated_at": "2026-12-04T09:59:32.291790+00:00"
     },
     {
       "id": 116,
@@ -24195,11 +24200,11 @@
           "in_stock": true,
           "title": "Feature, 1 Bag",
           "image": "https://m.media-amazon.com/images/I/416ds+bA+zL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:44.782534+00:00",
+          "last_checked": "2026-12-04T09:59:33.159016+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "The Back 9 Turf Co",
-          "price_seen_at": "2026-12-04T09:36:44.782568+00:00",
+          "price_seen_at": "2026-12-04T09:59:33.159050+00:00",
           "manual_verified": true,
           "package_quantity": 2.5,
           "package_unit": "lb",
@@ -24216,11 +24221,11 @@
         "in_stock": true,
         "title": "Feature, 1 Bag",
         "image": "https://m.media-amazon.com/images/I/416ds+bA+zL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:36:44.782534+00:00",
+        "last_checked": "2026-12-04T09:59:33.159016+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "The Back 9 Turf Co",
-        "price_seen_at": "2026-12-04T09:36:44.782568+00:00",
+        "price_seen_at": "2026-12-04T09:59:33.159050+00:00",
         "manual_verified": true,
         "package_quantity": 2.5,
         "package_unit": "lb",
@@ -24228,7 +24233,7 @@
         "price_per_unit": 12.0,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:44.782609+00:00"
+      "updated_at": "2026-12-04T09:59:33.159093+00:00"
     },
     {
       "id": 130,
@@ -24267,11 +24272,11 @@
           "in_stock": true,
           "title": "The Andersons Professional PGF Complete 16-4-8 Fertilizer with Humic (40lb)",
           "image": "https://m.media-amazon.com/images/I/41pih3wGwFL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:45.818754+00:00",
+          "last_checked": "2026-12-04T09:59:34.322803+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:36:45.818793+00:00",
+          "price_seen_at": "2026-12-04T09:59:34.322845+00:00",
           "manual_verified": true,
           "package_quantity": 40.0,
           "package_unit": "lb",
@@ -24297,7 +24302,7 @@
         "price_per_unit": 3.33,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:45.818848+00:00",
+      "updated_at": "2026-12-04T09:59:34.322901+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -24440,11 +24445,11 @@
           "in_stock": true,
           "title": "The Andersons PGF Balanced 10-10-10 Fertilizer with Micronutrients and 2% Iron (5,000 sq ft)",
           "image": "https://m.media-amazon.com/images/I/41WDCcdToGL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:46.832122+00:00",
+          "last_checked": "2026-12-04T09:59:35.188712+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:36:46.832157+00:00",
+          "price_seen_at": "2026-12-04T09:59:35.188749+00:00",
           "manual_verified": true,
           "package_quantity": 18.0,
           "package_unit": "lb",
@@ -24471,7 +24476,7 @@
         "price_read_at": "2026-11-28T03:34:17.058951+00:00",
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:46.832244+00:00"
+      "updated_at": "2026-12-04T09:59:35.188845+00:00"
     },
     {
       "id": 132,
@@ -24526,11 +24531,11 @@
           "in_stock": true,
           "title": "The Andersons Green Shocker 7-1-2 Fertilizer with Humic DG 16 lb Bag",
           "image": "https://m.media-amazon.com/images/I/41ERN0jkvcL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:47.842181+00:00",
+          "last_checked": "2026-12-04T09:59:36.197222+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:36:47.842217+00:00",
+          "price_seen_at": "2026-12-04T09:59:36.197256+00:00",
           "manual_verified": true,
           "package_quantity": 16.0,
           "package_unit": "lb",
@@ -24547,11 +24552,11 @@
         "in_stock": true,
         "title": "The Andersons Green Shocker 7-1-2 Fertilizer with Humic DG 16 lb Bag",
         "image": "https://m.media-amazon.com/images/I/41ERN0jkvcL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:36:47.842181+00:00",
+        "last_checked": "2026-12-04T09:59:36.197222+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Andersons Lawn",
-        "price_seen_at": "2026-12-04T09:36:47.842217+00:00",
+        "price_seen_at": "2026-12-04T09:59:36.197256+00:00",
         "manual_verified": true,
         "package_quantity": 16.0,
         "package_unit": "lb",
@@ -24559,7 +24564,7 @@
         "price_per_unit": 3.74,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:47.842272+00:00",
+      "updated_at": "2026-12-04T09:59:36.197312+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -24866,11 +24871,11 @@
           "in_stock": true,
           "title": "The Andersons HumiChar Organic Soil Amendment with Humic Acid and Biochar (40 lb)",
           "image": "https://m.media-amazon.com/images/I/41lDT4Elm1L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:48.885742+00:00",
+          "last_checked": "2026-12-04T09:59:37.179462+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:36:48.885778+00:00",
+          "price_seen_at": "2026-12-04T09:59:37.179497+00:00",
           "manual_verified": true,
           "package_quantity": 40.0,
           "package_unit": "lb",
@@ -24896,7 +24901,7 @@
         "price_per_unit": 4.16,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:48.885845+00:00",
+      "updated_at": "2026-12-04T09:59:37.179600+00:00",
       "has_multiple_sizes": true,
       "needs_size_review": true
     },
@@ -25250,11 +25255,11 @@
           "in_stock": true,
           "title": "The Andersons Dirt Booster Plus All-Natural Super Compost Starter and Soil Amendment - 20 lb.",
           "image": "https://m.media-amazon.com/images/I/41lVTLW93EL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:49.914746+00:00",
+          "last_checked": "2026-12-04T09:59:38.365657+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:36:49.914782+00:00",
+          "price_seen_at": "2026-12-04T09:59:38.365694+00:00",
           "manual_verified": true,
           "package_quantity": 20.0,
           "package_unit": "lb",
@@ -25280,7 +25285,7 @@
         "price_per_unit": 3.24,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:49.914838+00:00"
+      "updated_at": "2026-12-04T09:59:38.365758+00:00"
     },
     {
       "id": 138,
@@ -25595,13 +25600,13 @@
           "in_stock": null,
           "title": "16-0-0 Double Dark Granular Lawn Fertilizer with 6% Iron and Bio-Nite\u2122",
           "image": "https://m.media-amazon.com/images/I/41BnZHwsQhL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:50.749150+00:00",
+          "last_checked": "2026-12-04T09:59:39.119581+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:36:50.749187+00:00",
+      "updated_at": "2026-12-04T09:59:39.119620+00:00",
       "needs_size_review": true
     },
     {
@@ -26055,7 +26060,7 @@
           "in_stock": false,
           "title": "Nitrogen Fertilizer + High Iron (6%) 7-0-0 Greene Effect by Greene County Fertilizer Deep Blue Green Color Lawn",
           "image": "https://m.media-amazon.com/images/I/51qJF537iRS._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:51.758722+00:00",
+          "last_checked": "2026-12-04T09:59:40.125470+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 256.0,
@@ -26080,7 +26085,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:51.758810+00:00",
+      "updated_at": "2026-12-04T09:59:40.125593+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -26121,11 +26126,11 @@
           "in_stock": true,
           "title": "Spoon Juice Liquid Fertilizer & Bio Stimulant \u2013 1 Single Gallon (128 oz) = Covers up to 8,500 sq ft with Humic Acid Kelp Iron Blend for Lawn Trees Shrubs Flowers Gardens Potted Plants",
           "image": "https://m.media-amazon.com/images/I/41ukg5GIrDL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:52.802635+00:00",
+          "last_checked": "2026-12-04T09:59:41.180371+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Yard Mastery",
-          "price_seen_at": "2026-12-04T09:36:52.802670+00:00",
+          "price_seen_at": "2026-12-04T09:59:41.180406+00:00",
           "package_quantity": 128.0,
           "package_unit": "fl oz",
           "package_label": "1 gal",
@@ -26152,7 +26157,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:52.802725+00:00",
+      "updated_at": "2026-12-04T09:59:41.180463+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -26813,11 +26818,11 @@
           "in_stock": true,
           "title": "Simple Lawn Solutions - Liquid Iron Fertilizer Darker Green - Chelated Micronutrients - Concentrated Green Booster for Turf Grass, Indoor Plants and Outdoor Garden (32 Ounce)",
           "image": "https://m.media-amazon.com/images/I/51OgZKkTOPL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:53.811504+00:00",
+          "last_checked": "2026-12-04T09:59:42.224167+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Custom Liquid Solutions",
-          "price_seen_at": "2026-12-04T09:36:53.811539+00:00",
+          "price_seen_at": "2026-12-04T09:59:42.224205+00:00",
           "manual_verified": true,
           "package_quantity": 32.0,
           "package_unit": "fl oz",
@@ -26834,11 +26839,11 @@
         "in_stock": true,
         "title": "Simple Lawn Solutions - Liquid Iron Fertilizer Darker Green - Chelated Micronutrients - Concentrated Green Booster for Turf Grass, Indoor Plants and Outdoor Garden (32 Ounce)",
         "image": "https://m.media-amazon.com/images/I/51OgZKkTOPL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:36:53.811504+00:00",
+        "last_checked": "2026-12-04T09:59:42.224167+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Custom Liquid Solutions",
-        "price_seen_at": "2026-12-04T09:36:53.811539+00:00",
+        "price_seen_at": "2026-12-04T09:59:42.224205+00:00",
         "manual_verified": true,
         "package_quantity": 32.0,
         "package_unit": "fl oz",
@@ -26846,7 +26851,7 @@
         "price_per_unit": 0.75,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:53.811596+00:00",
+      "updated_at": "2026-12-04T09:59:42.224265+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -27101,11 +27106,11 @@
           "in_stock": true,
           "title": "Mirimichi Green CarbonizPN Soil Enhancer 40LB - 40LB",
           "image": "https://m.media-amazon.com/images/I/41git-h21ML._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:54.835499+00:00",
+          "last_checked": "2026-12-04T09:59:43.201358+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Lawn & Pest Control Supply",
-          "price_seen_at": "2026-12-04T09:36:54.835535+00:00",
+          "price_seen_at": "2026-12-04T09:59:43.201394+00:00",
           "manual_verified": true,
           "package_quantity": 40.0,
           "package_unit": "lb",
@@ -27131,7 +27136,7 @@
         "price_per_unit": 0.95,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:54.835613+00:00"
+      "updated_at": "2026-12-04T09:59:43.201479+00:00"
     },
     {
       "id": 206,
@@ -27574,11 +27579,11 @@
           "in_stock": true,
           "title": "Southern Ag Chelated Liquid Iron, 1 Gallon",
           "image": "https://m.media-amazon.com/images/I/51iUWaunsXL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:55.960710+00:00",
+          "last_checked": "2026-12-04T09:59:44.255457+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Amazon.com",
-          "price_seen_at": "2026-12-04T09:36:55.960749+00:00",
+          "price_seen_at": "2026-12-04T09:59:44.255493+00:00",
           "manual_verified": true,
           "package_quantity": 128.0,
           "package_unit": "fl oz",
@@ -27604,7 +27609,7 @@
         "price_per_unit": 0.45,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:55.960854+00:00",
+      "updated_at": "2026-12-04T09:59:44.255640+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -27986,11 +27991,11 @@
           "in_stock": true,
           "title": "Southern Ag Sulfate of Potash 0-0-50-5 LB | Corrects Potassium Decficiency, Plant Strengthening",
           "image": "https://m.media-amazon.com/images/I/5188ys5WebL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:56.890869+00:00",
+          "last_checked": "2026-12-04T09:59:45.215598+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Florida Happy Garden",
-          "price_seen_at": "2026-12-04T09:36:56.890906+00:00",
+          "price_seen_at": "2026-12-04T09:59:45.215635+00:00",
           "manual_verified": true,
           "package_quantity": 5.0,
           "package_unit": "lb",
@@ -28007,11 +28012,11 @@
         "in_stock": true,
         "title": "Southern Ag Sulfate of Potash 0-0-50-5 LB | Corrects Potassium Decficiency, Plant Strengthening",
         "image": "https://m.media-amazon.com/images/I/5188ys5WebL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:36:56.890869+00:00",
+        "last_checked": "2026-12-04T09:59:45.215598+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Florida Happy Garden",
-        "price_seen_at": "2026-12-04T09:36:56.890906+00:00",
+        "price_seen_at": "2026-12-04T09:59:45.215635+00:00",
         "manual_verified": true,
         "package_quantity": 5.0,
         "package_unit": "lb",
@@ -28019,7 +28024,7 @@
         "price_per_unit": 3.96,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:56.891018+00:00",
+      "updated_at": "2026-12-04T09:59:45.215750+00:00",
       "has_multiple_sizes": true
     },
     {
@@ -28164,7 +28169,7 @@
           "in_stock": false,
           "title": "Lesco CarbonPro-G Soil Optimizer w/Mirimichi Green SGN 100 40 lb. (QGCY)",
           "image": "https://m.media-amazon.com/images/I/41+7N1yeGoL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:57.816876+00:00",
+          "last_checked": "2026-12-04T09:59:46.163209+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 40.0,
@@ -28190,7 +28195,7 @@
         "price_read_at": "2026-11-22T10:39:54.286007+00:00",
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:57.817264+00:00"
+      "updated_at": "2026-12-04T09:59:46.163312+00:00"
     },
     {
       "id": 222,
@@ -29375,7 +29380,8 @@
           "package_unit": "fl oz",
           "package_label": "32 fl oz",
           "price_per_unit": 1.28,
-          "quality_verified": true
+          "excluded": true,
+          "exclude_reason": "price older than 48 hours"
         },
         {
           "retailer": "lawnsynergy",
@@ -30505,7 +30511,7 @@
           "in_stock": true,
           "title": "Hi-Yield (32340) Iron sulfate, 4 lbs | Iron sulfate granular - Lowers soil pH and corrects iron deficiency for acid-loving plants - Home gardeners",
           "image": "https://m.media-amazon.com/images/I/41FlhIsE2yL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:36:59.953062+00:00",
+          "last_checked": "2026-12-04T09:59:48.246865+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Harwell's Green Thumb",
@@ -30536,7 +30542,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:36:59.953309+00:00"
+      "updated_at": "2026-12-04T09:59:48.247096+00:00"
     },
     {
       "id": 300,
@@ -30551,7 +30557,7 @@
       ],
       "offers": [],
       "best_price": null,
-      "updated_at": "2026-12-04T09:37:03.909924+00:00"
+      "updated_at": "2026-12-04T09:59:52.257092+00:00"
     },
     {
       "id": 301,
@@ -30591,7 +30597,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:04.920351+00:00"
+      "updated_at": "2026-12-04T09:59:53.217991+00:00"
     },
     {
       "id": 303,
@@ -30605,7 +30611,7 @@
       ],
       "offers": [],
       "best_price": null,
-      "updated_at": "2026-12-04T09:37:05.802030+00:00"
+      "updated_at": "2026-12-04T09:59:54.298023+00:00"
     },
     {
       "id": 304,
@@ -30619,7 +30625,7 @@
       ],
       "offers": [],
       "best_price": null,
-      "updated_at": "2026-12-04T09:37:06.832796+00:00"
+      "updated_at": "2026-12-04T09:59:55.235620+00:00"
     },
     {
       "id": 305,
@@ -30641,11 +30647,11 @@
           "in_stock": true,
           "title": "SOLO Inc 421 20-Pound Capacity Portable Chest-Mount Spreader with Comfortable Cross-Shoulder Strap - 421S, White, 20lb",
           "image": "https://m.media-amazon.com/images/I/31pEUMUF4EL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:08.096349+00:00",
+          "last_checked": "2026-12-04T09:59:56.327887+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Amazon.com",
-          "price_seen_at": "2026-12-04T09:37:08.096384+00:00",
+          "price_seen_at": "2026-12-04T09:59:56.327919+00:00",
           "manual_verified": true,
           "quality_verified": true
         }
@@ -30658,15 +30664,15 @@
         "in_stock": true,
         "title": "SOLO Inc 421 20-Pound Capacity Portable Chest-Mount Spreader with Comfortable Cross-Shoulder Strap - 421S, White, 20lb",
         "image": "https://m.media-amazon.com/images/I/31pEUMUF4EL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:08.096349+00:00",
+        "last_checked": "2026-12-04T09:59:56.327887+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Amazon.com",
-        "price_seen_at": "2026-12-04T09:37:08.096384+00:00",
+        "price_seen_at": "2026-12-04T09:59:56.327919+00:00",
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:08.096419+00:00"
+      "updated_at": "2026-12-04T09:59:56.327954+00:00"
     },
     {
       "id": 310,
@@ -30720,7 +30726,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:08.894102+00:00"
+      "updated_at": "2026-12-04T09:59:57.260478+00:00"
     },
     {
       "id": 311,
@@ -30775,7 +30781,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:09.918786+00:00"
+      "updated_at": "2026-12-04T09:59:58.206239+00:00"
     },
     {
       "id": 312,
@@ -30812,11 +30818,11 @@
           "in_stock": true,
           "title": "The Andersons Pacer Pro Walk-Behind Broadcast Spreader for Fertilizer, Grass Seed and Salt - 80 lb Hopper Capacity",
           "image": "https://m.media-amazon.com/images/I/41oUu8bjvZL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:10.869192+00:00",
+          "last_checked": "2026-12-04T09:59:59.377734+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:37:10.869226+00:00",
+          "price_seen_at": "2026-12-04T09:59:59.377768+00:00",
           "manual_verified": true,
           "quality_verified": true
         }
@@ -30829,15 +30835,15 @@
         "in_stock": true,
         "title": "The Andersons Pacer Pro Walk-Behind Broadcast Spreader for Fertilizer, Grass Seed and Salt - 80 lb Hopper Capacity",
         "image": "https://m.media-amazon.com/images/I/41oUu8bjvZL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:10.869192+00:00",
+        "last_checked": "2026-12-04T09:59:59.377734+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Andersons Lawn",
-        "price_seen_at": "2026-12-04T09:37:10.869226+00:00",
+        "price_seen_at": "2026-12-04T09:59:59.377768+00:00",
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:10.869263+00:00"
+      "updated_at": "2026-12-04T09:59:59.377806+00:00"
     },
     {
       "id": 314,
@@ -30890,7 +30896,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:11.841356+00:00"
+      "updated_at": "2026-12-04T10:00:00.238760+00:00"
     },
     {
       "id": 315,
@@ -31042,11 +31048,11 @@
           "in_stock": true,
           "title": "EarthWay 2050P 80lb Broadcast Spreader, Lawn Aerator, Fertilizer Spreader, 80lb Capacity, Pre-Assembled, with Rustproof Poly Hopper and Adjustable Drop Rate for Lawn Care & Seed Spreading",
           "image": "https://m.media-amazon.com/images/I/41WnXqczirL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:12.907981+00:00",
+          "last_checked": "2026-12-04T10:00:01.272436+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "EarthWay Products LLC",
-          "price_seen_at": "2026-12-04T09:37:12.908017+00:00",
+          "price_seen_at": "2026-12-04T10:00:01.272471+00:00",
           "quality_verified": true
         }
       ],
@@ -31063,7 +31069,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:12.908102+00:00"
+      "updated_at": "2026-12-04T10:00:01.272597+00:00"
     },
     {
       "id": 317,
@@ -31110,11 +31116,11 @@
           "in_stock": true,
           "title": "EarthWay 2030P-Plus 65 LB (29 KG) Capacity Commercial Walk-Behind Broadcast Spreader for Grass, Fertilizer, Seeds \u2014 Includes Side Spread Control, Even Spread, Pneumatic Tires",
           "image": "https://m.media-amazon.com/images/I/41Bhsa45xFL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:13.998589+00:00",
+          "last_checked": "2026-12-04T10:00:02.200519+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "MaxWarehouse",
-          "price_seen_at": "2026-12-04T09:37:13.998621+00:00",
+          "price_seen_at": "2026-12-04T10:00:02.200581+00:00",
           "quality_verified": true
         }
       ],
@@ -31131,7 +31137,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:13.998687+00:00"
+      "updated_at": "2026-12-04T10:00:02.200652+00:00"
     },
     {
       "id": 318,
@@ -31184,7 +31190,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:14.886131+00:00"
+      "updated_at": "2026-12-04T10:00:03.178064+00:00"
     },
     {
       "id": 319,
@@ -31224,7 +31230,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:19.008206+00:00"
+      "updated_at": "2026-12-04T10:00:07.425055+00:00"
     },
     {
       "id": 320,
@@ -31277,7 +31283,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:20.044524+00:00"
+      "updated_at": "2026-12-04T10:00:08.376889+00:00"
     },
     {
       "id": 321,
@@ -31291,7 +31297,7 @@
       ],
       "offers": [],
       "best_price": null,
-      "updated_at": "2026-12-04T09:37:20.998222+00:00"
+      "updated_at": "2026-12-04T10:00:09.284331+00:00"
     },
     {
       "id": 322,
@@ -31305,7 +31311,7 @@
       ],
       "offers": [],
       "best_price": null,
-      "updated_at": "2026-12-04T09:37:22.127396+00:00"
+      "updated_at": "2026-12-04T10:00:10.377959+00:00"
     },
     {
       "id": 323,
@@ -31477,7 +31483,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:22.985649+00:00"
+      "updated_at": "2026-12-04T10:00:11.427324+00:00"
     },
     {
       "id": 325,
@@ -31569,7 +31575,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:23.875827+00:00"
+      "updated_at": "2026-12-04T10:00:12.290048+00:00"
     },
     {
       "id": 326,
@@ -31635,7 +31641,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:24.881076+00:00"
+      "updated_at": "2026-12-04T10:00:13.279080+00:00"
     },
     {
       "id": 330,
@@ -31683,11 +31689,11 @@
           "in_stock": true,
           "title": "FlowZone Typhoon 3 Battery Backpack Sprayer, 5-Pressure, Battery Included | 4-Gallon tank. Variable 8-115 PSI. 3 hrs of continuous spraying for pest control, weed killer, fertilizer, cleaners, & more.",
           "image": "https://m.media-amazon.com/images/I/41K45ciBMgL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:25.957137+00:00",
+          "last_checked": "2026-12-04T10:00:14.325178+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "WESSOL LLC",
-          "price_seen_at": "2026-12-04T09:37:25.957173+00:00",
+          "price_seen_at": "2026-12-04T10:00:14.325212+00:00",
           "quality_verified": true
         }
       ],
@@ -31704,7 +31710,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:25.957241+00:00"
+      "updated_at": "2026-12-04T10:00:14.325280+00:00"
     },
     {
       "id": 331,
@@ -31864,7 +31870,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:31.093711+00:00"
+      "updated_at": "2026-12-04T10:00:16.448907+00:00"
     },
     {
       "id": 333,
@@ -31945,7 +31951,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:32.092140+00:00"
+      "updated_at": "2026-12-04T10:00:17.325081+00:00"
     },
     {
       "id": 335,
@@ -32055,7 +32061,7 @@
       ],
       "offers": [],
       "best_price": null,
-      "updated_at": "2026-12-04T09:37:34.055392+00:00"
+      "updated_at": "2026-12-04T10:00:22.391929+00:00"
     },
     {
       "id": 348,
@@ -32095,7 +32101,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:35.142602+00:00"
+      "updated_at": "2026-12-04T10:00:23.467464+00:00"
     },
     {
       "id": 349,
@@ -32178,7 +32184,7 @@
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:36.204097+00:00"
+      "updated_at": "2026-12-04T10:00:24.448384+00:00"
     },
     {
       "id": 353,
@@ -32255,11 +32261,11 @@
           "in_stock": true,
           "title": "The Andersons Barricade Professional-Grade Granular Pre-Emergent Weed Control - Covers up to 5,800 sq ft (18 lb)",
           "image": "https://m.media-amazon.com/images/I/41goftL2ddL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:38.238564+00:00",
+          "last_checked": "2026-12-04T10:00:26.443504+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:37:38.238602+00:00",
+          "price_seen_at": "2026-12-04T10:00:26.443577+00:00",
           "manual_verified": true,
           "package_quantity": 18.0,
           "package_unit": "lb",
@@ -32276,11 +32282,11 @@
         "in_stock": true,
         "title": "The Andersons Barricade Professional-Grade Granular Pre-Emergent Weed Control - Covers up to 5,800 sq ft (18 lb)",
         "image": "https://m.media-amazon.com/images/I/41goftL2ddL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:38.238564+00:00",
+        "last_checked": "2026-12-04T10:00:26.443504+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Andersons Lawn",
-        "price_seen_at": "2026-12-04T09:37:38.238602+00:00",
+        "price_seen_at": "2026-12-04T10:00:26.443577+00:00",
         "manual_verified": true,
         "package_quantity": 18.0,
         "package_unit": "lb",
@@ -32288,7 +32294,7 @@
         "price_per_unit": 2.6,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:38.238644+00:00"
+      "updated_at": "2026-12-04T10:00:26.443626+00:00"
     },
     {
       "id": 401,
@@ -32308,11 +32314,11 @@
           "in_stock": true,
           "title": "Barricade 4FL Herbicide Concentrate - Preemergent Weed Control - Long Lasting Broadleaf Weed Prevention for Lawns, Turf Grass, Ornamentals, and More, 4 Fl Oz",
           "image": "https://m.media-amazon.com/images/I/41D4yJD+pcL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:39.182145+00:00",
+          "last_checked": "2026-12-04T10:00:27.550835+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "SEJ Company LLC",
-          "price_seen_at": "2026-12-04T09:37:39.182180+00:00",
+          "price_seen_at": "2026-12-04T10:00:27.550871+00:00",
           "manual_verified": true,
           "package_quantity": 4.0,
           "package_unit": "fl oz",
@@ -32329,11 +32335,11 @@
         "in_stock": true,
         "title": "Barricade 4FL Herbicide Concentrate - Preemergent Weed Control - Long Lasting Broadleaf Weed Prevention for Lawns, Turf Grass, Ornamentals, and More, 4 Fl Oz",
         "image": "https://m.media-amazon.com/images/I/41D4yJD+pcL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:39.182145+00:00",
+        "last_checked": "2026-12-04T10:00:27.550835+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "SEJ Company LLC",
-        "price_seen_at": "2026-12-04T09:37:39.182180+00:00",
+        "price_seen_at": "2026-12-04T10:00:27.550871+00:00",
         "manual_verified": true,
         "package_quantity": 4.0,
         "package_unit": "fl oz",
@@ -32341,7 +32347,7 @@
         "price_per_unit": 7.88,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:39.182221+00:00"
+      "updated_at": "2026-12-04T10:00:27.550913+00:00"
     },
     {
       "id": 402,
@@ -32361,7 +32367,7 @@
           "in_stock": true,
           "title": "Drexel Simazine 4L - 2.5gal",
           "image": "https://m.media-amazon.com/images/I/317aYOSTvLL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:40.148571+00:00",
+          "last_checked": "2026-12-04T10:00:28.572265+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Keystone Pest Solutions",
@@ -32383,7 +32389,7 @@
         "in_stock": true,
         "title": "Drexel Simazine 4L - 2.5gal",
         "image": "https://m.media-amazon.com/images/I/317aYOSTvLL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:40.148571+00:00",
+        "last_checked": "2026-12-04T10:00:28.572265+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Keystone Pest Solutions",
@@ -32396,7 +32402,7 @@
         "price_per_unit": 0.28,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:40.148757+00:00"
+      "updated_at": "2026-12-04T10:00:28.572447+00:00"
     },
     {
       "id": 403,
@@ -32416,11 +32422,11 @@
           "in_stock": true,
           "title": "0-0-7 Safeguard Pre-Emergent Lawn Fertilizer (25lbs.) - .37% Prodiamine - Prevents Weeds and Crabgrass from Germinating",
           "image": "https://m.media-amazon.com/images/I/31k971jrP-L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:41.118962+00:00",
+          "last_checked": "2026-12-04T10:00:29.445615+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Lawn Synergy",
-          "price_seen_at": "2026-12-04T09:37:41.118998+00:00",
+          "price_seen_at": "2026-12-04T10:00:29.445652+00:00",
           "manual_verified": true,
           "package_quantity": 25.0,
           "package_unit": "lb",
@@ -32437,11 +32443,11 @@
         "in_stock": true,
         "title": "0-0-7 Safeguard Pre-Emergent Lawn Fertilizer (25lbs.) - .37% Prodiamine - Prevents Weeds and Crabgrass from Germinating",
         "image": "https://m.media-amazon.com/images/I/31k971jrP-L._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:41.118962+00:00",
+        "last_checked": "2026-12-04T10:00:29.445615+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Lawn Synergy",
-        "price_seen_at": "2026-12-04T09:37:41.118998+00:00",
+        "price_seen_at": "2026-12-04T10:00:29.445652+00:00",
         "manual_verified": true,
         "package_quantity": 25.0,
         "package_unit": "lb",
@@ -32449,7 +32455,7 @@
         "price_per_unit": 2.0,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:41.119039+00:00"
+      "updated_at": "2026-12-04T10:00:29.445695+00:00"
     },
     {
       "id": 404,
@@ -32469,11 +32475,11 @@
           "in_stock": true,
           "title": "BARRICADE PRE-EMERGENCE 10 LB.",
           "image": "https://m.media-amazon.com/images/I/31bxFBvS8fL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:42.229355+00:00",
+          "last_checked": "2026-12-04T10:00:30.446187+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "ePest",
-          "price_seen_at": "2026-12-04T09:37:42.229390+00:00",
+          "price_seen_at": "2026-12-04T10:00:30.446221+00:00",
           "manual_verified": true,
           "package_quantity": 10.0,
           "package_unit": "lb",
@@ -32490,11 +32496,11 @@
         "in_stock": true,
         "title": "BARRICADE PRE-EMERGENCE 10 LB.",
         "image": "https://m.media-amazon.com/images/I/31bxFBvS8fL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:42.229355+00:00",
+        "last_checked": "2026-12-04T10:00:30.446187+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "ePest",
-        "price_seen_at": "2026-12-04T09:37:42.229390+00:00",
+        "price_seen_at": "2026-12-04T10:00:30.446221+00:00",
         "manual_verified": true,
         "package_quantity": 10.0,
         "package_unit": "lb",
@@ -32502,7 +32508,7 @@
         "price_per_unit": 5.73,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:42.229432+00:00"
+      "updated_at": "2026-12-04T10:00:30.446262+00:00"
     },
     {
       "id": 405,
@@ -32522,7 +32528,7 @@
           "in_stock": false,
           "title": "Preen One Lawncare - 18 lb. Bag - Covers 5, 000 sq. ft. | Lawn Fertilizers, Weed Control, Weed And Feed, Granular Fertilizers, Granular, 24-0-6 N-P-K",
           "image": "https://m.media-amazon.com/images/I/51Zrzvxdt2L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:43.056006+00:00",
+          "last_checked": "2026-12-04T10:00:31.382334+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 18.0,
@@ -32531,7 +32537,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:37:43.056036+00:00"
+      "updated_at": "2026-12-04T10:00:31.382368+00:00"
     },
     {
       "id": 406,
@@ -32549,11 +32555,11 @@
           "in_stock": true,
           "title": "Scotts Halts Crabgrass & Grassy Weed Preventer, 10.06 lbs. | Crabgrass Preventer, Pre Emergent Weed Control for Lawns, Prevents Chickweed & More, Treats up to 5,000 sq. ft.",
           "image": "https://m.media-amazon.com/images/I/51dLTFiXU9L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:44.141778+00:00",
+          "last_checked": "2026-12-04T10:00:32.509231+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Amazon.com",
-          "price_seen_at": "2026-12-04T09:37:44.141816+00:00",
+          "price_seen_at": "2026-12-04T10:00:32.509265+00:00",
           "manual_verified": true,
           "package_quantity": 10.06,
           "package_unit": "lb",
@@ -32570,11 +32576,11 @@
         "in_stock": true,
         "title": "Scotts Halts Crabgrass & Grassy Weed Preventer, 10.06 lbs. | Crabgrass Preventer, Pre Emergent Weed Control for Lawns, Prevents Chickweed & More, Treats up to 5,000 sq. ft.",
         "image": "https://m.media-amazon.com/images/I/51dLTFiXU9L._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:44.141778+00:00",
+        "last_checked": "2026-12-04T10:00:32.509231+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Amazon.com",
-        "price_seen_at": "2026-12-04T09:37:44.141816+00:00",
+        "price_seen_at": "2026-12-04T10:00:32.509265+00:00",
         "manual_verified": true,
         "package_quantity": 10.06,
         "package_unit": "lb",
@@ -32582,7 +32588,7 @@
         "price_per_unit": 2.78,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:44.141860+00:00"
+      "updated_at": "2026-12-04T10:00:32.509305+00:00"
     },
     {
       "id": 407,
@@ -32602,11 +32608,11 @@
           "in_stock": true,
           "title": "Atticus Empero Nutsedge Killer (1.33 oz) Halosulfuron Herbicide Concentrate | Nutgrass Killer for Lawns & Landscapes, Convenient Scoop for Easy Measuring",
           "image": "https://m.media-amazon.com/images/I/31rMDLfW0yL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:45.218383+00:00",
+          "last_checked": "2026-12-04T10:00:33.461521+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Atticus EcoCore",
-          "price_seen_at": "2026-12-04T09:37:45.218417+00:00",
+          "price_seen_at": "2026-12-04T10:00:33.461589+00:00",
           "manual_verified": true,
           "package_quantity": 1.33,
           "package_unit": "oz",
@@ -32623,11 +32629,11 @@
         "in_stock": true,
         "title": "Atticus Empero Nutsedge Killer (1.33 oz) Halosulfuron Herbicide Concentrate | Nutgrass Killer for Lawns & Landscapes, Convenient Scoop for Easy Measuring",
         "image": "https://m.media-amazon.com/images/I/31rMDLfW0yL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:45.218383+00:00",
+        "last_checked": "2026-12-04T10:00:33.461521+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Atticus EcoCore",
-        "price_seen_at": "2026-12-04T09:37:45.218417+00:00",
+        "price_seen_at": "2026-12-04T10:00:33.461589+00:00",
         "manual_verified": true,
         "package_quantity": 1.33,
         "package_unit": "oz",
@@ -32635,7 +32641,7 @@
         "price_per_unit": 37.59,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:45.218459+00:00"
+      "updated_at": "2026-12-04T10:00:33.461632+00:00"
     },
     {
       "id": 408,
@@ -32653,11 +32659,11 @@
           "in_stock": true,
           "title": "BioAdvanced All-In-One Lawn Weed and Crabgrass Killer I, Concentrate, 40 oz",
           "image": "https://m.media-amazon.com/images/I/41L-325s1xL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:46.201920+00:00",
+          "last_checked": "2026-12-04T10:00:34.481039+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Amazon.com",
-          "price_seen_at": "2026-12-04T09:37:46.201955+00:00",
+          "price_seen_at": "2026-12-04T10:00:34.481073+00:00",
           "manual_verified": true,
           "package_quantity": 40.0,
           "package_unit": "fl oz",
@@ -32674,11 +32680,11 @@
         "in_stock": true,
         "title": "BioAdvanced All-In-One Lawn Weed and Crabgrass Killer I, Concentrate, 40 oz",
         "image": "https://m.media-amazon.com/images/I/41L-325s1xL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:46.201920+00:00",
+        "last_checked": "2026-12-04T10:00:34.481039+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Amazon.com",
-        "price_seen_at": "2026-12-04T09:37:46.201955+00:00",
+        "price_seen_at": "2026-12-04T10:00:34.481073+00:00",
         "manual_verified": true,
         "package_quantity": 40.0,
         "package_unit": "fl oz",
@@ -32686,7 +32692,7 @@
         "price_per_unit": 0.35,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:46.201995+00:00"
+      "updated_at": "2026-12-04T10:00:34.481114+00:00"
     },
     {
       "id": 409,
@@ -32706,11 +32712,11 @@
           "in_stock": true,
           "title": "Blindside Herbicide WDG 8 oz. Post Emergent Broadleaf Weed Killer",
           "image": "https://m.media-amazon.com/images/I/4164+7HvyyL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:47.136762+00:00",
+          "last_checked": "2026-12-04T10:00:35.534290+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "ePest",
-          "price_seen_at": "2026-12-04T09:37:47.136797+00:00",
+          "price_seen_at": "2026-12-04T10:00:35.534324+00:00",
           "manual_verified": true,
           "package_quantity": 8.0,
           "package_unit": "oz",
@@ -32727,11 +32733,11 @@
         "in_stock": true,
         "title": "Blindside Herbicide WDG 8 oz. Post Emergent Broadleaf Weed Killer",
         "image": "https://m.media-amazon.com/images/I/4164+7HvyyL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:47.136762+00:00",
+        "last_checked": "2026-12-04T10:00:35.534290+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "ePest",
-        "price_seen_at": "2026-12-04T09:37:47.136797+00:00",
+        "price_seen_at": "2026-12-04T10:00:35.534324+00:00",
         "manual_verified": true,
         "package_quantity": 8.0,
         "package_unit": "oz",
@@ -32739,7 +32745,7 @@
         "price_per_unit": 23.27,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:47.136837+00:00"
+      "updated_at": "2026-12-04T10:00:35.534364+00:00"
     },
     {
       "id": 410,
@@ -32759,11 +32765,11 @@
           "in_stock": true,
           "title": "FMC Dismiss NXT Herbicide (10 oz)",
           "image": "https://m.media-amazon.com/images/I/41emCvZy0KL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:48.147063+00:00",
+          "last_checked": "2026-12-04T10:00:36.487422+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "ePest",
-          "price_seen_at": "2026-12-04T09:37:48.147096+00:00",
+          "price_seen_at": "2026-12-04T10:00:36.487455+00:00",
           "manual_verified": true,
           "package_quantity": 10.0,
           "package_unit": "fl oz",
@@ -32780,11 +32786,11 @@
         "in_stock": true,
         "title": "FMC Dismiss NXT Herbicide (10 oz)",
         "image": "https://m.media-amazon.com/images/I/41emCvZy0KL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:48.147063+00:00",
+        "last_checked": "2026-12-04T10:00:36.487422+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "ePest",
-        "price_seen_at": "2026-12-04T09:37:48.147096+00:00",
+        "price_seen_at": "2026-12-04T10:00:36.487455+00:00",
         "manual_verified": true,
         "package_quantity": 10.0,
         "package_unit": "fl oz",
@@ -32792,7 +32798,7 @@
         "price_per_unit": 13.62,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:48.147136+00:00"
+      "updated_at": "2026-12-04T10:00:36.487496+00:00"
     },
     {
       "id": 411,
@@ -32812,7 +32818,7 @@
           "in_stock": false,
           "title": "Syngenta Monument 75 WG Selective Herbicide for Warm Season Turf Grasses-Box of 25 Grams (5x5gm Packets)",
           "image": "https://m.media-amazon.com/images/I/51kZbgAwohL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:49.154207+00:00",
+          "last_checked": "2026-12-04T10:00:37.399984+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 25.0,
@@ -32821,7 +32827,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:37:49.154238+00:00"
+      "updated_at": "2026-12-04T10:00:37.400016+00:00"
     },
     {
       "id": 412,
@@ -32841,11 +32847,11 @@
           "in_stock": true,
           "title": "Nufarm Change Up, Premium Selective Herbicide to Provide Powerful Weed Control, 32 oz",
           "image": "https://m.media-amazon.com/images/I/31JCloQsuxL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:50.123940+00:00",
+          "last_checked": "2026-12-04T10:00:38.563079+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Pendelton",
-          "price_seen_at": "2026-12-04T09:37:50.123972+00:00",
+          "price_seen_at": "2026-12-04T10:00:38.563111+00:00",
           "manual_verified": true,
           "package_quantity": 32.0,
           "package_unit": "fl oz",
@@ -32862,11 +32868,11 @@
         "in_stock": true,
         "title": "Nufarm Change Up, Premium Selective Herbicide to Provide Powerful Weed Control, 32 oz",
         "image": "https://m.media-amazon.com/images/I/31JCloQsuxL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:50.123940+00:00",
+        "last_checked": "2026-12-04T10:00:38.563079+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Pendelton",
-        "price_seen_at": "2026-12-04T09:37:50.123972+00:00",
+        "price_seen_at": "2026-12-04T10:00:38.563111+00:00",
         "manual_verified": true,
         "package_quantity": 32.0,
         "package_unit": "fl oz",
@@ -32874,7 +32880,7 @@
         "price_per_unit": 1.49,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:50.124013+00:00"
+      "updated_at": "2026-12-04T10:00:38.563153+00:00"
     },
     {
       "id": 413,
@@ -32894,11 +32900,11 @@
           "in_stock": true,
           "title": "Quintessential Herbicide (64 oz.) Quinclorac 1.5 L Improved Formulation, H-Value Technology, Liquid Crabgrass Killer - 64 oz.",
           "image": "https://m.media-amazon.com/images/I/41CIrh1mT+L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:51.118681+00:00",
+          "last_checked": "2026-12-04T10:00:39.486078+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Keystone Pest Solutions",
-          "price_seen_at": "2026-12-04T09:37:51.118713+00:00",
+          "price_seen_at": "2026-12-04T10:00:39.486112+00:00",
           "manual_verified": true,
           "package_quantity": 64.0,
           "package_unit": "fl oz",
@@ -32915,11 +32921,11 @@
         "in_stock": true,
         "title": "Quintessential Herbicide (64 oz.) Quinclorac 1.5 L Improved Formulation, H-Value Technology, Liquid Crabgrass Killer - 64 oz.",
         "image": "https://m.media-amazon.com/images/I/41CIrh1mT+L._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:51.118681+00:00",
+        "last_checked": "2026-12-04T10:00:39.486078+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Keystone Pest Solutions",
-        "price_seen_at": "2026-12-04T09:37:51.118713+00:00",
+        "price_seen_at": "2026-12-04T10:00:39.486112+00:00",
         "manual_verified": true,
         "package_quantity": 64.0,
         "package_unit": "fl oz",
@@ -32927,7 +32933,7 @@
         "price_per_unit": 0.98,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:51.118753+00:00"
+      "updated_at": "2026-12-04T10:00:39.486155+00:00"
     },
     {
       "id": 414,
@@ -32945,7 +32951,7 @@
           "in_stock": false,
           "title": "Quali-Pro MSM Turf Herbicide 2oz (Gen Manor/Blade) Weed Killer Metsulfuron Methyl 60%",
           "image": "https://m.media-amazon.com/images/I/31F+7HN-BoL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:55.178461+00:00",
+          "last_checked": "2026-12-04T10:00:40.395984+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 2.0,
@@ -32954,7 +32960,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:37:55.178495+00:00"
+      "updated_at": "2026-12-04T10:00:40.396018+00:00"
     },
     {
       "id": 415,
@@ -32974,11 +32980,11 @@
           "in_stock": true,
           "title": "Quali-Pro Negate 37WG Herbicide",
           "image": "https://m.media-amazon.com/images/I/31XkqO2ZzML._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:56.490528+00:00",
+          "last_checked": "2026-12-04T10:00:41.541813+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Kwik Retail",
-          "price_seen_at": "2026-12-04T09:37:56.490563+00:00",
+          "price_seen_at": "2026-12-04T10:00:41.541848+00:00",
           "manual_verified": true,
           "quality_verified": true
         }
@@ -32991,15 +32997,15 @@
         "in_stock": true,
         "title": "Quali-Pro Negate 37WG Herbicide",
         "image": "https://m.media-amazon.com/images/I/31XkqO2ZzML._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:56.490528+00:00",
+        "last_checked": "2026-12-04T10:00:41.541813+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Kwik Retail",
-        "price_seen_at": "2026-12-04T09:37:56.490563+00:00",
+        "price_seen_at": "2026-12-04T10:00:41.541848+00:00",
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:56.490606+00:00"
+      "updated_at": "2026-12-04T10:00:41.541891+00:00"
     },
     {
       "id": 416,
@@ -33019,11 +33025,11 @@
           "in_stock": true,
           "title": "RM18 Fast-Acting Weed & Grass Killer Herbicide, Spray, 1-gallon",
           "image": "https://m.media-amazon.com/images/I/51XdehSrjhL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:57.204570+00:00",
+          "last_checked": "2026-12-04T10:00:42.469230+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Ragan and Massey, Inc.",
-          "price_seen_at": "2026-12-04T09:37:57.204602+00:00",
+          "price_seen_at": "2026-12-04T10:00:42.469264+00:00",
           "manual_verified": true,
           "package_quantity": 128.0,
           "package_unit": "fl oz",
@@ -33040,11 +33046,11 @@
         "in_stock": true,
         "title": "RM18 Fast-Acting Weed & Grass Killer Herbicide, Spray, 1-gallon",
         "image": "https://m.media-amazon.com/images/I/51XdehSrjhL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:57.204570+00:00",
+        "last_checked": "2026-12-04T10:00:42.469230+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Ragan and Massey, Inc.",
-        "price_seen_at": "2026-12-04T09:37:57.204602+00:00",
+        "price_seen_at": "2026-12-04T10:00:42.469264+00:00",
         "manual_verified": true,
         "package_quantity": 128.0,
         "package_unit": "fl oz",
@@ -33052,7 +33058,7 @@
         "price_per_unit": 0.34,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:57.204642+00:00"
+      "updated_at": "2026-12-04T10:00:42.469305+00:00"
     },
     {
       "id": 417,
@@ -33073,11 +33079,11 @@
           "in_stock": true,
           "title": "RM43 76502 32Oz Total Veg Control Glyph Imazapyr Weed Preventer, 0.25 - Gallon",
           "image": "https://m.media-amazon.com/images/I/51zaoIirlML._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:58.201362+00:00",
+          "last_checked": "2026-12-04T10:00:43.468025+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Ragan and Massey, Inc.",
-          "price_seen_at": "2026-12-04T09:37:58.201398+00:00",
+          "price_seen_at": "2026-12-04T10:00:43.468062+00:00",
           "manual_verified": true,
           "package_quantity": 32.0,
           "package_unit": "fl oz",
@@ -33094,11 +33100,11 @@
         "in_stock": true,
         "title": "RM43 76502 32Oz Total Veg Control Glyph Imazapyr Weed Preventer, 0.25 - Gallon",
         "image": "https://m.media-amazon.com/images/I/51zaoIirlML._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:58.201362+00:00",
+        "last_checked": "2026-12-04T10:00:43.468025+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Ragan and Massey, Inc.",
-        "price_seen_at": "2026-12-04T09:37:58.201398+00:00",
+        "price_seen_at": "2026-12-04T10:00:43.468062+00:00",
         "manual_verified": true,
         "package_quantity": 32.0,
         "package_unit": "fl oz",
@@ -33106,7 +33112,7 @@
         "price_per_unit": 1.25,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:58.201439+00:00"
+      "updated_at": "2026-12-04T10:00:43.468103+00:00"
     },
     {
       "id": 418,
@@ -33126,11 +33132,11 @@
           "in_stock": true,
           "title": "Atticus Sertay Herbicide (1.25 oz) - Sulfosulfuron Selective Weed Control | Southern Lawns - Post Emergent Weed Killer Sedge, Nutsedge, Kyllinga, Poa annua, Dallisgrass, Clover, Johnson grass & more",
           "image": "https://m.media-amazon.com/images/I/311mNUGIuDL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:37:59.219832+00:00",
+          "last_checked": "2026-12-04T10:00:44.455673+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Atticus EcoCore",
-          "price_seen_at": "2026-12-04T09:37:59.219863+00:00",
+          "price_seen_at": "2026-12-04T10:00:44.455710+00:00",
           "manual_verified": true,
           "package_quantity": 1.25,
           "package_unit": "oz",
@@ -33147,11 +33153,11 @@
         "in_stock": true,
         "title": "Atticus Sertay Herbicide (1.25 oz) - Sulfosulfuron Selective Weed Control | Southern Lawns - Post Emergent Weed Killer Sedge, Nutsedge, Kyllinga, Poa annua, Dallisgrass, Clover, Johnson grass & more",
         "image": "https://m.media-amazon.com/images/I/311mNUGIuDL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:37:59.219832+00:00",
+        "last_checked": "2026-12-04T10:00:44.455673+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Atticus EcoCore",
-        "price_seen_at": "2026-12-04T09:37:59.219863+00:00",
+        "price_seen_at": "2026-12-04T10:00:44.455710+00:00",
         "manual_verified": true,
         "package_quantity": 1.25,
         "package_unit": "oz",
@@ -33159,7 +33165,7 @@
         "price_per_unit": 74.39,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:37:59.219904+00:00"
+      "updated_at": "2026-12-04T10:00:44.455752+00:00"
     },
     {
       "id": 419,
@@ -33180,11 +33186,11 @@
           "in_stock": true,
           "title": "Lawn Weed Killer Concentrate 20 oz. PBI Gordon Corporation Selective Herbicides",
           "image": "https://m.media-amazon.com/images/I/41VAExJiuxL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:00.217413+00:00",
+          "last_checked": "2026-12-04T10:00:45.451491+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Lawn & Pest Control Supply",
-          "price_seen_at": "2026-12-04T09:38:00.217447+00:00",
+          "price_seen_at": "2026-12-04T10:00:45.451526+00:00",
           "manual_verified": true,
           "package_quantity": 20.0,
           "package_unit": "fl oz",
@@ -33195,7 +33201,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:00.217488+00:00"
+      "updated_at": "2026-12-04T10:00:45.451598+00:00"
     },
     {
       "id": 420,
@@ -33213,11 +33219,11 @@
           "in_stock": true,
           "title": "The Andersons Governor G Granular Lawn Growth Regulator - Covers up to 20,000 sq ft (34 lb)",
           "image": "https://m.media-amazon.com/images/I/41kAflrqrsL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:01.314196+00:00",
+          "last_checked": "2026-12-04T10:00:49.586339+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:38:01.314230+00:00",
+          "price_seen_at": "2026-12-04T10:00:49.586374+00:00",
           "manual_verified": true,
           "package_quantity": 34.0,
           "package_unit": "lb",
@@ -33234,11 +33240,11 @@
         "in_stock": true,
         "title": "The Andersons Governor G Granular Lawn Growth Regulator - Covers up to 20,000 sq ft (34 lb)",
         "image": "https://m.media-amazon.com/images/I/41kAflrqrsL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:01.314196+00:00",
+        "last_checked": "2026-12-04T10:00:49.586339+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Andersons Lawn",
-        "price_seen_at": "2026-12-04T09:38:01.314230+00:00",
+        "price_seen_at": "2026-12-04T10:00:49.586374+00:00",
         "manual_verified": true,
         "package_quantity": 34.0,
         "package_unit": "lb",
@@ -33246,7 +33252,7 @@
         "price_per_unit": 2.58,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:01.314271+00:00"
+      "updated_at": "2026-12-04T10:00:49.586415+00:00"
     },
     {
       "id": 421,
@@ -33266,11 +33272,11 @@
           "in_stock": true,
           "title": "Syngenta Primo MAXX Plant Growth Regulator PGR 1 gal- EPA Registration No. 100-937",
           "image": "https://m.media-amazon.com/images/I/31HpDD8RH5L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:02.320065+00:00",
+          "last_checked": "2026-12-04T10:00:50.591728+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Amazon.com",
-          "price_seen_at": "2026-12-04T09:38:02.320098+00:00",
+          "price_seen_at": "2026-12-04T10:00:50.591764+00:00",
           "manual_verified": true,
           "package_quantity": 128.0,
           "package_unit": "fl oz",
@@ -33287,11 +33293,11 @@
         "in_stock": true,
         "title": "Syngenta Primo MAXX Plant Growth Regulator PGR 1 gal- EPA Registration No. 100-937",
         "image": "https://m.media-amazon.com/images/I/31HpDD8RH5L._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:02.320065+00:00",
+        "last_checked": "2026-12-04T10:00:50.591728+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Amazon.com",
-        "price_seen_at": "2026-12-04T09:38:02.320098+00:00",
+        "price_seen_at": "2026-12-04T10:00:50.591764+00:00",
         "manual_verified": true,
         "package_quantity": 128.0,
         "package_unit": "fl oz",
@@ -33299,7 +33305,7 @@
         "price_per_unit": 3.08,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:02.320139+00:00"
+      "updated_at": "2026-12-04T10:00:50.591805+00:00"
     },
     {
       "id": 422,
@@ -33319,13 +33325,13 @@
           "in_stock": null,
           "title": "Groom PGR Turf Growth Regulator \u2013 Trinexapac-Ethyl (11.3%) Microemulsion for Lawns, Golf Courses & Sports Fields \u2013 Enhances Turf Quality, Stress Tolerance & Reduces Mowing",
           "image": "https://m.media-amazon.com/images/I/41W4ZVKSNxL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:06.303816+00:00",
+          "last_checked": "2026-12-04T10:00:51.636210+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:06.303850+00:00"
+      "updated_at": "2026-12-04T10:00:51.636242+00:00"
     },
     {
       "id": 423,
@@ -33345,11 +33351,11 @@
           "in_stock": true,
           "title": "Atticus Artavia 2 SC Azoxystrobin Fungicide (16oz) - Broad Spectrum Control | Control Brown Patch, Snow Mold, Pythium, Spring Dead Spot, Melting Out, Red Thread, and Many More Lawn and Landscape Diseases",
           "image": "https://m.media-amazon.com/images/I/31RhZkbPxCL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:07.368286+00:00",
+          "last_checked": "2026-12-04T10:00:52.552914+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Atticus EcoCore",
-          "price_seen_at": "2026-12-04T09:38:07.368323+00:00",
+          "price_seen_at": "2026-12-04T10:00:52.552949+00:00",
           "manual_verified": true,
           "package_quantity": 16.0,
           "package_unit": "fl oz",
@@ -33366,11 +33372,11 @@
         "in_stock": true,
         "title": "Atticus Artavia 2 SC Azoxystrobin Fungicide (16oz) - Broad Spectrum Control | Control Brown Patch, Snow Mold, Pythium, Spring Dead Spot, Melting Out, Red Thread, and Many More Lawn and Landscape Diseases",
         "image": "https://m.media-amazon.com/images/I/31RhZkbPxCL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:07.368286+00:00",
+        "last_checked": "2026-12-04T10:00:52.552914+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Atticus EcoCore",
-        "price_seen_at": "2026-12-04T09:38:07.368323+00:00",
+        "price_seen_at": "2026-12-04T10:00:52.552949+00:00",
         "manual_verified": true,
         "package_quantity": 16.0,
         "package_unit": "fl oz",
@@ -33378,7 +33384,7 @@
         "price_per_unit": 2.87,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:07.368387+00:00"
+      "updated_at": "2026-12-04T10:00:52.552992+00:00"
     },
     {
       "id": 424,
@@ -33398,11 +33404,11 @@
           "in_stock": true,
           "title": "Atticus Token SC Fungicide for Lawns (32oz) - Fludioxonil 11.8% | Control Anthracnose, Brown Patch, Snow Mold, Fusarium Patch and More in Lawns",
           "image": "https://m.media-amazon.com/images/I/31BJC5tJZSL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:08.292178+00:00",
+          "last_checked": "2026-12-04T10:00:53.549655+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Atticus EcoCore",
-          "price_seen_at": "2026-12-04T09:38:08.292213+00:00",
+          "price_seen_at": "2026-12-04T10:00:53.549692+00:00",
           "manual_verified": true,
           "package_quantity": 32.0,
           "package_unit": "fl oz",
@@ -33419,11 +33425,11 @@
         "in_stock": true,
         "title": "Atticus Token SC Fungicide for Lawns (32oz) - Fludioxonil 11.8% | Control Anthracnose, Brown Patch, Snow Mold, Fusarium Patch and More in Lawns",
         "image": "https://m.media-amazon.com/images/I/31BJC5tJZSL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:08.292178+00:00",
+        "last_checked": "2026-12-04T10:00:53.549655+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Atticus EcoCore",
-        "price_seen_at": "2026-12-04T09:38:08.292213+00:00",
+        "price_seen_at": "2026-12-04T10:00:53.549692+00:00",
         "manual_verified": true,
         "package_quantity": 32.0,
         "package_unit": "fl oz",
@@ -33431,7 +33437,7 @@
         "price_per_unit": 4.22,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:08.292256+00:00"
+      "updated_at": "2026-12-04T10:00:53.549732+00:00"
     },
     {
       "id": 425,
@@ -33449,11 +33455,11 @@
           "in_stock": true,
           "title": "Bonide Infuse Lawn & Landscape Systemic Disease Control, 7.5 lb. | Ready-to-Use Granules, Fungicide for Turf & Ornamentals",
           "image": "https://m.media-amazon.com/images/I/51swrgLs+bL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:09.419681+00:00",
+          "last_checked": "2026-12-04T10:00:54.602503+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Amazon.com",
-          "price_seen_at": "2026-12-04T09:38:09.419716+00:00",
+          "price_seen_at": "2026-12-04T10:00:54.602568+00:00",
           "manual_verified": true,
           "package_quantity": 7.5,
           "package_unit": "lb",
@@ -33470,11 +33476,11 @@
         "in_stock": true,
         "title": "Bonide Infuse Lawn & Landscape Systemic Disease Control, 7.5 lb. | Ready-to-Use Granules, Fungicide for Turf & Ornamentals",
         "image": "https://m.media-amazon.com/images/I/51swrgLs+bL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:09.419681+00:00",
+        "last_checked": "2026-12-04T10:00:54.602503+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Amazon.com",
-        "price_seen_at": "2026-12-04T09:38:09.419716+00:00",
+        "price_seen_at": "2026-12-04T10:00:54.602568+00:00",
         "manual_verified": true,
         "package_quantity": 7.5,
         "package_unit": "lb",
@@ -33482,7 +33488,7 @@
         "price_per_unit": 3.73,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:09.419759+00:00"
+      "updated_at": "2026-12-04T10:00:54.602615+00:00"
     },
     {
       "id": 426,
@@ -33498,45 +33504,45 @@
         {
           "retailer": "amazon",
           "retailer_name": "Amazon",
-          "price": 20.58,
+          "price": 20.8,
           "url": "https://www.amazon.com/dp/B076HW6S9K?tag=lawndominator-20",
           "in_stock": true,
           "title": "Bonide Revitalize Biofungicide, 16 oz Concentrate Disease Control for Organic Gardening, Controls Blight & Mold",
           "image": "https://m.media-amazon.com/images/I/41IzCyYHGiL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:10.481461+00:00",
+          "last_checked": "2026-12-04T10:00:55.761657+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
-          "seller": "supersonic supply",
-          "price_seen_at": "2026-12-04T09:38:10.481497+00:00",
+          "seller": "Monster Pets",
+          "price_seen_at": "2026-12-04T10:00:55.761695+00:00",
           "manual_verified": true,
           "package_quantity": 16.0,
           "package_unit": "fl oz",
           "package_label": "16 fl oz",
-          "price_per_unit": 1.29,
+          "price_per_unit": 1.3,
           "quality_verified": true
         }
       ],
       "best_price": {
         "retailer": "amazon",
         "retailer_name": "Amazon",
-        "price": 20.58,
+        "price": 20.8,
         "url": "https://www.amazon.com/dp/B076HW6S9K?tag=lawndominator-20",
         "in_stock": true,
         "title": "Bonide Revitalize Biofungicide, 16 oz Concentrate Disease Control for Organic Gardening, Controls Blight & Mold",
         "image": "https://m.media-amazon.com/images/I/41IzCyYHGiL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:10.481461+00:00",
+        "last_checked": "2026-12-04T10:00:55.761657+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
-        "seller": "supersonic supply",
-        "price_seen_at": "2026-12-04T09:38:10.481497+00:00",
+        "seller": "Monster Pets",
+        "price_seen_at": "2026-12-04T10:00:55.761695+00:00",
         "manual_verified": true,
         "package_quantity": 16.0,
         "package_unit": "fl oz",
         "package_label": "16 fl oz",
-        "price_per_unit": 1.29,
+        "price_per_unit": 1.3,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:10.481539+00:00"
+      "updated_at": "2026-12-04T10:00:55.761737+00:00"
     },
     {
       "id": 427,
@@ -33554,11 +33560,11 @@
           "in_stock": true,
           "title": "The Andersons DuoCide Professional-Grade Lawn Insect Control - Covers up to 9,000 sq ft (18 lb)",
           "image": "https://m.media-amazon.com/images/I/41UnKQztTFL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:11.277596+00:00",
+          "last_checked": "2026-12-04T10:00:59.619916+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:38:11.277633+00:00",
+          "price_seen_at": "2026-12-04T10:00:59.619952+00:00",
           "manual_verified": true,
           "package_quantity": 18.0,
           "package_unit": "lb",
@@ -33575,11 +33581,11 @@
         "in_stock": true,
         "title": "The Andersons DuoCide Professional-Grade Lawn Insect Control - Covers up to 9,000 sq ft (18 lb)",
         "image": "https://m.media-amazon.com/images/I/41UnKQztTFL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:11.277596+00:00",
+        "last_checked": "2026-12-04T10:00:59.619916+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Andersons Lawn",
-        "price_seen_at": "2026-12-04T09:38:11.277633+00:00",
+        "price_seen_at": "2026-12-04T10:00:59.619952+00:00",
         "manual_verified": true,
         "package_quantity": 18.0,
         "package_unit": "lb",
@@ -33587,7 +33593,7 @@
         "price_per_unit": 2.88,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:11.277675+00:00"
+      "updated_at": "2026-12-04T10:00:59.619993+00:00"
     },
     {
       "id": 428,
@@ -33607,11 +33613,11 @@
           "in_stock": true,
           "title": "Arena 50 WDG Insecticide 40oz",
           "image": "https://m.media-amazon.com/images/I/312YM5WrbFL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:12.261611+00:00",
+          "last_checked": "2026-12-04T10:01:00.635839+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "ITS Supply",
-          "price_seen_at": "2026-12-04T09:38:12.261643+00:00",
+          "price_seen_at": "2026-12-04T10:01:00.635872+00:00",
           "manual_verified": true,
           "package_quantity": 40.0,
           "package_unit": "oz",
@@ -33628,11 +33634,11 @@
         "in_stock": true,
         "title": "Arena 50 WDG Insecticide 40oz",
         "image": "https://m.media-amazon.com/images/I/312YM5WrbFL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:12.261611+00:00",
+        "last_checked": "2026-12-04T10:01:00.635839+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "ITS Supply",
-        "price_seen_at": "2026-12-04T09:38:12.261643+00:00",
+        "price_seen_at": "2026-12-04T10:01:00.635872+00:00",
         "manual_verified": true,
         "package_quantity": 40.0,
         "package_unit": "oz",
@@ -33640,7 +33646,7 @@
         "price_per_unit": 23.5,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:12.261685+00:00"
+      "updated_at": "2026-12-04T10:01:00.635913+00:00"
     },
     {
       "id": 429,
@@ -33660,11 +33666,11 @@
           "in_stock": true,
           "title": "Atticus Antapex WSG Insecticide (500g) Control Cockroaches, Ants, and More | Indoor and Outdoor Control of Cockroaches, Ants, Bed Bugs, Fleas, Spiders, and Many More Pests",
           "image": "https://m.media-amazon.com/images/I/31fauArUgHL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:13.284115+00:00",
+          "last_checked": "2026-12-04T10:01:01.624815+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Atticus EcoCore",
-          "price_seen_at": "2026-12-04T09:38:13.284151+00:00",
+          "price_seen_at": "2026-12-04T10:01:01.624851+00:00",
           "manual_verified": true,
           "quality_verified": true
         }
@@ -33677,15 +33683,15 @@
         "in_stock": true,
         "title": "Atticus Antapex WSG Insecticide (500g) Control Cockroaches, Ants, and More | Indoor and Outdoor Control of Cockroaches, Ants, Bed Bugs, Fleas, Spiders, and Many More Pests",
         "image": "https://m.media-amazon.com/images/I/31fauArUgHL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:13.284115+00:00",
+        "last_checked": "2026-12-04T10:01:01.624815+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Atticus EcoCore",
-        "price_seen_at": "2026-12-04T09:38:13.284151+00:00",
+        "price_seen_at": "2026-12-04T10:01:01.624851+00:00",
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:13.284191+00:00"
+      "updated_at": "2026-12-04T10:01:01.624892+00:00"
     },
     {
       "id": 430,
@@ -33703,11 +33709,11 @@
           "in_stock": true,
           "title": "Atticus Fervid Abamectin Insecticide/Miticide (32oz) - Kill Mites and More | Knockdown Control of Mites and Leafminers, Pests Stop Feeding Within Hours of Ingestion",
           "image": "https://m.media-amazon.com/images/I/31vFLmxjIkL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:14.262568+00:00",
+          "last_checked": "2026-12-04T10:01:02.637731+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Atticus EcoCore",
-          "price_seen_at": "2026-12-04T09:38:14.262602+00:00",
+          "price_seen_at": "2026-12-04T10:01:02.637767+00:00",
           "manual_verified": true,
           "package_quantity": 32.0,
           "package_unit": "fl oz",
@@ -33724,11 +33730,11 @@
         "in_stock": true,
         "title": "Atticus Fervid Abamectin Insecticide/Miticide (32oz) - Kill Mites and More | Knockdown Control of Mites and Leafminers, Pests Stop Feeding Within Hours of Ingestion",
         "image": "https://m.media-amazon.com/images/I/31vFLmxjIkL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:14.262568+00:00",
+        "last_checked": "2026-12-04T10:01:02.637731+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Atticus EcoCore",
-        "price_seen_at": "2026-12-04T09:38:14.262602+00:00",
+        "price_seen_at": "2026-12-04T10:01:02.637767+00:00",
         "manual_verified": true,
         "package_quantity": 32.0,
         "package_unit": "fl oz",
@@ -33736,7 +33742,7 @@
         "price_per_unit": 2.19,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:14.262642+00:00"
+      "updated_at": "2026-12-04T10:01:02.637809+00:00"
     },
     {
       "id": 431,
@@ -33756,11 +33762,11 @@
           "in_stock": true,
           "title": "Atticus Nixlo IGR Pyriproxyfen Concentrate (140ml) Insect Growth Regulator | Control Roaches, Ants, Ticks and More, Breaks the Insect Life Cycle by Preventing the Development of Eggs, Larvae, and Nymphs",
           "image": "https://m.media-amazon.com/images/I/21v5d8KUUoL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:18.345738+00:00",
+          "last_checked": "2026-12-04T10:01:03.660199+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Atticus EcoCore",
-          "price_seen_at": "2026-12-04T09:38:18.345776+00:00",
+          "price_seen_at": "2026-12-04T10:01:03.660236+00:00",
           "manual_verified": true,
           "quality_verified": true
         }
@@ -33773,15 +33779,15 @@
         "in_stock": true,
         "title": "Atticus Nixlo IGR Pyriproxyfen Concentrate (140ml) Insect Growth Regulator | Control Roaches, Ants, Ticks and More, Breaks the Insect Life Cycle by Preventing the Development of Eggs, Larvae, and Nymphs",
         "image": "https://m.media-amazon.com/images/I/21v5d8KUUoL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:18.345738+00:00",
+        "last_checked": "2026-12-04T10:01:03.660199+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Atticus EcoCore",
-        "price_seen_at": "2026-12-04T09:38:18.345776+00:00",
+        "price_seen_at": "2026-12-04T10:01:03.660236+00:00",
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:18.345817+00:00"
+      "updated_at": "2026-12-04T10:01:03.660276+00:00"
     },
     {
       "id": 432,
@@ -33801,11 +33807,11 @@
           "in_stock": true,
           "title": "BASF Alpine WSG Insecticide, Soluble Granules, Indoor Outdoor Pest Control | Easy to mix, Kills Ants, Flies, Bed Bugs, German Cockroaches \u2013 5 x 0.35 oz Packets (Each Makes 1 Gallon for 1,000 sq ft)",
           "image": "https://m.media-amazon.com/images/I/41mpnTtiFyL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:19.472008+00:00",
+          "last_checked": "2026-12-04T10:01:04.746900+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "superstoredeals",
-          "price_seen_at": "2026-12-04T09:38:19.472045+00:00",
+          "price_seen_at": "2026-12-04T10:01:04.746937+00:00",
           "manual_verified": true,
           "package_quantity": 1.75,
           "package_unit": "oz",
@@ -33822,11 +33828,11 @@
         "in_stock": true,
         "title": "BASF Alpine WSG Insecticide, Soluble Granules, Indoor Outdoor Pest Control | Easy to mix, Kills Ants, Flies, Bed Bugs, German Cockroaches \u2013 5 x 0.35 oz Packets (Each Makes 1 Gallon for 1,000 sq ft)",
         "image": "https://m.media-amazon.com/images/I/41mpnTtiFyL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:19.472008+00:00",
+        "last_checked": "2026-12-04T10:01:04.746900+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "superstoredeals",
-        "price_seen_at": "2026-12-04T09:38:19.472045+00:00",
+        "price_seen_at": "2026-12-04T10:01:04.746937+00:00",
         "manual_verified": true,
         "package_quantity": 1.75,
         "package_unit": "oz",
@@ -33834,7 +33840,7 @@
         "price_per_unit": 14.83,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:19.472087+00:00"
+      "updated_at": "2026-12-04T10:01:04.746978+00:00"
     },
     {
       "id": 433,
@@ -33852,18 +33858,18 @@
           "in_stock": true,
           "title": "NaturesGoodGuys Heterorhabditis Bacteriophora HB Nematodes, 25 Million | Targets Grubs, Japanese Beetles, Weevils and Ticks, Lawn and Garden Use, Safe Around Pets, Refrigerate Up to 30 Days",
           "image": "https://m.media-amazon.com/images/I/51X4bCpeTSL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:20.310982+00:00",
+          "last_checked": "2026-12-04T10:01:05.592954+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "NaturesGoodGuys",
-          "price_seen_at": "2026-12-04T09:38:20.311015+00:00",
+          "price_seen_at": "2026-12-04T10:01:05.592987+00:00",
           "manual_verified": true,
           "excluded": true,
           "exclude_reason": "offer does not match catalog product/formulation"
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:20.311054+00:00"
+      "updated_at": "2026-12-04T10:01:05.593027+00:00"
     },
     {
       "id": 434,
@@ -33883,11 +33889,11 @@
           "in_stock": true,
           "title": "BioAdvanced 24-Hour Grub Plus Insect Killer Outdoor for Lawns, Ant, Tick, 20-Pound Ready-to-Spread Granules, Standard Bag",
           "image": "https://m.media-amazon.com/images/I/51+dNC7ZD4L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:21.262133+00:00",
+          "last_checked": "2026-12-04T10:01:06.642170+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Triplenet Pricing INC",
-          "price_seen_at": "2026-12-04T09:38:21.262166+00:00",
+          "price_seen_at": "2026-12-04T10:01:06.642203+00:00",
           "manual_verified": true,
           "package_quantity": 20.0,
           "package_unit": "lb",
@@ -33904,11 +33910,11 @@
         "in_stock": true,
         "title": "BioAdvanced 24-Hour Grub Plus Insect Killer Outdoor for Lawns, Ant, Tick, 20-Pound Ready-to-Spread Granules, Standard Bag",
         "image": "https://m.media-amazon.com/images/I/51+dNC7ZD4L._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:21.262133+00:00",
+        "last_checked": "2026-12-04T10:01:06.642170+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Triplenet Pricing INC",
-        "price_seen_at": "2026-12-04T09:38:21.262166+00:00",
+        "price_seen_at": "2026-12-04T10:01:06.642203+00:00",
         "manual_verified": true,
         "package_quantity": 20.0,
         "package_unit": "lb",
@@ -33916,7 +33922,7 @@
         "price_per_unit": 3.26,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:21.262207+00:00"
+      "updated_at": "2026-12-04T10:01:06.642244+00:00"
     },
     {
       "id": 435,
@@ -33936,11 +33942,11 @@
           "in_stock": true,
           "title": "BioAdvanced Complete Brand Insect Killer Granules - 10 lb Bag | Kills Insects Above and Below Ground - Outdoor Insecticide - Up to 3 Months Protection",
           "image": "https://m.media-amazon.com/images/I/51cmofvPg2L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:22.322871+00:00",
+          "last_checked": "2026-12-04T10:01:07.635243+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Amazon.com",
-          "price_seen_at": "2026-12-04T09:38:22.322902+00:00",
+          "price_seen_at": "2026-12-04T10:01:07.635276+00:00",
           "manual_verified": true,
           "package_quantity": 10.0,
           "package_unit": "lb",
@@ -33957,11 +33963,11 @@
         "in_stock": true,
         "title": "BioAdvanced Complete Brand Insect Killer Granules - 10 lb Bag | Kills Insects Above and Below Ground - Outdoor Insecticide - Up to 3 Months Protection",
         "image": "https://m.media-amazon.com/images/I/51cmofvPg2L._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:22.322871+00:00",
+        "last_checked": "2026-12-04T10:01:07.635243+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Amazon.com",
-        "price_seen_at": "2026-12-04T09:38:22.322902+00:00",
+        "price_seen_at": "2026-12-04T10:01:07.635276+00:00",
         "manual_verified": true,
         "package_quantity": 10.0,
         "package_unit": "lb",
@@ -33969,7 +33975,7 @@
         "price_per_unit": 1.4,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:22.322941+00:00"
+      "updated_at": "2026-12-04T10:01:07.635317+00:00"
     },
     {
       "id": 436,
@@ -33989,11 +33995,11 @@
           "in_stock": true,
           "title": "Bonide Thuricide BT Concentrate, 16 oz | Ready-to-Mix Solution, Caterpillar Control, Worm Control, Moth Control, Home Garden",
           "image": "https://m.media-amazon.com/images/I/41tNwHaoDfL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:23.442786+00:00",
+          "last_checked": "2026-12-04T10:01:08.735433+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Amazon.com",
-          "price_seen_at": "2026-12-04T09:38:23.442822+00:00",
+          "price_seen_at": "2026-12-04T10:01:08.735470+00:00",
           "manual_verified": true,
           "package_quantity": 16.0,
           "package_unit": "fl oz",
@@ -34010,11 +34016,11 @@
         "in_stock": true,
         "title": "Bonide Thuricide BT Concentrate, 16 oz | Ready-to-Mix Solution, Caterpillar Control, Worm Control, Moth Control, Home Garden",
         "image": "https://m.media-amazon.com/images/I/41tNwHaoDfL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:23.442786+00:00",
+        "last_checked": "2026-12-04T10:01:08.735433+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Amazon.com",
-        "price_seen_at": "2026-12-04T09:38:23.442822+00:00",
+        "price_seen_at": "2026-12-04T10:01:08.735470+00:00",
         "manual_verified": true,
         "package_quantity": 16.0,
         "package_unit": "fl oz",
@@ -34022,7 +34028,7 @@
         "price_per_unit": 0.87,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:23.442862+00:00"
+      "updated_at": "2026-12-04T10:01:08.735510+00:00"
     },
     {
       "id": 437,
@@ -34042,11 +34048,11 @@
           "in_stock": true,
           "title": "Caravan G Granular 30lb- Insecticide & Fungicide",
           "image": "https://m.media-amazon.com/images/I/41d-IMIOjRL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:24.481857+00:00",
+          "last_checked": "2026-12-04T10:01:09.657084+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "ePest",
-          "price_seen_at": "2026-12-04T09:38:24.481895+00:00",
+          "price_seen_at": "2026-12-04T10:01:09.657118+00:00",
           "manual_verified": true,
           "package_quantity": 30.0,
           "package_unit": "lb",
@@ -34063,11 +34069,11 @@
         "in_stock": true,
         "title": "Caravan G Granular 30lb- Insecticide & Fungicide",
         "image": "https://m.media-amazon.com/images/I/41d-IMIOjRL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:24.481857+00:00",
+        "last_checked": "2026-12-04T10:01:09.657084+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "ePest",
-        "price_seen_at": "2026-12-04T09:38:24.481895+00:00",
+        "price_seen_at": "2026-12-04T10:01:09.657118+00:00",
         "manual_verified": true,
         "package_quantity": 30.0,
         "package_unit": "lb",
@@ -34075,7 +34081,7 @@
         "price_per_unit": 2.91,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:24.481937+00:00"
+      "updated_at": "2026-12-04T10:01:09.657159+00:00"
     },
     {
       "id": 438,
@@ -34093,11 +34099,11 @@
           "in_stock": true,
           "title": "Harris Diatomaceous Earth Food Grade, 5lb with Powder Duster Included in the Bag, OMRI Listed Approved for Organic Use",
           "image": "https://m.media-amazon.com/images/I/51HbMBtjRwL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:25.344071+00:00",
+          "last_checked": "2026-12-04T10:01:13.736235+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "PF Harris",
-          "price_seen_at": "2026-12-04T09:38:25.344106+00:00",
+          "price_seen_at": "2026-12-04T10:01:13.736271+00:00",
           "manual_verified": true,
           "package_quantity": 5.0,
           "package_unit": "lb",
@@ -34114,11 +34120,11 @@
         "in_stock": true,
         "title": "Harris Diatomaceous Earth Food Grade, 5lb with Powder Duster Included in the Bag, OMRI Listed Approved for Organic Use",
         "image": "https://m.media-amazon.com/images/I/51HbMBtjRwL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:25.344071+00:00",
+        "last_checked": "2026-12-04T10:01:13.736235+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "PF Harris",
-        "price_seen_at": "2026-12-04T09:38:25.344106+00:00",
+        "price_seen_at": "2026-12-04T10:01:13.736271+00:00",
         "manual_verified": true,
         "package_quantity": 5.0,
         "package_unit": "lb",
@@ -34126,7 +34132,7 @@
         "price_per_unit": 6.0,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:25.344147+00:00"
+      "updated_at": "2026-12-04T10:01:13.736313+00:00"
     },
     {
       "id": 439,
@@ -34146,13 +34152,13 @@
           "in_stock": null,
           "title": "DeltaGard G Granular Insecticide for Lawns | Easy to Apply Coverage | Outdoor Yard and Perimeter Insect Control Granules",
           "image": "https://m.media-amazon.com/images/I/4186qDPigzL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:26.266580+00:00",
+          "last_checked": "2026-12-04T10:01:14.648109+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:26.266613+00:00"
+      "updated_at": "2026-12-04T10:01:14.648141+00:00"
     },
     {
       "id": 440,
@@ -34172,11 +34178,11 @@
           "in_stock": true,
           "title": "Grubs Away Imidacloprid 0.5G Insect Control, 9 Pounds",
           "image": "https://m.media-amazon.com/images/I/416rdXOJOyL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:27.307167+00:00",
+          "last_checked": "2026-12-04T10:01:15.677379+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Dibbs Farms",
-          "price_seen_at": "2026-12-04T09:38:27.307202+00:00",
+          "price_seen_at": "2026-12-04T10:01:15.677412+00:00",
           "manual_verified": true,
           "package_quantity": 9.0,
           "package_unit": "lb",
@@ -34193,11 +34199,11 @@
         "in_stock": true,
         "title": "Grubs Away Imidacloprid 0.5G Insect Control, 9 Pounds",
         "image": "https://m.media-amazon.com/images/I/416rdXOJOyL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:27.307167+00:00",
+        "last_checked": "2026-12-04T10:01:15.677379+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Dibbs Farms",
-        "price_seen_at": "2026-12-04T09:38:27.307202+00:00",
+        "price_seen_at": "2026-12-04T10:01:15.677412+00:00",
         "manual_verified": true,
         "package_quantity": 9.0,
         "package_unit": "lb",
@@ -34205,7 +34211,7 @@
         "price_per_unit": 4.38,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:27.307245+00:00"
+      "updated_at": "2026-12-04T10:01:15.677452+00:00"
     },
     {
       "id": 441,
@@ -34225,11 +34231,11 @@
           "in_stock": true,
           "title": "St. Gabriel Organics Milky Spore Powder Grub Control, 40oz | Natural, Organic, Long-Lasting, Japanese Beetle Grub Repellent for Lawns, Garden Beds & Mulch, Covers 10,000 sq ft",
           "image": "https://m.media-amazon.com/images/I/41nDEt1bPWL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:28.370024+00:00",
+          "last_checked": "2026-12-04T10:01:16.881988+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Esbenshades Garden Center",
-          "price_seen_at": "2026-12-04T09:38:28.370060+00:00",
+          "price_seen_at": "2026-12-04T10:01:16.882024+00:00",
           "manual_verified": true,
           "package_quantity": 40.0,
           "package_unit": "oz",
@@ -34246,11 +34252,11 @@
         "in_stock": true,
         "title": "St. Gabriel Organics Milky Spore Powder Grub Control, 40oz | Natural, Organic, Long-Lasting, Japanese Beetle Grub Repellent for Lawns, Garden Beds & Mulch, Covers 10,000 sq ft",
         "image": "https://m.media-amazon.com/images/I/41nDEt1bPWL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:28.370024+00:00",
+        "last_checked": "2026-12-04T10:01:16.881988+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Esbenshades Garden Center",
-        "price_seen_at": "2026-12-04T09:38:28.370060+00:00",
+        "price_seen_at": "2026-12-04T10:01:16.882024+00:00",
         "manual_verified": true,
         "package_quantity": 40.0,
         "package_unit": "oz",
@@ -34258,7 +34264,7 @@
         "price_per_unit": 2.24,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:28.370101+00:00"
+      "updated_at": "2026-12-04T10:01:16.882065+00:00"
     },
     {
       "id": 442,
@@ -34276,7 +34282,7 @@
           "in_stock": false,
           "title": "Ortho BugClear Lawn Insect Killer - Kills Ants, Spiders, Fleas, Ticks, Armyworms & More, Creates a 3 Month Bug Barrier, For Lawn & Outdoor Home Garden Use, Treats up to 10,000 sq. ft., 10 lb.",
           "image": "https://m.media-amazon.com/images/I/51FTNSlX5QL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:29.266226+00:00",
+          "last_checked": "2026-12-04T10:01:17.648662+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 10.0,
@@ -34285,7 +34291,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:29.266261+00:00"
+      "updated_at": "2026-12-04T10:01:17.648698+00:00"
     },
     {
       "id": 443,
@@ -34303,11 +34309,11 @@
           "in_stock": true,
           "title": "Ortho Home Defense Insect Killer for Lawns Granules - Treats up to 10,000 sq. ft., Lawn Insect Killer Kills Ants, Ticks, Fleas, Spiders, Centipedes & Other Listed Bugs, Fast Acting, 10 lbs.",
           "image": "https://m.media-amazon.com/images/I/41mwrZuiLEL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:30.323016+00:00",
+          "last_checked": "2026-12-04T10:01:18.698048+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Raikama Warehouse",
-          "price_seen_at": "2026-12-04T09:38:30.323052+00:00",
+          "price_seen_at": "2026-12-04T10:01:18.698080+00:00",
           "manual_verified": true,
           "package_quantity": 10.0,
           "package_unit": "lb",
@@ -34324,11 +34330,11 @@
         "in_stock": true,
         "title": "Ortho Home Defense Insect Killer for Lawns Granules - Treats up to 10,000 sq. ft., Lawn Insect Killer Kills Ants, Ticks, Fleas, Spiders, Centipedes & Other Listed Bugs, Fast Acting, 10 lbs.",
         "image": "https://m.media-amazon.com/images/I/41mwrZuiLEL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:30.323016+00:00",
+        "last_checked": "2026-12-04T10:01:18.698048+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Raikama Warehouse",
-        "price_seen_at": "2026-12-04T09:38:30.323052+00:00",
+        "price_seen_at": "2026-12-04T10:01:18.698080+00:00",
         "manual_verified": true,
         "package_quantity": 10.0,
         "package_unit": "lb",
@@ -34336,7 +34342,7 @@
         "price_per_unit": 4.29,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:30.323093+00:00"
+      "updated_at": "2026-12-04T10:01:18.698122+00:00"
     },
     {
       "id": 444,
@@ -34354,11 +34360,11 @@
           "in_stock": true,
           "title": "Scotts GrubEx1 Season Long Grub Killer, 5,000 sq. ft. | Protects Lawns Up to 4 Months, Treats 5,000 sq. ft.",
           "image": "https://m.media-amazon.com/images/I/41vLRIqeMiL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:31.291319+00:00",
+          "last_checked": "2026-12-04T10:01:19.649209+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Amazon.com",
-          "price_seen_at": "2026-12-04T09:38:31.291378+00:00",
+          "price_seen_at": "2026-12-04T10:01:19.649245+00:00",
           "manual_verified": true,
           "quality_verified": true
         }
@@ -34371,15 +34377,15 @@
         "in_stock": true,
         "title": "Scotts GrubEx1 Season Long Grub Killer, 5,000 sq. ft. | Protects Lawns Up to 4 Months, Treats 5,000 sq. ft.",
         "image": "https://m.media-amazon.com/images/I/41vLRIqeMiL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:31.291319+00:00",
+        "last_checked": "2026-12-04T10:01:19.649209+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Amazon.com",
-        "price_seen_at": "2026-12-04T09:38:31.291378+00:00",
+        "price_seen_at": "2026-12-04T10:01:19.649245+00:00",
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:31.291421+00:00"
+      "updated_at": "2026-12-04T10:01:19.649286+00:00"
     },
     {
       "id": 445,
@@ -34399,7 +34405,7 @@
           "in_stock": false,
           "title": "Monterey LG6150 Garden Insect Spray, Insecticide & Pesticide with Spinosad Concentrate, 16 oz",
           "image": "https://m.media-amazon.com/images/I/41N+CmcMOHL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:32.373701+00:00",
+          "last_checked": "2026-12-04T10:01:23.812594+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 16.0,
@@ -34408,7 +34414,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:32.373736+00:00"
+      "updated_at": "2026-12-04T10:01:23.812629+00:00"
     },
     {
       "id": 446,
@@ -34428,11 +34434,11 @@
           "in_stock": true,
           "title": "Advion Insect Granular Bait, 1-lb. Shaker Bottle, Effective Insect Granular Bait, Formulated with 0.22% Indoxacarb, Outdoor Use, for Control of Prevailing Perimeter Pests",
           "image": "https://m.media-amazon.com/images/I/41FmgfgicrL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:33.407290+00:00",
+          "last_checked": "2026-12-04T10:01:24.878994+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Amazon.com",
-          "price_seen_at": "2026-12-04T09:38:33.407324+00:00",
+          "price_seen_at": "2026-12-04T10:01:24.879029+00:00",
           "manual_verified": true,
           "package_quantity": 1.0,
           "package_unit": "lb",
@@ -34449,11 +34455,11 @@
         "in_stock": true,
         "title": "Advion Insect Granular Bait, 1-lb. Shaker Bottle, Effective Insect Granular Bait, Formulated with 0.22% Indoxacarb, Outdoor Use, for Control of Prevailing Perimeter Pests",
         "image": "https://m.media-amazon.com/images/I/41FmgfgicrL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:33.407290+00:00",
+        "last_checked": "2026-12-04T10:01:24.878994+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Amazon.com",
-        "price_seen_at": "2026-12-04T09:38:33.407324+00:00",
+        "price_seen_at": "2026-12-04T10:01:24.879029+00:00",
         "manual_verified": true,
         "package_quantity": 1.0,
         "package_unit": "lb",
@@ -34461,7 +34467,7 @@
         "price_per_unit": 25.05,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:33.407395+00:00"
+      "updated_at": "2026-12-04T10:01:24.879071+00:00"
     },
     {
       "id": 447,
@@ -34479,7 +34485,7 @@
           "in_stock": false,
           "title": "FMC Talstar Xtra Granular Insecticide - 1 Bag (25 lb.)",
           "image": "https://m.media-amazon.com/images/I/41zcDCVvG6L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:37.378930+00:00",
+          "last_checked": "2026-12-04T10:01:25.810759+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 25.0,
@@ -34488,7 +34494,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:37.378966+00:00"
+      "updated_at": "2026-12-04T10:01:25.810794+00:00"
     },
     {
       "id": 448,
@@ -34509,11 +34515,11 @@
           "in_stock": true,
           "title": "Control Solutions Tekko Pro Insect Growth Regulator Concentrate 16 ounces (1 Pint)",
           "image": "https://m.media-amazon.com/images/I/41sXvud2mfL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:38.439171+00:00",
+          "last_checked": "2026-12-04T10:01:26.855373+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "ePest",
-          "price_seen_at": "2026-12-04T09:38:38.439205+00:00",
+          "price_seen_at": "2026-12-04T10:01:26.855407+00:00",
           "manual_verified": true,
           "package_quantity": 16.0,
           "package_unit": "fl oz",
@@ -34530,11 +34536,11 @@
         "in_stock": true,
         "title": "Control Solutions Tekko Pro Insect Growth Regulator Concentrate 16 ounces (1 Pint)",
         "image": "https://m.media-amazon.com/images/I/41sXvud2mfL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:38.439171+00:00",
+        "last_checked": "2026-12-04T10:01:26.855373+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "ePest",
-        "price_seen_at": "2026-12-04T09:38:38.439205+00:00",
+        "price_seen_at": "2026-12-04T10:01:26.855407+00:00",
         "manual_verified": true,
         "package_quantity": 16.0,
         "package_unit": "fl oz",
@@ -34542,7 +34548,7 @@
         "price_per_unit": 3.81,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:38.439248+00:00"
+      "updated_at": "2026-12-04T10:01:26.855448+00:00"
     },
     {
       "id": 449,
@@ -34562,7 +34568,7 @@
           "in_stock": false,
           "title": "ZOECON Extinguish Plus Fire Ant Bait - 1 jug (1.5 lbs)",
           "image": "https://m.media-amazon.com/images/I/416OkYyFAfL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:39.381575+00:00",
+          "last_checked": "2026-12-04T10:01:27.767888+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 1.5,
@@ -34571,7 +34577,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:39.381609+00:00"
+      "updated_at": "2026-12-04T10:01:27.767921+00:00"
     },
     {
       "id": 450,
@@ -34591,11 +34597,11 @@
           "in_stock": true,
           "title": "The Andersons Core 24-6-12 Professional-Grade All-Purpose Lawn Fertilizer - 18 lbs. Covers up to 6,200 sq. ft.",
           "image": "https://m.media-amazon.com/images/I/41vvOUIkkxL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:40.417757+00:00",
+          "last_checked": "2026-12-04T10:01:31.897851+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:38:40.417793+00:00",
+          "price_seen_at": "2026-12-04T10:01:31.897886+00:00",
           "manual_verified": true,
           "package_quantity": 18.0,
           "package_unit": "lb",
@@ -34612,11 +34618,11 @@
         "in_stock": true,
         "title": "The Andersons Core 24-6-12 Professional-Grade All-Purpose Lawn Fertilizer - 18 lbs. Covers up to 6,200 sq. ft.",
         "image": "https://m.media-amazon.com/images/I/41vvOUIkkxL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:40.417757+00:00",
+        "last_checked": "2026-12-04T10:01:31.897851+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Andersons Lawn",
-        "price_seen_at": "2026-12-04T09:38:40.417793+00:00",
+        "price_seen_at": "2026-12-04T10:01:31.897886+00:00",
         "manual_verified": true,
         "package_quantity": 18.0,
         "package_unit": "lb",
@@ -34624,7 +34630,7 @@
         "price_per_unit": 2.66,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:40.417836+00:00"
+      "updated_at": "2026-12-04T10:01:31.897926+00:00"
     },
     {
       "id": 451,
@@ -34644,11 +34650,11 @@
           "in_stock": true,
           "title": "The Andersons Foltec LQ Classic 18-3-6 Liquid Lawn Fertilizer with Micronutrients Copper, Iron, Manganese and Zinc - Treats up to 3,500 sq ft (32 fl oz)",
           "image": "https://m.media-amazon.com/images/I/41CczTbF0YL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:41.371684+00:00",
+          "last_checked": "2026-12-04T10:01:32.899948+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:38:41.371721+00:00",
+          "price_seen_at": "2026-12-04T10:01:32.899980+00:00",
           "manual_verified": true,
           "package_quantity": 32.0,
           "package_unit": "fl oz",
@@ -34665,11 +34671,11 @@
         "in_stock": true,
         "title": "The Andersons Foltec LQ Classic 18-3-6 Liquid Lawn Fertilizer with Micronutrients Copper, Iron, Manganese and Zinc - Treats up to 3,500 sq ft (32 fl oz)",
         "image": "https://m.media-amazon.com/images/I/41CczTbF0YL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:41.371684+00:00",
+        "last_checked": "2026-12-04T10:01:32.899948+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Andersons Lawn",
-        "price_seen_at": "2026-12-04T09:38:41.371721+00:00",
+        "price_seen_at": "2026-12-04T10:01:32.899980+00:00",
         "manual_verified": true,
         "package_quantity": 32.0,
         "package_unit": "fl oz",
@@ -34677,7 +34683,7 @@
         "price_per_unit": 1.0,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:41.371764+00:00"
+      "updated_at": "2026-12-04T10:01:32.900022+00:00"
     },
     {
       "id": 452,
@@ -34697,11 +34703,11 @@
           "in_stock": true,
           "title": "The Andersons Premium New Lawn Starter 20-27-5 Fertilizer - Covers up to 5,000 sq ft (18 lb)",
           "image": "https://m.media-amazon.com/images/I/41IUvlv1vgL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:42.457305+00:00",
+          "last_checked": "2026-12-04T10:01:36.904360+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:38:42.457366+00:00",
+          "price_seen_at": "2026-12-04T10:01:36.904396+00:00",
           "manual_verified": true,
           "package_quantity": 18.0,
           "package_unit": "lb",
@@ -34718,11 +34724,11 @@
         "in_stock": true,
         "title": "The Andersons Premium New Lawn Starter 20-27-5 Fertilizer - Covers up to 5,000 sq ft (18 lb)",
         "image": "https://m.media-amazon.com/images/I/41IUvlv1vgL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:42.457305+00:00",
+        "last_checked": "2026-12-04T10:01:36.904360+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Andersons Lawn",
-        "price_seen_at": "2026-12-04T09:38:42.457366+00:00",
+        "price_seen_at": "2026-12-04T10:01:36.904396+00:00",
         "manual_verified": true,
         "package_quantity": 18.0,
         "package_unit": "lb",
@@ -34730,7 +34736,7 @@
         "price_per_unit": 2.55,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:42.457410+00:00"
+      "updated_at": "2026-12-04T10:01:36.904437+00:00"
     },
     {
       "id": 453,
@@ -34748,11 +34754,11 @@
           "in_stock": true,
           "title": "The Andersons Premium Fall Lawn Food 24-0-14 Fertilizer 5,000 sq ft Bag",
           "image": "https://m.media-amazon.com/images/I/41UW1ebyQrL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:43.425226+00:00",
+          "last_checked": "2026-12-04T10:01:37.995060+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:38:43.425263+00:00",
+          "price_seen_at": "2026-12-04T10:01:37.995095+00:00",
           "manual_verified": true,
           "quality_verified": true
         }
@@ -34765,15 +34771,15 @@
         "in_stock": true,
         "title": "The Andersons Premium Fall Lawn Food 24-0-14 Fertilizer 5,000 sq ft Bag",
         "image": "https://m.media-amazon.com/images/I/41UW1ebyQrL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:43.425226+00:00",
+        "last_checked": "2026-12-04T10:01:37.995060+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Andersons Lawn",
-        "price_seen_at": "2026-12-04T09:38:43.425263+00:00",
+        "price_seen_at": "2026-12-04T10:01:37.995095+00:00",
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:43.425303+00:00"
+      "updated_at": "2026-12-04T10:01:37.995137+00:00"
     },
     {
       "id": 454,
@@ -34791,7 +34797,7 @@
           "in_stock": false,
           "title": "Down To Earth All Natural Fertilizers Organic Bio-Turf - 8-3-5, 25 lb | Granular Lawn Food for Grass, Landscape, Ornamentals, Works with Lawn Spreaders, Trees and Shrubs, High in Nitrogen",
           "image": "https://m.media-amazon.com/images/I/51gSF1fzJ7L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:44.340426+00:00",
+          "last_checked": "2026-12-04T10:01:38.906880+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 25.0,
@@ -34800,7 +34806,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:44.340460+00:00"
+      "updated_at": "2026-12-04T10:01:38.906914+00:00"
     },
     {
       "id": 455,
@@ -34818,11 +34824,11 @@
           "in_stock": true,
           "title": "Espoma Lawn Food for All Seasons. Rich in Natural Organics 15-0-5 Analysis; 20 lbs. Covers up to 6,000 Square feet. Bio-Tone Formula with Slow Release Nitrogen and Non-Staining Iron.",
           "image": "https://m.media-amazon.com/images/I/51zw7rayG1L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:45.519533+00:00",
+          "last_checked": "2026-12-04T10:01:40.113024+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "SellQor",
-          "price_seen_at": "2026-12-04T09:38:45.519571+00:00",
+          "price_seen_at": "2026-12-04T10:01:40.113059+00:00",
           "manual_verified": true,
           "package_quantity": 20.0,
           "package_unit": "lb",
@@ -34839,11 +34845,11 @@
         "in_stock": true,
         "title": "Espoma Lawn Food for All Seasons. Rich in Natural Organics 15-0-5 Analysis; 20 lbs. Covers up to 6,000 Square feet. Bio-Tone Formula with Slow Release Nitrogen and Non-Staining Iron.",
         "image": "https://m.media-amazon.com/images/I/51zw7rayG1L._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:45.519533+00:00",
+        "last_checked": "2026-12-04T10:01:40.113024+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "SellQor",
-        "price_seen_at": "2026-12-04T09:38:45.519571+00:00",
+        "price_seen_at": "2026-12-04T10:01:40.113059+00:00",
         "manual_verified": true,
         "package_quantity": 20.0,
         "package_unit": "lb",
@@ -34851,7 +34857,7 @@
         "price_per_unit": 1.96,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:45.519613+00:00"
+      "updated_at": "2026-12-04T10:01:40.113100+00:00"
     },
     {
       "id": 456,
@@ -34869,7 +34875,7 @@
           "in_stock": false,
           "title": "Espoma Organic Spring Lawn Booster 8-0-0 Natural & Organic Lawn Fertilizer. Long Lasting Slow-Release Nitrogen Enhanced with Calcium. 30 lb. Bag Covers up to 5,000 Sq. Ft.",
           "image": "https://m.media-amazon.com/images/I/51vPj9IpEQL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:46.379581+00:00",
+          "last_checked": "2026-12-04T10:01:40.982882+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 30.0,
@@ -34878,7 +34884,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:46.379613+00:00"
+      "updated_at": "2026-12-04T10:01:40.982916+00:00"
     },
     {
       "id": 457,
@@ -34898,11 +34904,11 @@
           "in_stock": true,
           "title": "Turf-Tone Fall Winterizer 8-0-5 Natural & Organic Lawn Food. Long Lasting Organic Nitrogen & Potassium for a Winter Strong Lawn. 30 lb. Bag Covers up to 5,000 Sq. Ft.",
           "image": "https://m.media-amazon.com/images/I/51QjoAX2F3L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:47.402185+00:00",
+          "last_checked": "2026-12-04T10:01:41.968213+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Esbenshades Garden Center",
-          "price_seen_at": "2026-12-04T09:38:47.402220+00:00",
+          "price_seen_at": "2026-12-04T10:01:41.968246+00:00",
           "manual_verified": true,
           "package_quantity": 30.0,
           "package_unit": "lb",
@@ -34919,11 +34925,11 @@
         "in_stock": true,
         "title": "Turf-Tone Fall Winterizer 8-0-5 Natural & Organic Lawn Food. Long Lasting Organic Nitrogen & Potassium for a Winter Strong Lawn. 30 lb. Bag Covers up to 5,000 Sq. Ft.",
         "image": "https://m.media-amazon.com/images/I/51QjoAX2F3L._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:47.402185+00:00",
+        "last_checked": "2026-12-04T10:01:41.968213+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Esbenshades Garden Center",
-        "price_seen_at": "2026-12-04T09:38:47.402220+00:00",
+        "price_seen_at": "2026-12-04T10:01:41.968246+00:00",
         "manual_verified": true,
         "package_quantity": 30.0,
         "package_unit": "lb",
@@ -34931,7 +34937,7 @@
         "price_per_unit": 2.17,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:47.402263+00:00"
+      "updated_at": "2026-12-04T10:01:41.968287+00:00"
     },
     {
       "id": 458,
@@ -34951,11 +34957,11 @@
           "in_stock": true,
           "title": "Turf-Tone Lawn Starter Natural & Organic Starter Fertilizer. with Long Lasting, Nitrogen, Phosphorus and Our Bio-Tone Formula. 30 lb. Bag Covers up to 3,000 Sq. Ft.",
           "image": "https://m.media-amazon.com/images/I/515rb71+JVL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:48.441706+00:00",
+          "last_checked": "2026-12-04T10:01:43.045171+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Esbenshades Garden Center",
-          "price_seen_at": "2026-12-04T09:38:48.441741+00:00",
+          "price_seen_at": "2026-12-04T10:01:43.045203+00:00",
           "manual_verified": true,
           "package_quantity": 30.0,
           "package_unit": "lb",
@@ -34972,11 +34978,11 @@
         "in_stock": true,
         "title": "Turf-Tone Lawn Starter Natural & Organic Starter Fertilizer. with Long Lasting, Nitrogen, Phosphorus and Our Bio-Tone Formula. 30 lb. Bag Covers up to 3,000 Sq. Ft.",
         "image": "https://m.media-amazon.com/images/I/515rb71+JVL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:48.441706+00:00",
+        "last_checked": "2026-12-04T10:01:43.045171+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Esbenshades Garden Center",
-        "price_seen_at": "2026-12-04T09:38:48.441741+00:00",
+        "price_seen_at": "2026-12-04T10:01:43.045203+00:00",
         "manual_verified": true,
         "package_quantity": 30.0,
         "package_unit": "lb",
@@ -34984,7 +34990,7 @@
         "price_per_unit": 1.53,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:48.441783+00:00"
+      "updated_at": "2026-12-04T10:01:43.045243+00:00"
     },
     {
       "id": 459,
@@ -35002,11 +35008,11 @@
           "in_stock": true,
           "title": "Fertilome (10906) New Lawn Starter Fertilizer 9-13-7, 20 lbs | 9-13-7 seed & sod starter - Develops roots before rapid growth, safe for new lawns - Lawn starters",
           "image": "https://m.media-amazon.com/images/I/41538GL2qOL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:49.431394+00:00",
+          "last_checked": "2026-12-04T10:01:43.981949+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Hearthshire",
-          "price_seen_at": "2026-12-04T09:38:49.431430+00:00",
+          "price_seen_at": "2026-12-04T10:01:43.981983+00:00",
           "manual_verified": true,
           "package_quantity": 20.0,
           "package_unit": "lb",
@@ -35023,11 +35029,11 @@
         "in_stock": true,
         "title": "Fertilome (10906) New Lawn Starter Fertilizer 9-13-7, 20 lbs | 9-13-7 seed & sod starter - Develops roots before rapid growth, safe for new lawns - Lawn starters",
         "image": "https://m.media-amazon.com/images/I/41538GL2qOL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:49.431394+00:00",
+        "last_checked": "2026-12-04T10:01:43.981949+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Hearthshire",
-        "price_seen_at": "2026-12-04T09:38:49.431430+00:00",
+        "price_seen_at": "2026-12-04T10:01:43.981983+00:00",
         "manual_verified": true,
         "package_quantity": 20.0,
         "package_unit": "lb",
@@ -35035,7 +35041,7 @@
         "price_per_unit": 1.9,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:49.431473+00:00"
+      "updated_at": "2026-12-04T10:01:43.982025+00:00"
     },
     {
       "id": 460,
@@ -35055,11 +35061,11 @@
           "in_stock": true,
           "title": "Gordon's\u00ae Triple 10 Liquid Fertilizer 10-10-10, 1 Gallon",
           "image": "https://m.media-amazon.com/images/I/31HUhaDKasL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:50.437325+00:00",
+          "last_checked": "2026-12-04T10:01:45.018881+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Hearthshire",
-          "price_seen_at": "2026-12-04T09:38:50.437382+00:00",
+          "price_seen_at": "2026-12-04T10:01:45.018917+00:00",
           "manual_verified": true,
           "package_quantity": 128.0,
           "package_unit": "fl oz",
@@ -35076,11 +35082,11 @@
         "in_stock": true,
         "title": "Gordon's\u00ae Triple 10 Liquid Fertilizer 10-10-10, 1 Gallon",
         "image": "https://m.media-amazon.com/images/I/31HUhaDKasL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:50.437325+00:00",
+        "last_checked": "2026-12-04T10:01:45.018881+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Hearthshire",
-        "price_seen_at": "2026-12-04T09:38:50.437382+00:00",
+        "price_seen_at": "2026-12-04T10:01:45.018917+00:00",
         "manual_verified": true,
         "package_quantity": 128.0,
         "package_unit": "fl oz",
@@ -35088,7 +35094,7 @@
         "price_per_unit": 0.4,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:50.437425+00:00"
+      "updated_at": "2026-12-04T10:01:45.018960+00:00"
     },
     {
       "id": 461,
@@ -35108,13 +35114,13 @@
           "in_stock": null,
           "title": "Grower's Honey Plant Based Amino Acid Plant Growth Fuel for Huge vegetative Growth, Bigger Flowers, Jumbo Fruits and Vegetables",
           "image": "https://m.media-amazon.com/images/I/412UGbJ07xL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:51.342834+00:00",
+          "last_checked": "2026-12-04T10:01:45.929639+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:51.342867+00:00"
+      "updated_at": "2026-12-04T10:01:45.929673+00:00"
     },
     {
       "id": 462,
@@ -35135,11 +35141,11 @@
           "in_stock": true,
           "title": "Medina HastaGro 12-4-8 Liquid Lawn Fertilizer, Hose-End, 1 Qt - 4,000 Sq Ft | All grass & soil types | No mixing | Boosts roots | Low-salt formula",
           "image": "https://m.media-amazon.com/images/I/41eIp-wTQJL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:52.483697+00:00",
+          "last_checked": "2026-12-04T10:01:47.073402+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Home and Garden Supply",
-          "price_seen_at": "2026-12-04T09:38:52.483733+00:00",
+          "price_seen_at": "2026-12-04T10:01:47.073438+00:00",
           "manual_verified": true,
           "package_quantity": 32.0,
           "package_unit": "fl oz",
@@ -35156,11 +35162,11 @@
         "in_stock": true,
         "title": "Medina HastaGro 12-4-8 Liquid Lawn Fertilizer, Hose-End, 1 Qt - 4,000 Sq Ft | All grass & soil types | No mixing | Boosts roots | Low-salt formula",
         "image": "https://m.media-amazon.com/images/I/41eIp-wTQJL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:52.483697+00:00",
+        "last_checked": "2026-12-04T10:01:47.073402+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Home and Garden Supply",
-        "price_seen_at": "2026-12-04T09:38:52.483733+00:00",
+        "price_seen_at": "2026-12-04T10:01:47.073438+00:00",
         "manual_verified": true,
         "package_quantity": 32.0,
         "package_unit": "fl oz",
@@ -35168,7 +35174,7 @@
         "price_per_unit": 0.47,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:52.483777+00:00"
+      "updated_at": "2026-12-04T10:01:47.073479+00:00"
     },
     {
       "id": 463,
@@ -35186,13 +35192,13 @@
           "in_stock": null,
           "title": "Jonathan Green Veri-Green Lawn Food - 29-0-3 Grass Fertilizer",
           "image": "https://m.media-amazon.com/images/I/41VR4geTFoL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:53.356422+00:00",
+          "last_checked": "2026-12-04T10:01:47.930371+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:53.356455+00:00"
+      "updated_at": "2026-12-04T10:01:47.930405+00:00"
     },
     {
       "id": 464,
@@ -35212,11 +35218,11 @@
           "in_stock": true,
           "title": "Lawnbox Fall Fix 5-5-5 100% Organic Grass Fertilizer 12.5 lb Bag Covers 2,500 sq ft",
           "image": "https://m.media-amazon.com/images/I/41951lQFYbL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:54.375920+00:00",
+          "last_checked": "2026-12-04T10:01:52.185636+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Andersons Lawn",
-          "price_seen_at": "2026-12-04T09:38:54.375952+00:00",
+          "price_seen_at": "2026-12-04T10:01:52.185671+00:00",
           "manual_verified": true,
           "package_quantity": 12.5,
           "package_unit": "lb",
@@ -35233,11 +35239,11 @@
         "in_stock": true,
         "title": "Lawnbox Fall Fix 5-5-5 100% Organic Grass Fertilizer 12.5 lb Bag Covers 2,500 sq ft",
         "image": "https://m.media-amazon.com/images/I/41951lQFYbL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:38:54.375920+00:00",
+        "last_checked": "2026-12-04T10:01:52.185636+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Andersons Lawn",
-        "price_seen_at": "2026-12-04T09:38:54.375952+00:00",
+        "price_seen_at": "2026-12-04T10:01:52.185671+00:00",
         "manual_verified": true,
         "package_quantity": 12.5,
         "package_unit": "lb",
@@ -35245,7 +35251,7 @@
         "price_per_unit": 3.59,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:38:54.375993+00:00"
+      "updated_at": "2026-12-04T10:01:52.185714+00:00"
     },
     {
       "id": 465,
@@ -35265,13 +35271,13 @@
           "in_stock": null,
           "title": "Almighty 20-0-10 Lawn Fertilizer \u2013 Professional Slow-Release Nitrogen with Micronutrients \u2013 Deep Green Lawn Color, Strong Roots & Drought Stress Recovery",
           "image": "https://m.media-amazon.com/images/I/41f2WU0w+CL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:55.339301+00:00",
+          "last_checked": "2026-12-04T10:01:53.036210+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:55.339360+00:00"
+      "updated_at": "2026-12-04T10:01:53.036244+00:00"
     },
     {
       "id": 466,
@@ -35291,13 +35297,13 @@
           "in_stock": null,
           "title": "10-0-20 Emerald Lawn Fertilizer - Slow-Release Nitrogen, Iron, & Micronutrients - Dark Green Lawn for Tall Fescue, St. Augustine, Zoysia, Centipede",
           "image": "https://m.media-amazon.com/images/I/415U9-W3tPL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:56.359209+00:00",
+          "last_checked": "2026-12-04T10:01:54.016568+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:56.359242+00:00"
+      "updated_at": "2026-12-04T10:01:54.016604+00:00"
     },
     {
       "id": 467,
@@ -35317,13 +35323,13 @@
           "in_stock": null,
           "title": "Lawn Synergy 15-20-10 Starter Fertilizer \u2013 High Phosphorus Lawn Food for New Grass Seed & Sod \u2013 Promotes Fast Root Growth, Stronger Germination & Early Green-Up \u2013 Professional Grade Lawn Fertilizer",
           "image": "https://m.media-amazon.com/images/I/4129Ksx--ZL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:57.341755+00:00",
+          "last_checked": "2026-12-04T10:01:55.004277+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:57.341787+00:00"
+      "updated_at": "2026-12-04T10:01:55.004310+00:00"
     },
     {
       "id": 468,
@@ -35343,7 +35349,7 @@
           "in_stock": false,
           "title": "Lesco Lawn Fertilizer 15-3-7 30% NOS 50% BIO 50 lb.",
           "image": "https://m.media-amazon.com/images/I/417jujMP0uL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:58.334454+00:00",
+          "last_checked": "2026-12-04T10:01:56.022220+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 50.0,
@@ -35352,7 +35358,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:58.334490+00:00"
+      "updated_at": "2026-12-04T10:01:56.022254+00:00"
     },
     {
       "id": 469,
@@ -35372,7 +35378,7 @@
           "in_stock": false,
           "title": "Milorganite 6-4-0 Slow-Release Fertilizer, 32 lb (Pack of 1) | Iron for deep greening, for lawns, flowers and gardens, feeds up to 8-10 weeks",
           "image": "https://m.media-amazon.com/images/I/51odHEhdg6L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:38:59.357912+00:00",
+          "last_checked": "2026-12-04T10:01:57.048525+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 32.0,
@@ -35381,7 +35387,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:38:59.357945+00:00"
+      "updated_at": "2026-12-04T10:01:57.048588+00:00"
     },
     {
       "id": 470,
@@ -35399,13 +35405,13 @@
           "in_stock": false,
           "title": "Mirimichi Green Release 901C Foliar Fertilizer to Nourish Grass, Plants, Trees, and Gardens",
           "image": "https://m.media-amazon.com/images/I/41fkMqgPMCL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:00.345086+00:00",
+          "last_checked": "2026-12-04T10:01:58.014033+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:39:00.345121+00:00"
+      "updated_at": "2026-12-04T10:01:58.014066+00:00"
     },
     {
       "id": 471,
@@ -35425,11 +35431,11 @@
           "in_stock": true,
           "title": "PetraMax Neighbor\u2019s Envy Grass Fertilizer for Lawn, (16,000 sq ft, 1 Gal) | 7-in-1 Liquid Lawn Fertilizer Concentrate for Deep Green Turf - Includes Nitrogen/Iron/Sea Kelp - Pet-Safe Liquid Fertilizer",
           "image": "https://m.media-amazon.com/images/I/51FBxooc+fL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:01.412729+00:00",
+          "last_checked": "2026-12-04T10:01:59.093454+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "PETRA TOOLS",
-          "price_seen_at": "2026-12-04T09:39:01.412764+00:00",
+          "price_seen_at": "2026-12-04T10:01:59.093489+00:00",
           "manual_verified": true,
           "package_quantity": 128.0,
           "package_unit": "fl oz",
@@ -35446,11 +35452,11 @@
         "in_stock": true,
         "title": "PetraMax Neighbor\u2019s Envy Grass Fertilizer for Lawn, (16,000 sq ft, 1 Gal) | 7-in-1 Liquid Lawn Fertilizer Concentrate for Deep Green Turf - Includes Nitrogen/Iron/Sea Kelp - Pet-Safe Liquid Fertilizer",
         "image": "https://m.media-amazon.com/images/I/51FBxooc+fL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:01.412729+00:00",
+        "last_checked": "2026-12-04T10:01:59.093454+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "PETRA TOOLS",
-        "price_seen_at": "2026-12-04T09:39:01.412764+00:00",
+        "price_seen_at": "2026-12-04T10:01:59.093489+00:00",
         "manual_verified": true,
         "package_quantity": 128.0,
         "package_unit": "fl oz",
@@ -35458,7 +35464,7 @@
         "price_per_unit": 0.46,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:01.412806+00:00"
+      "updated_at": "2026-12-04T10:01:59.093554+00:00"
     },
     {
       "id": 472,
@@ -35476,11 +35482,11 @@
           "in_stock": true,
           "title": "Purely Organic Products Lawn Food 10-0-2, 15 LB (Covers 3,000 Square Feet)",
           "image": "https://m.media-amazon.com/images/I/51vGjqeamaL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:02.447559+00:00",
+          "last_checked": "2026-12-04T10:02:00.004270+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "SimplyGro LLC",
-          "price_seen_at": "2026-12-04T09:39:02.447596+00:00",
+          "price_seen_at": "2026-12-04T10:02:00.004304+00:00",
           "manual_verified": true,
           "package_quantity": 15.0,
           "package_unit": "lb",
@@ -35497,11 +35503,11 @@
         "in_stock": true,
         "title": "Purely Organic Products Lawn Food 10-0-2, 15 LB (Covers 3,000 Square Feet)",
         "image": "https://m.media-amazon.com/images/I/51vGjqeamaL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:02.447559+00:00",
+        "last_checked": "2026-12-04T10:02:00.004270+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "SimplyGro LLC",
-        "price_seen_at": "2026-12-04T09:39:02.447596+00:00",
+        "price_seen_at": "2026-12-04T10:02:00.004304+00:00",
         "manual_verified": true,
         "package_quantity": 15.0,
         "package_unit": "lb",
@@ -35509,7 +35515,7 @@
         "price_per_unit": 3.13,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:02.447637+00:00"
+      "updated_at": "2026-12-04T10:02:00.004346+00:00"
     },
     {
       "id": 473,
@@ -35527,7 +35533,7 @@
           "in_stock": false,
           "title": "Scotts Green Max Lawn Food, 16.67 lbs. | Lawn Fertilizer for Grass Plus Iron Supplement, Grass Fertilizer, Covers 5,000 sq. ft.",
           "image": "https://m.media-amazon.com/images/I/51pDALFt4UL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:03.394023+00:00",
+          "last_checked": "2026-12-04T10:02:00.980122+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 16.67,
@@ -35536,7 +35542,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:39:03.394057+00:00"
+      "updated_at": "2026-12-04T10:02:00.980155+00:00"
     },
     {
       "id": 474,
@@ -35554,11 +35560,11 @@
           "in_stock": true,
           "title": "Scotts Turf Builder Starter Food for New Grass, 42 lb. - Lawn Fertilizer for Newly Planted Grass, Also Great for Sod and Grass Plugs - Covers 14,000 sq. ft.",
           "image": "https://m.media-amazon.com/images/I/417WpRf1MNL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:04.430495+00:00",
+          "last_checked": "2026-12-04T10:02:02.002878+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Amazon.com",
-          "price_seen_at": "2026-12-04T09:39:04.430531+00:00",
+          "price_seen_at": "2026-12-04T10:02:02.002914+00:00",
           "manual_verified": true,
           "package_quantity": 42.0,
           "package_unit": "lb",
@@ -35575,11 +35581,11 @@
         "in_stock": true,
         "title": "Scotts Turf Builder Starter Food for New Grass, 42 lb. - Lawn Fertilizer for Newly Planted Grass, Also Great for Sod and Grass Plugs - Covers 14,000 sq. ft.",
         "image": "https://m.media-amazon.com/images/I/417WpRf1MNL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:04.430495+00:00",
+        "last_checked": "2026-12-04T10:02:02.002878+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Amazon.com",
-        "price_seen_at": "2026-12-04T09:39:04.430531+00:00",
+        "price_seen_at": "2026-12-04T10:02:02.002914+00:00",
         "manual_verified": true,
         "package_quantity": 42.0,
         "package_unit": "lb",
@@ -35587,7 +35593,7 @@
         "price_per_unit": 2.01,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:04.430572+00:00"
+      "updated_at": "2026-12-04T10:02:02.002958+00:00"
     },
     {
       "id": 475,
@@ -35605,11 +35611,11 @@
           "in_stock": true,
           "title": "Scotts Turf Builder SummerGuard Lawn Food with Insect Control - Lawn Fertilizer and Insect Killer, 5,000 sq. ft., 13.35 lbs.",
           "image": "https://m.media-amazon.com/images/I/516jKsvwiRL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:05.516058+00:00",
+          "last_checked": "2026-12-04T10:02:03.137922+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Amazon.com",
-          "price_seen_at": "2026-12-04T09:39:05.516094+00:00",
+          "price_seen_at": "2026-12-04T10:02:03.137959+00:00",
           "manual_verified": true,
           "package_quantity": 13.35,
           "package_unit": "lb",
@@ -35626,11 +35632,11 @@
         "in_stock": true,
         "title": "Scotts Turf Builder SummerGuard Lawn Food with Insect Control - Lawn Fertilizer and Insect Killer, 5,000 sq. ft., 13.35 lbs.",
         "image": "https://m.media-amazon.com/images/I/516jKsvwiRL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:05.516058+00:00",
+        "last_checked": "2026-12-04T10:02:03.137922+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Amazon.com",
-        "price_seen_at": "2026-12-04T09:39:05.516094+00:00",
+        "price_seen_at": "2026-12-04T10:02:03.137959+00:00",
         "manual_verified": true,
         "package_quantity": 13.35,
         "package_unit": "lb",
@@ -35638,7 +35644,7 @@
         "price_per_unit": 2.84,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:05.516136+00:00"
+      "updated_at": "2026-12-04T10:02:03.138001+00:00"
     },
     {
       "id": 476,
@@ -35656,7 +35662,7 @@
           "in_stock": false,
           "title": "Scotts Turf Builder WinterGuard Fall Lawn Food, 10 lbs. | Lawn Fertilizer for All Grass Types, Covers 4,000 sq. ft., Autumn Lawn Care",
           "image": "https://m.media-amazon.com/images/I/51b-cx9OJ-L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:06.341031+00:00",
+          "last_checked": "2026-12-04T10:02:03.985264+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 10.0,
@@ -35665,7 +35671,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:39:06.341061+00:00"
+      "updated_at": "2026-12-04T10:02:03.985298+00:00"
     },
     {
       "id": 477,
@@ -35683,11 +35689,11 @@
           "in_stock": true,
           "title": "Superior 15-0-15 Liquid Lawn Fertilizer - Lawn Food for Growth & Green - Nitrogen, Potassium, Humic, Fish & Seaweed - Any Grass Type- Simple Lawn Solutions - All Season- Concentrate (1 Gallon)",
           "image": "https://m.media-amazon.com/images/I/41H-nzB5sLL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:07.452042+00:00",
+          "last_checked": "2026-12-04T10:02:05.072491+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Custom Liquid Solutions",
-          "price_seen_at": "2026-12-04T09:39:07.452079+00:00",
+          "price_seen_at": "2026-12-04T10:02:05.072528+00:00",
           "manual_verified": true,
           "package_quantity": 128.0,
           "package_unit": "fl oz",
@@ -35704,11 +35710,11 @@
         "in_stock": true,
         "title": "Superior 15-0-15 Liquid Lawn Fertilizer - Lawn Food for Growth & Green - Nitrogen, Potassium, Humic, Fish & Seaweed - Any Grass Type- Simple Lawn Solutions - All Season- Concentrate (1 Gallon)",
         "image": "https://m.media-amazon.com/images/I/41H-nzB5sLL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:07.452042+00:00",
+        "last_checked": "2026-12-04T10:02:05.072491+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Custom Liquid Solutions",
-        "price_seen_at": "2026-12-04T09:39:07.452079+00:00",
+        "price_seen_at": "2026-12-04T10:02:05.072528+00:00",
         "manual_verified": true,
         "package_quantity": 128.0,
         "package_unit": "fl oz",
@@ -35716,7 +35722,7 @@
         "price_per_unit": 0.38,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:07.452120+00:00"
+      "updated_at": "2026-12-04T10:02:05.072609+00:00"
     },
     {
       "id": 478,
@@ -35736,11 +35742,11 @@
           "in_stock": true,
           "title": "Pendelton Turf Supply Jackpot Micronutrient Liquid Fertilizer Mix | Indoor & Outdoor | for Plants, Flowers, Vegetable Gardens, Trees, Shrubs & Lawns (32oz)",
           "image": "https://m.media-amazon.com/images/I/41RsPIQt5hL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:08.378871+00:00",
+          "last_checked": "2026-12-04T10:02:06.039234+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Pendelton",
-          "price_seen_at": "2026-12-04T09:39:08.378903+00:00",
+          "price_seen_at": "2026-12-04T10:02:06.039268+00:00",
           "manual_verified": true,
           "package_quantity": 32.0,
           "package_unit": "fl oz",
@@ -35757,11 +35763,11 @@
         "in_stock": true,
         "title": "Pendelton Turf Supply Jackpot Micronutrient Liquid Fertilizer Mix | Indoor & Outdoor | for Plants, Flowers, Vegetable Gardens, Trees, Shrubs & Lawns (32oz)",
         "image": "https://m.media-amazon.com/images/I/41RsPIQt5hL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:08.378871+00:00",
+        "last_checked": "2026-12-04T10:02:06.039234+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Pendelton",
-        "price_seen_at": "2026-12-04T09:39:08.378903+00:00",
+        "price_seen_at": "2026-12-04T10:02:06.039268+00:00",
         "manual_verified": true,
         "package_quantity": 32.0,
         "package_unit": "fl oz",
@@ -35769,7 +35775,7 @@
         "price_per_unit": 0.78,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:08.378952+00:00"
+      "updated_at": "2026-12-04T10:02:06.039312+00:00"
     },
     {
       "id": 479,
@@ -35790,10 +35796,10 @@
           "in_stock": null,
           "title": "IronEdge Chelated Liquid Iron Plus by Lawn Synergy",
           "image": "https://m.media-amazon.com/images/I/41FRSN4kW2L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:12.479709+00:00",
+          "last_checked": "2026-12-04T10:02:07.149528+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
-          "price_seen_at": "2026-12-04T09:39:12.479744+00:00",
+          "price_seen_at": "2026-12-04T10:02:07.149592+00:00",
           "manual_verified": true,
           "quality_verified": true
         }
@@ -35806,14 +35812,14 @@
         "in_stock": null,
         "title": "IronEdge Chelated Liquid Iron Plus by Lawn Synergy",
         "image": "https://m.media-amazon.com/images/I/41FRSN4kW2L._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:12.479709+00:00",
+        "last_checked": "2026-12-04T10:02:07.149528+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
-        "price_seen_at": "2026-12-04T09:39:12.479744+00:00",
+        "price_seen_at": "2026-12-04T10:02:07.149592+00:00",
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:12.479787+00:00"
+      "updated_at": "2026-12-04T10:02:07.149636+00:00"
     },
     {
       "id": 480,
@@ -35831,7 +35837,7 @@
           "in_stock": false,
           "title": "Lesco 12-0-0 Chelated Liquid Iron Plus 2.5 Gallons",
           "image": "https://m.media-amazon.com/images/I/31Nb5FxUvQL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:13.466356+00:00",
+          "last_checked": "2026-12-04T10:02:11.153871+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 320.0,
@@ -35840,7 +35846,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:39:13.466391+00:00"
+      "updated_at": "2026-12-04T10:02:11.153904+00:00"
     },
     {
       "id": 481,
@@ -35860,11 +35866,11 @@
           "in_stock": true,
           "title": "Opulent Copper | 16 fl. oz. | Actively Protects Plant | Makes up to 50 gallons | Boosts Plant Defense Naturally | Liquid Copper Fertilizer | Mobile Copper | Micronutrient",
           "image": "https://m.media-amazon.com/images/I/41JA7U3XQ+L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:14.579142+00:00",
+          "last_checked": "2026-12-04T10:02:12.234259+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Opulent Blends, Inc.",
-          "price_seen_at": "2026-12-04T09:39:14.579174+00:00",
+          "price_seen_at": "2026-12-04T10:02:12.234291+00:00",
           "manual_verified": true,
           "package_quantity": 16.0,
           "package_unit": "fl oz",
@@ -35881,11 +35887,11 @@
         "in_stock": true,
         "title": "Opulent Copper | 16 fl. oz. | Actively Protects Plant | Makes up to 50 gallons | Boosts Plant Defense Naturally | Liquid Copper Fertilizer | Mobile Copper | Micronutrient",
         "image": "https://m.media-amazon.com/images/I/41JA7U3XQ+L._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:14.579142+00:00",
+        "last_checked": "2026-12-04T10:02:12.234259+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Opulent Blends, Inc.",
-        "price_seen_at": "2026-12-04T09:39:14.579174+00:00",
+        "price_seen_at": "2026-12-04T10:02:12.234291+00:00",
         "manual_verified": true,
         "package_quantity": 16.0,
         "package_unit": "fl oz",
@@ -35893,7 +35899,7 @@
         "price_per_unit": 1.75,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:14.579216+00:00"
+      "updated_at": "2026-12-04T10:02:12.234334+00:00"
     },
     {
       "id": 482,
@@ -35913,7 +35919,7 @@
           "in_stock": false,
           "title": "Opulent Zinc (16 fl. oz.) - 23% Zinc Liquid Fertilizer - Mobile Zinc - Micronutrient - Foliar Application",
           "image": "https://m.media-amazon.com/images/I/41tI0QoEu7L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:15.402128+00:00",
+          "last_checked": "2026-12-04T10:02:13.106686+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 16.0,
@@ -35922,7 +35928,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:39:15.402157+00:00"
+      "updated_at": "2026-12-04T10:02:13.106728+00:00"
     },
     {
       "id": 483,
@@ -35942,11 +35948,11 @@
           "in_stock": true,
           "title": "Commercial Grade Lawn Energizer - Grass Fertilizer Booster with Nitrogen, Iron, Micronutrients - Liquid Turf Spray Concentrated Fertilizer- Any Grass Type - Simple Lawn Solutions (1 Gallon)",
           "image": "https://m.media-amazon.com/images/I/41LiLlMZhbL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:16.590618+00:00",
+          "last_checked": "2026-12-04T10:02:14.166660+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Custom Liquid Solutions",
-          "price_seen_at": "2026-12-04T09:39:16.590653+00:00",
+          "price_seen_at": "2026-12-04T10:02:14.166706+00:00",
           "manual_verified": true,
           "package_quantity": 128.0,
           "package_unit": "fl oz",
@@ -35963,11 +35969,11 @@
         "in_stock": true,
         "title": "Commercial Grade Lawn Energizer - Grass Fertilizer Booster with Nitrogen, Iron, Micronutrients - Liquid Turf Spray Concentrated Fertilizer- Any Grass Type - Simple Lawn Solutions (1 Gallon)",
         "image": "https://m.media-amazon.com/images/I/41LiLlMZhbL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:16.590618+00:00",
+        "last_checked": "2026-12-04T10:02:14.166660+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Custom Liquid Solutions",
-        "price_seen_at": "2026-12-04T09:39:16.590653+00:00",
+        "price_seen_at": "2026-12-04T10:02:14.166706+00:00",
         "manual_verified": true,
         "package_quantity": 128.0,
         "package_unit": "fl oz",
@@ -35975,7 +35981,7 @@
         "price_per_unit": 0.39,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:16.590695+00:00"
+      "updated_at": "2026-12-04T10:02:14.166753+00:00"
     },
     {
       "id": 484,
@@ -35993,7 +35999,7 @@
           "in_stock": false,
           "title": "The Andersons Professional Potassium Fertilizer 0-0-25-18 lbs. Covers up to 6,000 sqft.",
           "image": "https://m.media-amazon.com/images/I/41nyJIhoZnL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:17.399893+00:00",
+          "last_checked": "2026-12-04T10:02:15.084154+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 18.0,
@@ -36002,7 +36008,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:39:17.399928+00:00"
+      "updated_at": "2026-12-04T10:02:15.084187+00:00"
     },
     {
       "id": 485,
@@ -36020,11 +36026,11 @@
           "in_stock": true,
           "title": "Maxicrop Liquid Seaweed (Kelp Extract, 32 Oz",
           "image": "https://m.media-amazon.com/images/I/41puxgSGmuL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:18.666552+00:00",
+          "last_checked": "2026-12-04T10:02:16.096167+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Top Value Brands!",
-          "price_seen_at": "2026-12-04T09:39:18.666582+00:00",
+          "price_seen_at": "2026-12-04T10:02:16.096201+00:00",
           "manual_verified": true,
           "package_quantity": 32.0,
           "package_unit": "fl oz",
@@ -36041,11 +36047,11 @@
         "in_stock": true,
         "title": "Maxicrop Liquid Seaweed (Kelp Extract, 32 Oz",
         "image": "https://m.media-amazon.com/images/I/41puxgSGmuL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:18.666552+00:00",
+        "last_checked": "2026-12-04T10:02:16.096167+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Top Value Brands!",
-        "price_seen_at": "2026-12-04T09:39:18.666582+00:00",
+        "price_seen_at": "2026-12-04T10:02:16.096201+00:00",
         "manual_verified": true,
         "package_quantity": 32.0,
         "package_unit": "fl oz",
@@ -36053,7 +36059,7 @@
         "price_per_unit": 0.62,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:18.666623+00:00"
+      "updated_at": "2026-12-04T10:02:16.096242+00:00"
     },
     {
       "id": 486,
@@ -36071,11 +36077,11 @@
           "in_stock": true,
           "title": "Espoma Organic Garden Gypsum Soil Conditioner; All-Natural & pelletized mined Gypsum with no fillers or additives. Helps Loosen Clay Soil; 36 lb. Bag Pack of one",
           "image": "https://m.media-amazon.com/images/I/41psvUuGS+L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:19.509857+00:00",
+          "last_checked": "2026-12-04T10:02:17.176990+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Esbenshades Garden Center",
-          "price_seen_at": "2026-12-04T09:39:19.509889+00:00",
+          "price_seen_at": "2026-12-04T10:02:17.177023+00:00",
           "manual_verified": true,
           "package_quantity": 36.0,
           "package_unit": "lb",
@@ -36092,11 +36098,11 @@
         "in_stock": true,
         "title": "Espoma Organic Garden Gypsum Soil Conditioner; All-Natural & pelletized mined Gypsum with no fillers or additives. Helps Loosen Clay Soil; 36 lb. Bag Pack of one",
         "image": "https://m.media-amazon.com/images/I/41psvUuGS+L._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:19.509857+00:00",
+        "last_checked": "2026-12-04T10:02:17.176990+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Esbenshades Garden Center",
-        "price_seen_at": "2026-12-04T09:39:19.509889+00:00",
+        "price_seen_at": "2026-12-04T10:02:17.177023+00:00",
         "manual_verified": true,
         "package_quantity": 36.0,
         "package_unit": "lb",
@@ -36104,7 +36110,7 @@
         "price_per_unit": 1.5,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:19.509930+00:00"
+      "updated_at": "2026-12-04T10:02:17.177065+00:00"
     },
     {
       "id": 487,
@@ -36124,10 +36130,10 @@
           "in_stock": null,
           "title": "Humic Acid 12% - Humic Maxx Soil Conditioner 1 Gal. - Improves Poor, compacted, and Nutrient-depleted soils in Lawns & Landscapes",
           "image": "https://m.media-amazon.com/images/I/41HkK6uPAoL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:20.421941+00:00",
+          "last_checked": "2026-12-04T10:02:21.211899+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
-          "price_seen_at": "2026-12-04T09:39:20.421973+00:00",
+          "price_seen_at": "2026-12-04T10:02:21.211932+00:00",
           "manual_verified": true,
           "package_quantity": 128.0,
           "package_unit": "fl oz",
@@ -36144,10 +36150,10 @@
         "in_stock": null,
         "title": "Humic Acid 12% - Humic Maxx Soil Conditioner 1 Gal. - Improves Poor, compacted, and Nutrient-depleted soils in Lawns & Landscapes",
         "image": "https://m.media-amazon.com/images/I/41HkK6uPAoL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:20.421941+00:00",
+        "last_checked": "2026-12-04T10:02:21.211899+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
-        "price_seen_at": "2026-12-04T09:39:20.421973+00:00",
+        "price_seen_at": "2026-12-04T10:02:21.211932+00:00",
         "manual_verified": true,
         "package_quantity": 128.0,
         "package_unit": "fl oz",
@@ -36155,7 +36161,7 @@
         "price_per_unit": 0.44,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:20.422016+00:00"
+      "updated_at": "2026-12-04T10:02:21.211975+00:00"
     },
     {
       "id": 488,
@@ -36175,11 +36181,11 @@
           "in_stock": true,
           "title": "Medina Horticultural Molasses 1200 Sq. Ft. Liquid Qt",
           "image": "https://m.media-amazon.com/images/I/41XQYVfiprL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:21.451073+00:00",
+          "last_checked": "2026-12-04T10:02:22.236312+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "SGHP",
-          "price_seen_at": "2026-12-04T09:39:21.451109+00:00",
+          "price_seen_at": "2026-12-04T10:02:22.236344+00:00",
           "manual_verified": true,
           "quality_verified": true
         }
@@ -36192,15 +36198,15 @@
         "in_stock": true,
         "title": "Medina Horticultural Molasses 1200 Sq. Ft. Liquid Qt",
         "image": "https://m.media-amazon.com/images/I/41XQYVfiprL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:21.451073+00:00",
+        "last_checked": "2026-12-04T10:02:22.236312+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "SGHP",
-        "price_seen_at": "2026-12-04T09:39:21.451109+00:00",
+        "price_seen_at": "2026-12-04T10:02:22.236344+00:00",
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:21.451150+00:00"
+      "updated_at": "2026-12-04T10:02:22.236386+00:00"
     },
     {
       "id": 489,
@@ -36220,11 +36226,11 @@
           "in_stock": true,
           "title": "Medina Humate Liquid Humic Acid for Plants, 1 Qt, Covers 2000 Sq Ft | Strengthens Roots | Boosts Nutrient & Water Uptake | Soil Conditioner for Lawns, Gardens & Indoor Use",
           "image": "https://m.media-amazon.com/images/I/517ZNxiIzNL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:22.517523+00:00",
+          "last_checked": "2026-12-04T10:02:23.251400+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "JandSProducts",
-          "price_seen_at": "2026-12-04T09:39:22.517561+00:00",
+          "price_seen_at": "2026-12-04T10:02:23.251434+00:00",
           "manual_verified": true,
           "package_quantity": 32.0,
           "package_unit": "fl oz",
@@ -36241,11 +36247,11 @@
         "in_stock": true,
         "title": "Medina Humate Liquid Humic Acid for Plants, 1 Qt, Covers 2000 Sq Ft | Strengthens Roots | Boosts Nutrient & Water Uptake | Soil Conditioner for Lawns, Gardens & Indoor Use",
         "image": "https://m.media-amazon.com/images/I/517ZNxiIzNL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:22.517523+00:00",
+        "last_checked": "2026-12-04T10:02:23.251400+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "JandSProducts",
-        "price_seen_at": "2026-12-04T09:39:22.517561+00:00",
+        "price_seen_at": "2026-12-04T10:02:23.251434+00:00",
         "manual_verified": true,
         "package_quantity": 32.0,
         "package_unit": "fl oz",
@@ -36253,7 +36259,7 @@
         "price_per_unit": 0.53,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:22.517604+00:00"
+      "updated_at": "2026-12-04T10:02:23.251475+00:00"
     },
     {
       "id": 490,
@@ -36273,7 +36279,7 @@
           "in_stock": false,
           "title": "Medina Liquid Soil Activator 1 Gal Fertilizer for Indoor and Outdoor Plants | Promotes Root Growth | Loosens Compacted Soil | Covers Up To 4000 Sq Ft | Reduces Salt Build-Up",
           "image": "https://m.media-amazon.com/images/I/41tK6TO8K7L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:23.399569+00:00",
+          "last_checked": "2026-12-04T10:02:24.166323+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 128.0,
@@ -36282,7 +36288,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:39:23.399600+00:00"
+      "updated_at": "2026-12-04T10:02:24.166355+00:00"
     },
     {
       "id": 491,
@@ -36300,7 +36306,7 @@
           "in_stock": null,
           "title": "VermisTerra Earthworm Casting Tea - Organic Worm Tea with Kelp - Gallon - Soil Protector and Conditioner Concentrate - Living Enzymes, Nourish Plants - All Crops: Vegetables, Flowers, Fruit and Trees",
           "image": "https://m.media-amazon.com/images/I/31mU4S+kgoL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:24.521556+00:00",
+          "last_checked": "2026-12-04T10:02:25.287152+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 128.0,
@@ -36309,7 +36315,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:39:24.521591+00:00"
+      "updated_at": "2026-12-04T10:02:25.287187+00:00"
     },
     {
       "id": 492,
@@ -36329,11 +36335,11 @@
           "in_stock": true,
           "title": "Dark Matter Evenflow Surfactant",
           "image": "https://m.media-amazon.com/images/I/4181zZsaszL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:25.500170+00:00",
+          "last_checked": "2026-12-04T10:02:26.323411+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Lawn Life LLC",
-          "price_seen_at": "2026-12-04T09:39:25.500206+00:00",
+          "price_seen_at": "2026-12-04T10:02:26.323445+00:00",
           "manual_verified": true,
           "quality_verified": true
         }
@@ -36346,15 +36352,15 @@
         "in_stock": true,
         "title": "Dark Matter Evenflow Surfactant",
         "image": "https://m.media-amazon.com/images/I/4181zZsaszL._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:25.500170+00:00",
+        "last_checked": "2026-12-04T10:02:26.323411+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Lawn Life LLC",
-        "price_seen_at": "2026-12-04T09:39:25.500206+00:00",
+        "price_seen_at": "2026-12-04T10:02:26.323445+00:00",
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:25.500247+00:00"
+      "updated_at": "2026-12-04T10:02:26.323488+00:00"
     },
     {
       "id": 493,
@@ -36372,13 +36378,13 @@
           "in_stock": null,
           "title": "Alligare 90 Non-Ionic Surfactant",
           "image": "https://m.media-amazon.com/images/I/41Ad4CDe18L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:26.427514+00:00",
+          "last_checked": "2026-12-04T10:02:27.199249+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:39:26.427544+00:00"
+      "updated_at": "2026-12-04T10:02:27.199280+00:00"
     },
     {
       "id": 494,
@@ -36396,11 +36402,11 @@
           "in_stock": true,
           "title": "Hi-Yield Spreader Sticker",
           "image": "https://m.media-amazon.com/images/I/41Zf0jUdr1L._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:27.520408+00:00",
+          "last_checked": "2026-12-04T10:02:28.276790+00:00",
           "source": "amazon_creators_api",
           "featured_offer": true,
           "seller": "Danny King Products",
-          "price_seen_at": "2026-12-04T09:39:27.520444+00:00",
+          "price_seen_at": "2026-12-04T10:02:28.276826+00:00",
           "manual_verified": true,
           "quality_verified": true
         }
@@ -36413,15 +36419,15 @@
         "in_stock": true,
         "title": "Hi-Yield Spreader Sticker",
         "image": "https://m.media-amazon.com/images/I/41Zf0jUdr1L._SL500_.jpg",
-        "last_checked": "2026-12-04T09:39:27.520408+00:00",
+        "last_checked": "2026-12-04T10:02:28.276790+00:00",
         "source": "amazon_creators_api",
         "featured_offer": true,
         "seller": "Danny King Products",
-        "price_seen_at": "2026-12-04T09:39:27.520444+00:00",
+        "price_seen_at": "2026-12-04T10:02:28.276826+00:00",
         "manual_verified": true,
         "quality_verified": true
       },
-      "updated_at": "2026-12-04T09:39:27.520486+00:00"
+      "updated_at": "2026-12-04T10:02:28.276869+00:00"
     },
     {
       "id": 495,
@@ -36439,7 +36445,7 @@
           "in_stock": null,
           "title": "Southern Ag Surfactant for Herbicides Non-Ionic, 128oz - 1 Gallon",
           "image": "https://m.media-amazon.com/images/I/41foj8A7jOL._SL500_.jpg",
-          "last_checked": "2026-12-04T09:39:28.413475+00:00",
+          "last_checked": "2026-12-04T10:02:32.287042+00:00",
           "source": "amazon_creators_api",
           "manual_verified": true,
           "package_quantity": 128.0,
@@ -36448,7 +36454,7 @@
         }
       ],
       "best_price": null,
-      "updated_at": "2026-12-04T09:39:28.413499+00:00"
+      "updated_at": "2026-12-04T10:02:32.287075+00:00"
     }
   ]
 }
