@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T14:32:56.941244+00:00",
+  "generated_at": "2026-12-06T18:26:43.779795+00:00",
   "min_drop_percent": 5.0,
   "retention_days": 7,
   "current_alert_count": 0,
-  "alert_count": 8,
+  "alert_count": 6,
   "alerts": [
     {
       "id": "drexel-simazine-4l:major_price_drop:amazon:89.19:69.99",
@@ -107,40 +107,6 @@
       "in_stock": true,
       "quality_verified": true,
       "created_at": "2026-12-01T05:44:44.308014+00:00"
-    },
-    {
-      "id": "acelepryn-sc:major_price_drop:solutions:69.61:56.01",
-      "type": "major_price_drop",
-      "product_id": 70,
-      "product_slug": "acelepryn-sc",
-      "product_name": "Acelepryn SC (Chlorantraniliprole)",
-      "category": "insecticide",
-      "old_price": 69.61,
-      "new_price": 56.01,
-      "drop_percent": 19.5,
-      "old_retailer": "Amazon",
-      "new_retailer": "Solutions Pest & Lawn",
-      "url": "https://www.solutionsstores.com/acelepryn-insecticide",
-      "in_stock": true,
-      "quality_verified": true,
-      "created_at": "2026-11-29T18:11:19.589809+00:00"
-    },
-    {
-      "id": "acelepryn-sc:new_lowest_retailer:solutions:69.61:56.01",
-      "type": "new_lowest_retailer",
-      "product_id": 70,
-      "product_slug": "acelepryn-sc",
-      "product_name": "Acelepryn SC (Chlorantraniliprole)",
-      "category": "insecticide",
-      "old_price": 69.61,
-      "new_price": 56.01,
-      "drop_percent": 19.5,
-      "old_retailer": "Amazon",
-      "new_retailer": "Solutions Pest & Lawn",
-      "url": "https://www.solutionsstores.com/acelepryn-insecticide",
-      "in_stock": true,
-      "quality_verified": true,
-      "created_at": "2026-11-29T18:11:19.589809+00:00"
     }
   ]
 }
