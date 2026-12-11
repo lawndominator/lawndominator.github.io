@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T20:08:19.750258+00:00",
+  "generated_at": "2026-12-11T04:32:43.182148+00:00",
   "saved_source_limit": 12,
   "totals": {
     "sources": 2762,
     "manual_verified_sources": 706,
-    "included_sources": 1477,
-    "not_included_sources": 677,
+    "included_sources": 1476,
+    "not_included_sources": 678,
     "invalid_sources": 608
   },
   "reason_counts": {
-    "included": 1477,
+    "included": 1476,
     "product_identity_mismatch": 595,
     "no_extracted_offer": 291,
     "duplicate retailer product-page offer": 149,
     "not_checked_saved_source_limit": 100,
     "price source is not independently quality-verified": 28,
-    "no_price": 26,
+    "no_price": 27,
     "package size is ambiguous for a size-sensitive product": 23,
     "implausible same-package price outlier": 17,
     "below $10.00 minimum for this category": 14,
@@ -2985,7 +2985,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 12.99,
+          "price": 12.9,
           "offer_url": "https://www.amazon.com/dp/B0BTKTVN76?tag=lawndominator-20"
         },
         {
@@ -3877,7 +3877,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 55.69,
+          "price": 53.99,
           "offer_url": "https://www.amazon.com/dp/B0058W42QS?tag=lawndominator-20"
         },
         {
@@ -11311,7 +11311,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 164.96,
+          "price": 165.06,
           "offer_url": "https://www.amazon.com/dp/B082BB3R17?tag=lawndominator-20"
         }
       ],
@@ -23556,7 +23556,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 25.62,
+          "price": 22.99,
           "offer_url": "https://www.amazon.com/dp/B07CRNTR7G?tag=lawndominator-20"
         },
         {
@@ -28494,7 +28494,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 56.74,
+          "price": 53.9,
           "offer_url": "https://www.amazon.com/dp/B073V75ZKZ?tag=lawndominator-20"
         }
       ],
@@ -28956,7 +28956,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 20.7,
+          "price": 20.73,
           "offer_url": "https://www.amazon.com/dp/B076HW6S9K?tag=lawndominator-20"
         }
       ],
@@ -29124,7 +29124,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 64.38,
+          "price": 65.03,
           "offer_url": "https://www.amazon.com/dp/B002HJ7YVU?tag=lawndominator-20"
         }
       ],
@@ -29271,7 +29271,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 91.1,
+          "price": 89.53,
           "offer_url": "https://www.amazon.com/dp/B000BX4VHE?tag=lawndominator-20"
         }
       ],
@@ -30004,14 +30004,14 @@
           "retailer": "amazon",
           "retailer_name": "Amazon",
           "manual_verified": true,
-          "status": "included",
-          "reason": "included",
-          "price": 13.81,
+          "status": "not_included",
+          "reason": "no_price",
+          "price": null,
           "offer_url": "https://www.amazon.com/dp/B0BGMM1FZV?tag=lawndominator-20"
         }
       ],
-      "included_sources": 1,
-      "not_included_sources": 0,
+      "included_sources": 0,
+      "not_included_sources": 1,
       "invalid_sources": 0
     },
     {
@@ -30384,7 +30384,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 24.24,
+          "price": 23.99,
           "offer_url": "https://www.amazon.com/dp/B007KYQ2FQ?tag=lawndominator-20"
         }
       ],
