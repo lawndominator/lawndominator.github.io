@@ -1,11 +1,45 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T14:44:12.386012+00:00",
+  "generated_at": "2026-12-12T22:50:56.574136+00:00",
   "min_drop_percent": 5.0,
   "retention_days": 7,
-  "current_alert_count": 0,
-  "alert_count": 5,
+  "current_alert_count": 2,
+  "alert_count": 6,
   "alerts": [
+    {
+      "id": "sulfate-of-potash-0-0-50:major_price_drop:amazon:21.99:19.79",
+      "type": "major_price_drop",
+      "product_id": 215,
+      "product_slug": "sulfate-of-potash-0-0-50",
+      "product_name": "Sulfate of Potash 0-0-50",
+      "category": "macronutrient",
+      "old_price": 21.99,
+      "new_price": 19.79,
+      "drop_percent": 10.0,
+      "old_retailer": "Walmart",
+      "new_retailer": "Amazon",
+      "url": "https://www.amazon.com/dp/B0BL7XQ18Q?tag=lawndominator-20",
+      "in_stock": true,
+      "quality_verified": true,
+      "created_at": "2026-12-12T22:50:56.574136+00:00"
+    },
+    {
+      "id": "sulfate-of-potash-0-0-50:new_lowest_retailer:amazon:21.99:19.79",
+      "type": "new_lowest_retailer",
+      "product_id": 215,
+      "product_slug": "sulfate-of-potash-0-0-50",
+      "product_name": "Sulfate of Potash 0-0-50",
+      "category": "macronutrient",
+      "old_price": 21.99,
+      "new_price": 19.79,
+      "drop_percent": 10.0,
+      "old_retailer": "Walmart",
+      "new_retailer": "Amazon",
+      "url": "https://www.amazon.com/dp/B0BL7XQ18Q?tag=lawndominator-20",
+      "in_stock": true,
+      "quality_verified": true,
+      "created_at": "2026-12-12T22:50:56.574136+00:00"
+    },
     {
       "id": "dismiss-nxt-herbicide:best_price_drop:amazon:139.42:125.94",
       "type": "best_price_drop",
@@ -73,23 +107,6 @@
       "in_stock": true,
       "quality_verified": true,
       "created_at": "2026-12-10T03:50:02.040133+00:00"
-    },
-    {
-      "id": "quali-pro-negate-37wg:best_price_drop:amazon:56.05:51.29",
-      "type": "best_price_drop",
-      "product_id": 415,
-      "product_slug": "quali-pro-negate-37wg",
-      "product_name": "Negate 37WG",
-      "category": "post-emergent",
-      "old_price": 56.05,
-      "new_price": 51.29,
-      "drop_percent": 8.5,
-      "old_retailer": "Amazon",
-      "new_retailer": "Amazon",
-      "url": "https://www.amazon.com/dp/B01IRWSIUG?tag=lawndominator-20",
-      "in_stock": true,
-      "quality_verified": true,
-      "created_at": "2026-12-09T08:31:46.179161+00:00"
     }
   ]
 }
