@@ -1,28 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T05:28:31.425361+00:00",
+  "generated_at": "2026-12-12T06:16:17.362243+00:00",
   "min_drop_percent": 5.0,
   "retention_days": 7,
   "current_alert_count": 0,
-  "alert_count": 5,
+  "alert_count": 4,
   "alerts": [
-    {
-      "id": "medina-humate-humic-acid:best_price_drop:amazon:16.99:15.67",
-      "type": "best_price_drop",
-      "product_id": 489,
-      "product_slug": "medina-humate-humic-acid",
-      "product_name": "HuMate Humic Acid",
-      "category": "soil-amendment",
-      "old_price": 16.99,
-      "new_price": 15.67,
-      "drop_percent": 7.8,
-      "old_retailer": "Amazon",
-      "new_retailer": "Amazon",
-      "url": "https://www.amazon.com/dp/B0036FDMWY?tag=lawndominator-20",
-      "in_stock": true,
-      "quality_verified": true,
-      "created_at": "2026-12-11T22:07:57.072038+00:00"
-    },
     {
       "id": "espoma-turf-tone-fall-winterizer-8-0-5:best_price_drop:amazon:65.04:61.32",
       "type": "best_price_drop",
