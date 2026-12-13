@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-13T13:59:53.683331+00:00",
+  "generated_at": "2026-12-13T15:01:18.482065+00:00",
   "saved_source_limit": 12,
   "totals": {
     "sources": 2762,
     "manual_verified_sources": 706,
-    "included_sources": 1395,
-    "not_included_sources": 759,
+    "included_sources": 1397,
+    "not_included_sources": 757,
     "invalid_sources": 608
   },
   "reason_counts": {
-    "included": 1395,
+    "included": 1397,
     "product_identity_mismatch": 595,
-    "no_extracted_offer": 374,
+    "no_extracted_offer": 372,
     "duplicate retailer product-page offer": 123,
     "not_checked_saved_source_limit": 103,
     "price older than 48 hours": 44,
@@ -25889,10 +25889,10 @@
           "retailer": "amazon",
           "retailer_name": "Amazon",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 99.98,
+          "offer_url": "https://www.amazon.com/dp/B001H1EQO2?tag=lawndominator-20"
         },
         {
           "url": "https://gciturfacademy.com/products/spyker-ergo-pro-spy50l-1p-50-broadcast-spreader",
@@ -26105,8 +26105,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 0,
-      "not_included_sources": 8,
+      "included_sources": 1,
+      "not_included_sources": 7,
       "invalid_sources": 22
     },
     {
@@ -28004,10 +28004,10 @@
           "retailer": "amazon",
           "retailer_name": "Amazon",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 192.49,
+          "offer_url": "https://www.amazon.com/dp/B07ZQT4TVV?tag=lawndominator-20"
         },
         {
           "url": "https://www.petratools.com/products/petratools-ultimate-sprayer-bundle-hd4000-4-gallon-backpack-sprayer-hd2000-s-2-gallon-sling-sprayer",
@@ -28090,8 +28090,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 0,
-      "not_included_sources": 5,
+      "included_sources": 1,
+      "not_included_sources": 4,
       "invalid_sources": 6
     },
     {
@@ -28956,7 +28956,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 20.54,
+          "price": 20.05,
           "offer_url": "https://www.amazon.com/dp/B076HW6S9K?tag=lawndominator-20"
         }
       ],
