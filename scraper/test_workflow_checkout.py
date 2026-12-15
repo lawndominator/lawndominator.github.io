@@ -51,6 +51,17 @@ class FeedWriterCheckoutTest(unittest.TestCase):
         reset = text.index("git reset --hard origin/main")
         self.assertLess(guard, reset)
 
+    def test_fast_lane_starts_a_skipped_full_sweep(self):
+        text = (WORKFLOWS / "price-scraper-fast-lane.yml").read_text()
+        self.assertRegex(text, r"(?m)^  actions: write\b")
+        step = text[text.index("- name: Start a full sweep if GitHub skipped its schedule"):]
+        self.assertIn("if: always()", step)
+        # Never stack a second sweep on one that is queued or running.
+        self.assertIn('select(.status != "completed")', step)
+        self.assertIn("gh workflow run price-scraper.yml", step)
+        sweep = (WORKFLOWS / "price-scraper.yml").read_text()
+        self.assertRegex(sweep, r"(?m)^  workflow_dispatch:")
+
 
 if __name__ == "__main__":
     unittest.main()
