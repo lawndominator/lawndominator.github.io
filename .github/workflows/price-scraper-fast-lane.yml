@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write  # needed to commit prices.json back to the repo
+  actions: write   # needed to start a full sweep when GitHub skipped its schedule
 
 # Same group as price-scraper.yml so a full sweep and a fast-lane tick never
 # run their git-reset/commit/push steps concurrently and race on the same
@@ -107,3 +108,32 @@ jobs:
           # Only commit if something actually changed
           git diff --cached --quiet || git commit -m "chore: fast-lane price update $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           git push
+
+      - name: Start a full sweep if GitHub skipped its schedule
+        # GitHub runs only 1 or 2 of the full sweep's 6 daily cron ticks
+        # (2026-12: sweeps 25 hours apart, every merchant price but Amazon
+        # read once a day). A dispatch from GITHUB_TOKEN is one of the events
+        # GitHub still starts a run for (docs: GITHUB_TOKEN, "When GITHUB_TOKEN
+        # triggers workflow runs"). The sweep queues in price-feed-write and
+        # starts when this run ends.
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SWEEP_MAX_GAP_HOURS: "4"
+        run: |
+          runs="$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/price-scraper.yml/runs?per_page=20")"
+          active="$(jq '[.workflow_runs[] | select(.status != "completed")] | length' <<<"$runs")"
+          if [ "$active" -gt 0 ]; then
+            echo "A full sweep is already queued or running."
+            exit 0
+          fi
+          last="$(jq -r '[.workflow_runs[] | select(.conclusion == "success")][0].run_started_at // empty' <<<"$runs")"
+          if [ -n "$last" ]; then
+            age=$(( $(date -u +%s) - $(date -u -d "$last" +%s) ))
+            echo "Last successful full sweep started $last ($(( age / 3600 )) h ago)."
+            if [ "$age" -lt $(( SWEEP_MAX_GAP_HOURS * 3600 )) ]; then
+              exit 0
+            fi
+          fi
+          echo "Starting a full sweep."
+          gh workflow run price-scraper.yml --repo "$GITHUB_REPOSITORY" --ref main
