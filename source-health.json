@@ -1,25 +1,24 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T04:48:00.777065+00:00",
-  "saved_source_limit": 12,
+  "generated_at": "2026-12-15T05:45:44.060985+00:00",
+  "saved_source_limit": 8,
   "totals": {
     "sources": 2762,
     "manual_verified_sources": 706,
-    "included_sources": 1435,
-    "not_included_sources": 719,
+    "included_sources": 1477,
+    "not_included_sources": 677,
     "invalid_sources": 608
   },
   "reason_counts": {
-    "included": 1435,
+    "included": 1477,
     "product_identity_mismatch": 595,
-    "no_extracted_offer": 320,
+    "no_extracted_offer": 288,
     "duplicate retailer product-page offer": 147,
-    "not_checked_saved_source_limit": 102,
+    "not_checked_saved_source_limit": 109,
     "price source is not independently quality-verified": 27,
     "no_price": 26,
     "package size is ambiguous for a size-sensitive product": 22,
     "implausible same-package price outlier": 17,
-    "price older than 48 hours": 17,
     "below $10.00 minimum for this category": 14,
     "above $500.00 maximum for this product": 9,
     "non_retail_or_laboratory_product": 6,
@@ -407,7 +406,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 158.0,
+          "price": 157.92,
           "offer_url": "https://www.amazon.com/dp/B0051GXXPW?tag=lawndominator-20"
         },
         {
@@ -415,8 +414,8 @@
           "retailer": "sodsolutions",
           "retailer_name": "Sod Solutions",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 164.95,
           "offer_url": "https://sodsolutions.com/shop/weed-control/pre-emergent-weed-control/dimension-2ew"
         },
@@ -585,8 +584,8 @@
           "retailer": "sod-solutions",
           "retailer_name": "Sod Solutions",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 164.95,
           "offer_url": "https://sodsolutions.com/shop/weed-control/pre-emergent-weed-control/dimension-2ew/?utm_source=google&utm_medium=google-shopping&srsltid=AfmBOoqvKvy3TlQDKjao92F5F_Rx7UKFOEgMprxUbovv8MxWrLQ4D7BUD4o"
         },
@@ -1969,8 +1968,8 @@
           "retailer": "walmart-home-garden-supply",
           "retailer_name": "Walmart - Home & Garden Supply",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 195.88,
           "offer_url": "https://www.walmart.com/ip/Gallery-75-DF-Herbicide-1-Lb/237857577?wmlspartner=wlpa&selectedSellerId=5972&veh=seo_fpl&cn=google"
         },
@@ -2039,8 +2038,8 @@
           "retailer": "walmart-solutions-pest-lawn",
           "retailer_name": "Walmart - Solutions Pest & Lawn",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 195.88,
           "offer_url": "https://www.walmart.com/ip/Gallery-75-DF-Herbicide-1-Lb/237857577?wmlspartner=wlpa&selectedSellerId=9396&veh=seo_fpl&cn=google"
         }
@@ -3363,8 +3362,8 @@
           "retailer": "walmart-lawn-pest-control-supply",
           "retailer_name": "Walmart - Lawn & Pest Control Supply",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 178.0,
           "offer_url": "https://www.walmart.com/ip/Celsius-WG-Postemergence-Herbicide-10-oz-Bottle-by-Envu/606383788?wmlspartner=wlpa&selectedSellerId=101444091&selectedOfferId=1A1F0164AC9F348286E1C76DE9A693F1&conditionGroupCode=1&veh=seo_fpl&cn=google"
         },
@@ -3383,8 +3382,8 @@
           "retailer": "walmart-solutions-pest-lawn",
           "retailer_name": "Walmart - Solutions Pest & Lawn",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 178.0,
           "offer_url": "https://www.walmart.com/ip/Celsius-WG-Postemergence-Herbicide-10-oz-Bottle-by-Envu/606383788?wmlspartner=wlpa&selectedSellerId=9396&veh=seo_fpl&cn=google"
         }
@@ -4246,9 +4245,9 @@
           "retailer_name": "eBay - seedranch",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
-          "price": 87.77,
-          "offer_url": "https://www.ebay.com/itm/325471149174?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AfmBOorlBKKkb-Oc_ubOvBJnl8hO2GwjA1SyyrZ6fwo2oH0og_ZDorxAMFc"
+          "reason": "no_extracted_offer",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.pedchem.com/products/drive-xlr8-herbicide-crabgrass-killer?currency=USD&country=US&variant=28159042821&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=d0019d867e37&srsltid=AfmBOorK_7pfwfyZ_DFZi5sgkSlsBv2MHm_LyOUAmhujPsk9HWzjG1baj5I",
@@ -6967,7 +6966,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 90.31,
+          "price": 91.24,
           "offer_url": "https://www.ebay.com/itm/116094372467?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AfmBOor4BVzFVRpP29sqWfcjv6C6YqN9NEIm5AoVHkZDuR6-fc0w4Una2Xg"
         },
         {
@@ -7426,8 +7425,8 @@
           "retailer": "walmart-home-garden-supply",
           "retailer_name": "Walmart - Home & Garden Supply",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 389.99,
           "offer_url": "https://www.walmart.com/ip/Revolver-Post-Emergence-Herbicide-For-Grassy-Weeds-32-fl-oz-Bottle-by-Envu/5372923943?wmlspartner=wlpa&selectedSellerId=5972&veh=seo_fpl&cn=google"
         },
@@ -7506,8 +7505,8 @@
           "retailer": "walmart-solutions-pest-lawn",
           "retailer_name": "Walmart - Solutions Pest & Lawn",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 389.99,
           "offer_url": "https://www.walmart.com/ip/Revolver-Post-Emergence-Herbicide-For-Grassy-Weeds-32-fl-oz-Bottle-by-Envu/5372923943?wmlspartner=wlpa&selectedSellerId=9396&veh=seo_fpl&cn=google"
         },
@@ -10828,8 +10827,8 @@
           "retailer": "pestrong-com",
           "retailer_name": "Pestrong.com",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 91.95,
           "offer_url": "https://pestrong.com/product/headway-g-broad-spectrum-fungicide-30-lbs/?srsltid=AfmBOop4Y13Ii9E1O4pxPqLS771NR0YyswkJdDebsHECqpzbeqK6zrQ1Qgw"
         },
@@ -11004,8 +11003,8 @@
           "offer_url": "https://www.amazon.com/dp/B00BEYQ8DO?tag=lawndominator-20"
         }
       ],
-      "included_sources": 24,
-      "not_included_sources": 6,
+      "included_sources": 23,
+      "not_included_sources": 7,
       "invalid_sources": 0
     },
     {
@@ -11109,8 +11108,8 @@
           "retailer": "walmart-home-garden-supply",
           "retailer_name": "Walmart - Home & Garden Supply",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 173.58,
           "offer_url": "https://www.walmart.com/ip/Armada-50-WDG-Fungicide-2-lbs-Jug-by-Envu/1390282634?wmlspartner=wlpa&selectedSellerId=5972&veh=seo_fpl&cn=google"
         },
@@ -11209,8 +11208,8 @@
           "retailer": "walmart-solutions-pest-lawn",
           "retailer_name": "Walmart - Solutions Pest & Lawn",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 173.58,
           "offer_url": "https://www.walmart.com/ip/Armada-50-WDG-Fungicide-2-lbs-Jug-by-Envu/1390282634?wmlspartner=wlpa&selectedSellerId=9396&veh=seo_fpl&cn=google"
         },
@@ -11311,7 +11310,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 170.31,
+          "price": 173.54,
           "offer_url": "https://www.amazon.com/dp/B082BB3R17?tag=lawndominator-20"
         }
       ],
@@ -13820,8 +13819,8 @@
           "retailer": "growcycle",
           "retailer_name": "Growcycle",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 119.95,
           "offer_url": "https://growcycle.com/lawn-synergy-en/crop-protection/acelepryn-insecticide-liquid-grub-and-armyworm-control?srsltid=AfmBOorlcXh7iOOP0N1pkq3I0eG_IG9UGeTavZQ2MEXIY1WGntYmBQuszaI"
         },
@@ -13830,8 +13829,8 @@
           "retailer": "growcycle",
           "retailer_name": "Growcycle",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 119.95,
           "offer_url": "https://growcycle.com/lawn-synergy-en/crop-protection/acelepryn-insecticide-liquid-grub-and-armyworm-control?srsltid=AfmBOoo2bWaCSZXTbhp98Q7g3ahe1Cy4eWfEtHfd_ibiLNdaMLCVnA09610"
         },
@@ -13932,7 +13931,7 @@
           "retailer_name": "Amazon",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -13962,7 +13961,7 @@
           "retailer_name": "GCI Turf Academy",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -19058,7 +19057,7 @@
           "retailer_name": "Lawn Synergy",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -19098,7 +19097,7 @@
           "retailer_name": "Arbico Organics",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -19108,7 +19107,7 @@
           "retailer_name": "Treehelp",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         }
@@ -19201,7 +19200,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 390.0,
+          "price": 340.0,
           "offer_url": "https://www.hummert.com/mycoapply-ultrafine-endo-3-ecto-20lbs-02106500"
         },
         {
@@ -19735,7 +19734,7 @@
           "retailer_name": "Target",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -21173,7 +21172,7 @@
           "retailer_name": "Walmart",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -21273,8 +21272,8 @@
           "retailer": "ewingoutdoorsupply",
           "retailer_name": "Ewing Outdoor Supply",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 38.13,
           "offer_url": "https://www.ewingoutdoorsupply.com/54053520-pro-soil-enhancer-carbonizpn-fertilizer-40-lb-bag"
         },
@@ -21293,8 +21292,8 @@
           "retailer": "golfcourselawn",
           "retailer_name": "Golf Course Lawn Store",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 79.99,
           "offer_url": "https://golfcourselawn.store/products/essential-g%e2%84%a2-granular-carbon-free-shipping"
         },
@@ -21303,8 +21302,8 @@
           "retailer": "marshallgrain",
           "retailer_name": "Marshallgrain",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 44.99,
           "offer_url": "https://www.marshallgrain.com/product-page/carbonizpn"
         },
@@ -21319,8 +21318,8 @@
           "offer_url": "https://shop.mirimichigreen.com/products/carbonizpn%e2%84%a2-soil-enhancer"
         }
       ],
-      "included_sources": 2,
-      "not_included_sources": 3,
+      "included_sources": 5,
+      "not_included_sources": 0,
       "invalid_sources": 0
     },
     {
@@ -21546,8 +21545,8 @@
           "retailer": "seedworldusa",
           "retailer_name": "Seed World",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 24.95,
           "offer_url": "https://www.seedworldusa.com/products/chelated-liquid-iron-fertilizer-1-gallon"
         },
@@ -21556,8 +21555,8 @@
           "retailer": "solutions",
           "retailer_name": "Solutions Pest & Lawn",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 7.57,
           "offer_url": "https://www.solutionsstores.com/southern-ag-chelated-liquid-iron"
         },
@@ -21586,8 +21585,8 @@
           "retailer": "walmart",
           "retailer_name": "Walmart",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 15.21,
           "offer_url": "https://www.walmart.com/ip/649671973"
         },
@@ -21622,8 +21621,8 @@
           "offer_url": "https://tierrasupplyco.com/products/2-5-gal-12-0-0-chelated-southern-ag?variant=45034788258099"
         }
       ],
-      "included_sources": 6,
-      "not_included_sources": 4,
+      "included_sources": 9,
+      "not_included_sources": 1,
       "invalid_sources": 0
     },
     {
@@ -21979,8 +21978,8 @@
           "retailer": "seedranch",
           "retailer_name": "Seed Ranch",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 47.77,
           "offer_url": "https://www.seedranch.com/Sulfate-of-Potash-0-0-50-Fertilizer-20-Lbs-p/sulfate-of-potash-20.htm"
         },
@@ -21989,8 +21988,8 @@
           "retailer": "seedbarn",
           "retailer_name": "Seed Barn",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 47.77,
           "offer_url": "https://seedbarn.com/products/sulfate-of-potash-0-0-50-granular-fertilizer-20-lbs"
         },
@@ -21999,8 +21998,8 @@
           "retailer": "seedworldusa",
           "retailer_name": "Seed World",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 27.77,
           "offer_url": "https://www.seedworldusa.com/products/copy-of-sulfate-of-potash-0-0-50-granular-fertilizer-20-lbs"
         },
@@ -22009,8 +22008,8 @@
           "retailer": "walmart",
           "retailer_name": "Walmart",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 21.99,
           "offer_url": "https://www.walmart.com/ip/866683671"
         },
@@ -22039,8 +22038,8 @@
           "retailer": "seedranch",
           "retailer_name": "Seed Ranch",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 47.77,
           "offer_url": "https://www.bizrate.com/ratings_guide/merchant_detail__mid--283453.html?rf=sur"
         },
@@ -22065,8 +22064,8 @@
           "offer_url": "https://www.themillstores.com/products/sulfate-of-potash-0-0-50-fertilizer?variant=47974179111151"
         }
       ],
-      "included_sources": 3,
-      "not_included_sources": 7,
+      "included_sources": 8,
+      "not_included_sources": 2,
       "invalid_sources": 0
     },
     {
@@ -22111,7 +22110,7 @@
           "retailer_name": "Siteone",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -22120,8 +22119,8 @@
           "retailer": "ebay",
           "retailer_name": "eBay",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 99.95,
           "offer_url": "https://www.ebay.com/itm/285868654283"
         },
@@ -22130,8 +22129,8 @@
           "retailer": "walmart",
           "retailer_name": "Walmart",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 92.95,
           "offer_url": "https://www.walmart.com/ip/2901222193"
         },
@@ -22140,8 +22139,8 @@
           "retailer": "bes-tex",
           "retailer_name": "BES-TEX",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 40.7,
           "offer_url": "https://www.bes-tex.com/catalogItems/view/carbonpro-g-soil-optimizer-with-47-4-compost-47-4-biochar-12-humic-acid-40-lbs"
         },
@@ -22186,8 +22185,8 @@
           "offer_url": "https://lawnsynergy.com/products/lesco-carbonpro-g?variant=42501778800778"
         }
       ],
-      "included_sources": 2,
-      "not_included_sources": 8,
+      "included_sources": 5,
+      "not_included_sources": 5,
       "invalid_sources": 1
     },
     {
@@ -22363,7 +22362,7 @@
           "retailer_name": "Homedepot",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "no_extracted_offer",
+          "reason": "not_checked_saved_source_limit",
           "price": null,
           "offer_url": null
         },
@@ -22968,8 +22967,8 @@
           "retailer": "coredepots",
           "retailer_name": "Coredepots",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 40.83,
           "offer_url": "https://coredepots.com/products/lesco-moisture-manager-liquid-surfactant-32-oz-hose-end-spray-bottle"
         },
@@ -22998,8 +22997,8 @@
           "retailer": "coredepots",
           "retailer_name": "Coredepots",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 40.83,
           "offer_url": "https://coredepots.com/products/lesco-moisture-manager-liquid-surfactant-32-oz-hose-end-spray-bottle?variant=50489188712612"
         },
@@ -23564,8 +23563,8 @@
           "retailer": "domyown",
           "retailer_name": "DoMyOwn",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 20.91,
           "offer_url": "https://www.domyown.com/hi-yield-iron-sulfate-p-17880.html"
         },
@@ -23574,8 +23573,8 @@
           "retailer": "zoro",
           "retailer_name": "Zoro",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 15.19,
           "offer_url": "https://www.zoro.com/hi-yield-hi-yield-iron-sulfate-1000-sq-ft-4-lb-32340/i/G800445985"
         },
@@ -23604,14 +23603,14 @@
           "retailer": "siteone",
           "retailer_name": "SiteOne",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "price older than 48 hours",
+          "status": "included",
+          "reason": "included",
           "price": 13.24,
           "offer_url": "https://www.siteone.com/en/32340-p-hi-yield-iron-sulfate-all-purpose-granular-soil-amendment-4-lb-bag/p/942039"
         }
       ],
-      "included_sources": 3,
-      "not_included_sources": 3,
+      "included_sources": 6,
+      "not_included_sources": 0,
       "invalid_sources": 0
     },
     {
@@ -23886,10 +23885,10 @@
           "retailer": "homedepot",
           "retailer_name": "The Home Depot",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 18.39,
+          "offer_url": "https://www.homedepot.com/p/Scotts-Handy-Green-II-2-lb-1-500-sq-ft-Hand-Held-Broadcast-Spreader-71133/100066212"
         },
         {
           "url": "https://www.amazon.com/dp/B0GJSN72ZV?tag=lawndominator-20",
@@ -23972,8 +23971,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 0,
-      "not_included_sources": 3,
+      "included_sources": 1,
+      "not_included_sources": 2,
       "invalid_sources": 9
     },
     {
@@ -24501,10 +24500,10 @@
           "retailer": "ebay",
           "retailer_name": "eBay",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 653.59,
+          "offer_url": "https://www.ebay.com/itm/146196423297"
         },
         {
           "url": "https://www.comintec.com/listing/lesco-50lb-push-spreader",
@@ -24587,8 +24586,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 1,
-      "not_included_sources": 6,
+      "included_sources": 2,
+      "not_included_sources": 5,
       "invalid_sources": 3
     },
     {
@@ -25056,10 +25055,10 @@
           "retailer": "homedepot",
           "retailer_name": "The Home Depot",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 235.37,
+          "offer_url": "https://www.homedepot.com/p/80-lbs-Estate-Grade-Spreader-with-Pneumatic-Wheels-2050P/300296107"
         },
         {
           "url": "https://www.domyown.com/earthway-professional-broadcast-spreader-2050p-p-3917.html",
@@ -25076,10 +25075,10 @@
           "retailer": "earthway",
           "retailer_name": "Earthway",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 191.28,
+          "offer_url": "https://earthway.com/product/2050p-estate-residential-broadcast-spreader"
         },
         {
           "url": "https://www.zoro.com/earthway-deluxe-spreader-w-pneumatic-tires-2050p/i/G4377424",
@@ -25106,10 +25105,10 @@
           "retailer": "factorypure",
           "retailer_name": "FactoryPure",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 183.99,
+          "offer_url": "https://factorypure.com/products/earthway-2050p-commercial-broadcast-spreader-80-lbs-hopper-with-pneumatic-tires-new"
         },
         {
           "url": "https://www.mscdirect.com/product/details/00983957",
@@ -25146,10 +25145,10 @@
           "retailer": "walmart",
           "retailer_name": "Walmart",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 184.99,
+          "offer_url": "https://www.walmart.com/ip/22257172"
         },
         {
           "url": "https://www.lowes.com/pd/EarthWay-80-lb-Commercial-Broadcast-Fertilizer-Spreader/5015441383",
@@ -25176,10 +25175,10 @@
           "retailer": "amazon",
           "retailer_name": "Amazon",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "not_checked_saved_source_limit",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 190.99,
+          "offer_url": "https://www.amazon.com/dp/B0000BYDXN?tag=lawndominator-20"
         },
         {
           "url": "https://www.amazon.com/dp/B00002N66D?tag=lawndominator-20",
@@ -25262,8 +25261,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 0,
-      "not_included_sources": 15,
+      "included_sources": 5,
+      "not_included_sources": 10,
       "invalid_sources": 6
     },
     {
@@ -25277,20 +25276,20 @@
           "retailer": "homedepot",
           "retailer_name": "The Home Depot",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 165.37,
+          "offer_url": "https://www.homedepot.com/p/EARTHWAY-65-lbs-Capacity-Estate-Grade-Broadcast-Spreader-2030P-PLUS/300314008"
         },
         {
           "url": "https://factorypure.com/products/earthway-broadcast-spreader-65-lbs-hopper-with-pneumatic-tires-2030p-plus-new",
           "retailer": "factorypure",
           "retailer_name": "FactoryPure",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 145.48,
+          "offer_url": "https://factorypure.com/products/earthway-broadcast-spreader-65-lbs-hopper-with-pneumatic-tires-2030p-plus-new"
         },
         {
           "url": "https://www.solutionsstores.com/earthway-residential-broadcast-spreader",
@@ -25367,10 +25366,10 @@
           "retailer": "amazon",
           "retailer_name": "Amazon",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "not_checked_saved_source_limit",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 164.99,
+          "offer_url": "https://www.amazon.com/dp/B000XS3EFW?tag=lawndominator-20"
         },
         {
           "url": "https://www.amazon.com/dp/B0FTHLK5LJ?tag=lawndominator-20",
@@ -25413,8 +25412,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 0,
-      "not_included_sources": 7,
+      "included_sources": 3,
+      "not_included_sources": 4,
       "invalid_sources": 7
     },
     {
@@ -25859,10 +25858,10 @@
           "retailer": "zoro",
           "retailer_name": "Zoro",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 134.99,
+          "offer_url": "https://www.zoro.com/scotts-scotts-edgeguard-dlx-5-ft-w-broadcast-push-spreader-for-fertilizerice-meltseed-60-lb-76232/i/G9451956"
         },
         {
           "url": "https://www.lowes.com/pd/Scotts/5004046249",
@@ -26105,8 +26104,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 0,
-      "not_included_sources": 8,
+      "included_sources": 1,
+      "not_included_sources": 7,
       "invalid_sources": 22
     },
     {
@@ -26190,10 +26189,10 @@
           "retailer": "shop",
           "retailer_name": "Shop App",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 178.24,
+          "offer_url": "https://shop.app/products/7884019400874"
         },
         {
           "url": "https://enjoytool.com/product/30-lbs-Cap-Elite-Spreader-Scotts-Mfr-75902-GRG9454756",
@@ -26276,8 +26275,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 1,
-      "not_included_sources": 6,
+      "included_sources": 2,
+      "not_included_sources": 5,
       "invalid_sources": 9
     },
     {
@@ -26674,10 +26673,10 @@
           "retailer": "northerntool",
           "retailer_name": "Northern Tool",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 314.0,
+          "offer_url": "https://www.northerntool.com/products/brinly-hardy-broadcast-spreader-175-lb-capacity-model-bs-36bh-365344"
         },
         {
           "url": "https://www.lowes.com/pd/Brinly-175-lb-Capacity-Broadcast-Tow-Behind-Spreader/5013535417",
@@ -26714,10 +26713,10 @@
           "retailer": "homedepot",
           "retailer_name": "The Home Depot",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 338.53,
+          "offer_url": "https://www.homedepot.com/p/Brinly-Hardy-175-lb-3-5-cu-ft-Tow-Behind-Broadcast-Spreader-for-Lawn-Tractors-and-Zero-Turn-Mowers-BS36BH/202819024"
         },
         {
           "url": "https://brinly.com/products/bs-36bh-175-lb-tow-spreader",
@@ -26734,20 +26733,20 @@
           "retailer": "discounttoday",
           "retailer_name": "Discounttoday",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 493.88,
+          "offer_url": "https://discounttoday.net/product/brinly-bs361bh-a-175-lb-capacity-broadcast-tow-behind-spreader"
         },
         {
           "url": "https://discounttoday.net/product/brinly-bs36bh-a-175-lb-capacity-broadcast-tow-behind-spreader",
           "retailer": "discounttoday",
           "retailer_name": "Discounttoday",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 460.13,
+          "offer_url": "https://discounttoday.net/product/brinly-bs36bh-a-175-lb-capacity-broadcast-tow-behind-spreader"
         },
         {
           "url": "https://www.amazon.com/dp/B001U40NFC",
@@ -26760,8 +26759,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 2,
-      "not_included_sources": 7,
+      "included_sources": 6,
+      "not_included_sources": 3,
       "invalid_sources": 1
     },
     {
@@ -26785,10 +26784,10 @@
           "retailer": "zoro",
           "retailer_name": "Zoro",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 442.99,
+          "offer_url": "https://www.zoro.com/chapin-chapin-80-lb-rock-salt-ice-melt-spreader-8201a/i/G705736942"
         },
         {
           "url": "https://bigbigmart.com/product/chapin-8201a-80-lb-broadcast-compatible-with-ice-melt-salt-and-fertilizer",
@@ -26825,10 +26824,10 @@
           "retailer": "ebay",
           "retailer_name": "eBay",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 175.0,
+          "offer_url": "https://www.ebay.com/itm/306868754155"
         },
         {
           "url": "https://www.tractorsupply.com/tsc/product/chapin-80-lb-residential-salt-spreader-8201a-1584574",
@@ -26865,10 +26864,10 @@
           "retailer": "domyown",
           "retailer_name": "DoMyOwn",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 274.34,
+          "offer_url": "https://www.domyown.com/chapin-residential-salt-ice-melt-surespread-broadcast-spreader-80-lb-8201a-p-9841.html"
         },
         {
           "url": "https://www.amazon.com/dp/B0FTHLK5LJ?tag=lawndominator-20",
@@ -26881,8 +26880,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 2,
-      "not_included_sources": 5,
+      "included_sources": 5,
+      "not_included_sources": 2,
       "invalid_sources": 4
     },
     {
@@ -26896,20 +26895,20 @@
           "retailer": "walmart",
           "retailer_name": "Walmart",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 167.21,
+          "offer_url": "https://www.walmart.com/ip/836602104"
         },
         {
           "url": "https://www.utvmultisprayer.com/product/chapin-contractor-broadcast-turf-spreader-80-lb-capacity-model-8301c",
           "retailer": "utvmultisprayer",
           "retailer_name": "Utvmultisprayer",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 89.77,
+          "offer_url": "https://www.utvmultisprayer.com/product/chapin-contractor-broadcast-turf-spreader-80-lb-capacity-model-8301c"
         },
         {
           "url": "https://www.domyown.com/chapin-80-lb-contractor-turf-spreader-8301c-p-19638.html",
@@ -27002,8 +27001,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 1,
-      "not_included_sources": 6,
+      "included_sources": 3,
+      "not_included_sources": 4,
       "invalid_sources": 4
     },
     {
@@ -27409,10 +27408,10 @@
           "retailer": "bugsaway",
           "retailer_name": "Bugsaway",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 280.0,
+          "offer_url": "https://bugsaway.com/flowzone-storm-2-5-gallon-fzvaag-2-5"
         },
         {
           "url": "https://veseris.com/default/flowzone-storm-dripless-swaptank-backpack-sprayer-2-gallon",
@@ -27555,8 +27554,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 3,
-      "not_included_sources": 5,
+      "included_sources": 4,
+      "not_included_sources": 4,
       "invalid_sources": 10
     },
     {
@@ -27630,10 +27629,10 @@
           "retailer": "barndoorag",
           "retailer_name": "Barndoorag",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 239.99,
+          "offer_url": "https://barndoorag.com/flowzone-zephyr-battery-powered-backpack-sprayer-4-gal-fzsatj-3"
         },
         {
           "url": "https://fzspray.com/products/tool-only-zephyr-battery-powered-backpack-sprayer-4-gallon",
@@ -27766,8 +27765,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 3,
-      "not_included_sources": 5,
+      "included_sources": 4,
+      "not_included_sources": 4,
       "invalid_sources": 12
     },
     {
@@ -28024,10 +28023,10 @@
           "retailer": "walmart",
           "retailer_name": "Walmart",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 209.99,
+          "offer_url": "https://www.walmart.com/ip/763705483"
         },
         {
           "url": "https://www.ebay.com/itm/397985687597",
@@ -28090,8 +28089,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 0,
-      "not_included_sources": 5,
+      "included_sources": 1,
+      "not_included_sources": 4,
       "invalid_sources": 6
     },
     {
@@ -28226,10 +28225,10 @@
           "retailer": "cannavista",
           "retailer_name": "Cannavista",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 469.99,
+          "offer_url": "https://cannavista.com/grow-equipment-supplies/growing-accessories/sprayers-and-hoses/jacto-pjb16-battery-backpack-sprayer-4gal-lithium-ion"
         },
         {
           "url": "https://www.ebay.com/itm/124823780245",
@@ -28246,10 +28245,10 @@
           "retailer": "walmart",
           "retailer_name": "Walmart",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 379.99,
+          "offer_url": "https://www.walmart.com/ip/1264613986"
         },
         {
           "url": "https://www.amazon.com/dp/B01NA6K0SB",
@@ -28312,8 +28311,8 @@
           "offer_url": null
         }
       ],
-      "included_sources": 1,
-      "not_included_sources": 8,
+      "included_sources": 3,
+      "not_included_sources": 6,
       "invalid_sources": 4
     },
     {
@@ -30384,7 +30383,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 20.54,
+          "price": 20.51,
           "offer_url": "https://www.amazon.com/dp/B007KYQ2FQ?tag=lawndominator-20"
         }
       ],
