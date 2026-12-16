@@ -1,11 +1,28 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T08:08:57.911319+00:00",
+  "generated_at": "2026-12-16T12:00:55.791844+00:00",
   "min_drop_percent": 5.0,
   "retention_days": 7,
-  "current_alert_count": 0,
-  "alert_count": 15,
+  "current_alert_count": 1,
+  "alert_count": 16,
   "alerts": [
+    {
+      "id": "dismiss-nxt-herbicide:major_price_drop:amazon:139.42:124.65",
+      "type": "major_price_drop",
+      "product_id": 410,
+      "product_slug": "dismiss-nxt-herbicide",
+      "product_name": "Dismiss NXT Herbicide",
+      "category": "post-emergent",
+      "old_price": 139.42,
+      "new_price": 124.65,
+      "drop_percent": 10.6,
+      "old_retailer": "Amazon",
+      "new_retailer": "Amazon",
+      "url": "https://www.amazon.com/dp/B079G3Z2FH?tag=lawndominator-20",
+      "in_stock": true,
+      "quality_verified": true,
+      "created_at": "2026-12-16T12:00:55.791844+00:00"
+    },
     {
       "id": "hydretain:best_price_drop:pestrong:29.99:27.95",
       "type": "best_price_drop",
