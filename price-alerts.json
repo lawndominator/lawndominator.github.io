@@ -1,11 +1,28 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T13:04:46.942791+00:00",
+  "generated_at": "2026-12-16T17:05:29.594704+00:00",
   "min_drop_percent": 5.0,
   "retention_days": 7,
-  "current_alert_count": 0,
-  "alert_count": 15,
+  "current_alert_count": 1,
+  "alert_count": 16,
   "alerts": [
+    {
+      "id": "primo-maxx-tnex:major_price_drop:amazon:389.97:344.05",
+      "type": "major_price_drop",
+      "product_id": 421,
+      "product_slug": "primo-maxx-tnex",
+      "product_name": "Primo Maxx / T-Nex (Trinexapac-ethyl)",
+      "category": "pgr",
+      "old_price": 389.97,
+      "new_price": 344.05,
+      "drop_percent": 11.8,
+      "old_retailer": "Amazon",
+      "new_retailer": "Amazon",
+      "url": "https://www.amazon.com/dp/B073TLFBG3?tag=lawndominator-20",
+      "in_stock": true,
+      "quality_verified": true,
+      "created_at": "2026-12-16T17:05:29.594704+00:00"
+    },
     {
       "id": "hydretain:best_price_drop:pestrong:29.99:27.95",
       "type": "best_price_drop",
