@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T12:27:47.560990+00:00",
-  "saved_source_limit": 8,
+  "generated_at": "2026-12-18T13:31:24.420349+00:00",
+  "saved_source_limit": 12,
   "totals": {
     "sources": 2762,
     "manual_verified_sources": 706,
@@ -12,9 +12,9 @@
   "reason_counts": {
     "included": 1480,
     "product_identity_mismatch": 595,
-    "no_extracted_offer": 287,
+    "no_extracted_offer": 296,
     "duplicate retailer product-page offer": 147,
-    "not_checked_saved_source_limit": 109,
+    "not_checked_saved_source_limit": 100,
     "price source is not independently quality-verified": 27,
     "no_price": 24,
     "package size is ambiguous for a size-sensitive product": 22,
@@ -406,7 +406,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 158.0,
+          "price": 157.23,
           "offer_url": "https://www.amazon.com/dp/B0051GXXPW?tag=lawndominator-20"
         },
         {
@@ -2723,7 +2723,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 170.72,
+          "price": 163.92,
           "offer_url": "https://www.amazon.com/dp/B004HFT09Q?tag=lawndominator-20"
         },
         {
@@ -13931,7 +13931,7 @@
           "retailer_name": "Amazon",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "not_checked_saved_source_limit",
+          "reason": "no_extracted_offer",
           "price": null,
           "offer_url": null
         },
@@ -13961,7 +13961,7 @@
           "retailer_name": "GCI Turf Academy",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "not_checked_saved_source_limit",
+          "reason": "no_extracted_offer",
           "price": null,
           "offer_url": null
         },
@@ -15466,7 +15466,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 45.08,
+          "price": 45.03,
           "offer_url": "https://www.amazon.com/dp/B006GHV9B0?tag=lawndominator-20"
         },
         {
@@ -19057,7 +19057,7 @@
           "retailer_name": "Lawn Synergy",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "not_checked_saved_source_limit",
+          "reason": "no_extracted_offer",
           "price": null,
           "offer_url": null
         },
@@ -19097,7 +19097,7 @@
           "retailer_name": "Arbico Organics",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "not_checked_saved_source_limit",
+          "reason": "no_extracted_offer",
           "price": null,
           "offer_url": null
         },
@@ -19107,7 +19107,7 @@
           "retailer_name": "Treehelp",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "not_checked_saved_source_limit",
+          "reason": "no_extracted_offer",
           "price": null,
           "offer_url": null
         }
@@ -19734,7 +19734,7 @@
           "retailer_name": "Target",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "not_checked_saved_source_limit",
+          "reason": "no_extracted_offer",
           "price": null,
           "offer_url": null
         },
@@ -21172,7 +21172,7 @@
           "retailer_name": "Walmart",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "not_checked_saved_source_limit",
+          "reason": "no_extracted_offer",
           "price": null,
           "offer_url": null
         },
@@ -22110,7 +22110,7 @@
           "retailer_name": "Siteone",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "not_checked_saved_source_limit",
+          "reason": "no_extracted_offer",
           "price": null,
           "offer_url": null
         },
@@ -22362,7 +22362,7 @@
           "retailer_name": "Homedepot",
           "manual_verified": true,
           "status": "not_included",
-          "reason": "not_checked_saved_source_limit",
+          "reason": "no_extracted_offer",
           "price": null,
           "offer_url": null
         },
@@ -28535,7 +28535,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 33.5,
+          "price": 27.97,
           "offer_url": "https://www.amazon.com/dp/B00DU7Z62W?tag=lawndominator-20"
         }
       ],
@@ -28619,7 +28619,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 128.53,
+          "price": 125.94,
           "offer_url": "https://www.amazon.com/dp/B079G3Z2FH?tag=lawndominator-20"
         }
       ],
@@ -28724,7 +28724,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 55.23,
+          "price": 55.16,
           "offer_url": "https://www.amazon.com/dp/B01IRWSIUG?tag=lawndominator-20"
         }
       ],
