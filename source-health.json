@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T17:52:25.839190+00:00",
+  "generated_at": "2026-12-18T19:03:11.264463+00:00",
   "saved_source_limit": 12,
   "totals": {
     "sources": 2762,
     "manual_verified_sources": 706,
-    "included_sources": 1479,
-    "not_included_sources": 675,
+    "included_sources": 1480,
+    "not_included_sources": 674,
     "invalid_sources": 608
   },
   "reason_counts": {
-    "included": 1479,
+    "included": 1480,
     "product_identity_mismatch": 595,
-    "no_extracted_offer": 295,
+    "no_extracted_offer": 294,
     "duplicate retailer product-page offer": 147,
     "not_checked_saved_source_limit": 100,
     "price source is not independently quality-verified": 28,
@@ -11310,7 +11310,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 168.52,
+          "price": 172.11,
           "offer_url": "https://www.amazon.com/dp/B082BB3R17?tag=lawndominator-20"
         }
       ],
@@ -11782,7 +11782,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 81.78,
+          "price": 83.45,
           "offer_url": "https://www.amazon.com/dp/B004RVNT3I?tag=lawndominator-20"
         },
         {
@@ -23834,14 +23834,14 @@
           "retailer": "amazon",
           "retailer_name": "Amazon",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 35.6,
+          "offer_url": "https://www.amazon.com/dp/B011HY5Q1K?tag=lawndominator-20"
         }
       ],
-      "included_sources": 0,
-      "not_included_sources": 6,
+      "included_sources": 1,
+      "not_included_sources": 5,
       "invalid_sources": 16
     },
     {
@@ -28724,7 +28724,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 54.87,
+          "price": 54.76,
           "offer_url": "https://www.amazon.com/dp/B01IRWSIUG?tag=lawndominator-20"
         }
       ],
@@ -28955,7 +28955,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 21.01,
+          "price": 20.05,
           "offer_url": "https://www.amazon.com/dp/B076HW6S9K?tag=lawndominator-20"
         }
       ],
@@ -29270,7 +29270,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 91.07,
+          "price": 91.19,
           "offer_url": "https://www.amazon.com/dp/B000BX4VHE?tag=lawndominator-20"
         }
       ],
@@ -29627,7 +29627,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 45.85,
+          "price": 44.99,
           "offer_url": "https://www.amazon.com/dp/B0FVFV6K7N?tag=lawndominator-20"
         }
       ],
