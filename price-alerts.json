@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T22:33:38.845242+00:00",
+  "generated_at": "2026-12-19T23:13:20.085298+00:00",
   "min_drop_percent": 5.0,
   "retention_days": 7,
   "current_alert_count": 0,
-  "alert_count": 12,
+  "alert_count": 10,
   "alerts": [
     {
       "id": "scotts-halts:major_price_drop:amazon:33.50:27.97",
@@ -175,40 +175,6 @@
       "in_stock": true,
       "quality_verified": true,
       "created_at": "2026-12-15T05:45:44.060985+00:00"
-    },
-    {
-      "id": "sulfate-of-potash-0-0-50:major_price_drop:amazon:21.99:19.79",
-      "type": "major_price_drop",
-      "product_id": 215,
-      "product_slug": "sulfate-of-potash-0-0-50",
-      "product_name": "Sulfate of Potash 0-0-50",
-      "category": "macronutrient",
-      "old_price": 21.99,
-      "new_price": 19.79,
-      "drop_percent": 10.0,
-      "old_retailer": "Walmart",
-      "new_retailer": "Amazon",
-      "url": "https://www.amazon.com/dp/B0BL7XQ18Q?tag=lawndominator-20",
-      "in_stock": true,
-      "quality_verified": true,
-      "created_at": "2026-12-12T22:50:56.574136+00:00"
-    },
-    {
-      "id": "sulfate-of-potash-0-0-50:new_lowest_retailer:amazon:21.99:19.79",
-      "type": "new_lowest_retailer",
-      "product_id": 215,
-      "product_slug": "sulfate-of-potash-0-0-50",
-      "product_name": "Sulfate of Potash 0-0-50",
-      "category": "macronutrient",
-      "old_price": 21.99,
-      "new_price": 19.79,
-      "drop_percent": 10.0,
-      "old_retailer": "Walmart",
-      "new_retailer": "Amazon",
-      "url": "https://www.amazon.com/dp/B0BL7XQ18Q?tag=lawndominator-20",
-      "in_stock": true,
-      "quality_verified": true,
-      "created_at": "2026-12-12T22:50:56.574136+00:00"
     }
   ]
 }
