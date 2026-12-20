@@ -1,31 +1,31 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T16:01:48.129858+00:00",
+  "generated_at": "2026-12-20T17:12:46.234117+00:00",
   "saved_source_limit": 8,
   "totals": {
     "sources": 2952,
     "manual_verified_sources": 706,
-    "included_sources": 1668,
-    "not_included_sources": 676,
+    "included_sources": 1620,
+    "not_included_sources": 724,
     "invalid_sources": 608
   },
   "reason_counts": {
-    "included": 1668,
+    "included": 1620,
     "product_identity_mismatch": 595,
-    "no_extracted_offer": 285,
-    "duplicate retailer product-page offer": 147,
-    "not_checked_saved_source_limit": 112,
-    "price source is not independently quality-verified": 26,
-    "no_price": 24,
-    "package size is ambiguous for a size-sensitive product": 23,
+    "no_extracted_offer": 281,
+    "not_checked_saved_source_limit": 155,
+    "duplicate retailer product-page offer": 153,
+    "price source is not independently quality-verified": 27,
+    "no_price": 23,
+    "package size is ambiguous for a size-sensitive product": 22,
     "implausible same-package price outlier": 17,
-    "below $10.00 minimum for this category": 14,
-    "above $500.00 maximum for this product": 9,
-    "ambiguous product URL shared across catalog products": 6,
+    "below $10.00 minimum for this category": 16,
+    "above $500.00 maximum for this product": 10,
+    "above $300.00 maximum for this product": 6,
     "non_retail_or_laboratory_product": 6,
     "above $400.00 maximum for this product": 5,
+    "ambiguous product URL shared across catalog products": 5,
     "untrusted_retailer_domain": 5,
-    "above $300.00 maximum for this product": 4,
     "dry formulation package parsed as fluid ounces": 2,
     "insecure_retailer_url": 2,
     "below $5.00 minimum for this category": 1,
@@ -414,8 +414,8 @@
           "retailer": "sodsolutions",
           "retailer_name": "Sod Solutions",
           "manual_verified": true,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 164.95,
           "offer_url": "https://sodsolutions.com/shop/weed-control/pre-emergent-weed-control/dimension-2ew"
         },
@@ -584,8 +584,8 @@
           "retailer": "sod-solutions",
           "retailer_name": "Sod Solutions",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 164.95,
           "offer_url": "https://sodsolutions.com/shop/weed-control/pre-emergent-weed-control/dimension-2ew/?utm_source=google&utm_medium=google-shopping&srsltid=AfmBOoqvKvy3TlQDKjao92F5F_Rx7UKFOEgMprxUbovv8MxWrLQ4D7BUD4o"
         },
@@ -1968,8 +1968,8 @@
           "retailer": "walmart-home-garden-supply",
           "retailer_name": "Walmart - Home & Garden Supply",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 195.88,
           "offer_url": "https://www.walmart.com/ip/Gallery-75-DF-Herbicide-1-Lb/237857577?wmlspartner=wlpa&selectedSellerId=5972&veh=seo_fpl&cn=google"
         },
@@ -2038,8 +2038,8 @@
           "retailer": "walmart-solutions-pest-lawn",
           "retailer_name": "Walmart - Solutions Pest & Lawn",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 195.88,
           "offer_url": "https://www.walmart.com/ip/Gallery-75-DF-Herbicide-1-Lb/237857577?wmlspartner=wlpa&selectedSellerId=9396&veh=seo_fpl&cn=google"
         }
@@ -2723,7 +2723,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 161.82,
+          "price": 160.22,
           "offer_url": "https://www.amazon.com/dp/B004HFT09Q?tag=lawndominator-20"
         },
         {
@@ -3362,8 +3362,8 @@
           "retailer": "walmart-lawn-pest-control-supply",
           "retailer_name": "Walmart - Lawn & Pest Control Supply",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 178.0,
           "offer_url": "https://www.walmart.com/ip/Celsius-WG-Postemergence-Herbicide-10-oz-Bottle-by-Envu/606383788?wmlspartner=wlpa&selectedSellerId=101444091&selectedOfferId=1A1F0164AC9F348286E1C76DE9A693F1&conditionGroupCode=1&veh=seo_fpl&cn=google"
         },
@@ -3382,8 +3382,8 @@
           "retailer": "walmart-solutions-pest-lawn",
           "retailer_name": "Walmart - Solutions Pest & Lawn",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 178.0,
           "offer_url": "https://www.walmart.com/ip/Celsius-WG-Postemergence-Herbicide-10-oz-Bottle-by-Envu/606383788?wmlspartner=wlpa&selectedSellerId=9396&veh=seo_fpl&cn=google"
         }
@@ -6905,9 +6905,9 @@
           "retailer_name": "Seed Barn",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "reason": "duplicate retailer product-page offer",
+          "price": 227.77,
+          "offer_url": "https://seedbarn.com/products/trimec-classic-broadleaf-herbicide-2-5-gallons?variant=47621611094234"
         },
         {
           "url": "https://www.counciloxford.com/product/industries/homeowners/trimec-southern-broadleaf-herbicide",
@@ -7425,8 +7425,8 @@
           "retailer": "walmart-home-garden-supply",
           "retailer_name": "Walmart - Home & Garden Supply",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 389.99,
           "offer_url": "https://www.walmart.com/ip/Revolver-Post-Emergence-Herbicide-For-Grassy-Weeds-32-fl-oz-Bottle-by-Envu/5372923943?wmlspartner=wlpa&selectedSellerId=5972&veh=seo_fpl&cn=google"
         },
@@ -7505,8 +7505,8 @@
           "retailer": "walmart-solutions-pest-lawn",
           "retailer_name": "Walmart - Solutions Pest & Lawn",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 389.99,
           "offer_url": "https://www.walmart.com/ip/Revolver-Post-Emergence-Herbicide-For-Grassy-Weeds-32-fl-oz-Bottle-by-Envu/5372923943?wmlspartner=wlpa&selectedSellerId=9396&veh=seo_fpl&cn=google"
         },
@@ -8148,9 +8148,9 @@
           "retailer_name": "eBay - its_supply",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "reason": "above $500.00 maximum for this product",
+          "price": 508.95,
+          "offer_url": "https://www.ebay.com/itm/335759920804?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AfmBOooAunkI25LsiSkJYuuNv4j_WBykr3W-Flp4pMWfkQE_KdcSU5-n_9Y"
         },
         {
           "url": "https://www.ebay.com/itm/287443294718?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item",
@@ -11108,8 +11108,8 @@
           "retailer": "walmart-home-garden-supply",
           "retailer_name": "Walmart - Home & Garden Supply",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 173.58,
           "offer_url": "https://www.walmart.com/ip/Armada-50-WDG-Fungicide-2-lbs-Jug-by-Envu/1390282634?wmlspartner=wlpa&selectedSellerId=5972&veh=seo_fpl&cn=google"
         },
@@ -11208,8 +11208,8 @@
           "retailer": "walmart-solutions-pest-lawn",
           "retailer_name": "Walmart - Solutions Pest & Lawn",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 173.58,
           "offer_url": "https://www.walmart.com/ip/Armada-50-WDG-Fungicide-2-lbs-Jug-by-Envu/1390282634?wmlspartner=wlpa&selectedSellerId=9396&veh=seo_fpl&cn=google"
         },
@@ -11310,7 +11310,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 172.77,
+          "price": 167.99,
           "offer_url": "https://www.amazon.com/dp/B082BB3R17?tag=lawndominator-20"
         }
       ],
@@ -11782,7 +11782,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 81.78,
+          "price": 83.45,
           "offer_url": "https://www.amazon.com/dp/B004RVNT3I?tag=lawndominator-20"
         },
         {
@@ -12815,9 +12815,9 @@
           "retailer_name": "Seed Barn",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
-          "price": 217.77,
-          "offer_url": "https://seedbarn.com/products/medallion-wdg-fungicide-8-oz?currency=USD&country=US&variant=12537998442596&stkn=fe2774b158dd&srsltid=AfmBOoqfGwd8N70q3Be9S19mdvvqYS2EfOUExSa1zkzrCx2GGsHtxGBMgX0"
+          "reason": "no_extracted_offer",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://veseris.com/default/medallion-wdg-fungicide-8-oz?srsltid=AfmBOoqUZmG4poWht2lPjOwbOTfq21ZqWrgCEyXj5pmeGM44Ce-dIGPQ4dw",
@@ -13026,9 +13026,9 @@
           "retailer_name": "Seed Barn",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "reason": "duplicate retailer product-page offer",
+          "price": 789.95,
+          "offer_url": "https://seedbarn.com/products/subdue-maxx-turf-fungicide-1-gallon?variant=47651436888282"
         },
         {
           "url": "https://www.solutionsstores.com/subdue-maxx-fungicide?sku=NITR16&srsltid=AfmBOoraZGBzDBgCCzKf91-7CgEoOnvnl4WL2G8zsVj3jNuvBFxeM3rLEuY",
@@ -13296,9 +13296,9 @@
           "retailer_name": "Seed Barn",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "reason": "duplicate retailer product-page offer",
+          "price": 789.95,
+          "offer_url": "https://seedbarn.com/products/subdue-maxx-turf-fungicide-1-gallon?currency=USD&country=US&variant=47651436921050&stkn=fe2774b158dd&srsltid=AU7gw4XAgva3aCq_eDg3jnRmXGmOgjvX31QvY4qdt-lfWmkHPkBXt7yZWpc"
         }
       ],
       "included_sources": 15,
@@ -13819,8 +13819,8 @@
           "retailer": "growcycle",
           "retailer_name": "Growcycle",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 119.95,
           "offer_url": "https://growcycle.com/lawn-synergy-en/crop-protection/acelepryn-insecticide-liquid-grub-and-armyworm-control?srsltid=AfmBOorlcXh7iOOP0N1pkq3I0eG_IG9UGeTavZQ2MEXIY1WGntYmBQuszaI"
         },
@@ -13829,8 +13829,8 @@
           "retailer": "growcycle",
           "retailer_name": "Growcycle",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 119.95,
           "offer_url": "https://growcycle.com/lawn-synergy-en/crop-protection/acelepryn-insecticide-liquid-grub-and-armyworm-control?srsltid=AfmBOoo2bWaCSZXTbhp98Q7g3ahe1Cy4eWfEtHfd_ibiLNdaMLCVnA09610"
         },
@@ -15263,8 +15263,8 @@
           "retailer": "forestry-suppliers",
           "retailer_name": "Forestry Suppliers",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "ambiguous product URL shared across catalog products",
+          "status": "included",
+          "reason": "included",
           "price": 27.95,
           "offer_url": "https://www.forestry-suppliers.com/product_pages/Viewitem.asp?item=17300&srsltid=AfmBOopLEK4wCpGcuMDCI2shoM-6H07R3w_RixVsS6ixpM8caAfJlxFCUH8"
         },
@@ -15429,8 +15429,8 @@
           "offer_url": "https://www.solutionsstores.com/bifen-it-insecticide?sku=CSI63&srsltid=AU7gw4WoqX5xeFqH54ohXghAcHob4Pkq8UeEKOONiIEH0BfkFaup3KcNMpc"
         }
       ],
-      "included_sources": 26,
-      "not_included_sources": 16,
+      "included_sources": 27,
+      "not_included_sources": 15,
       "invalid_sources": 8
     },
     {
@@ -17781,10 +17781,10 @@
           "retailer": "seed-barn",
           "retailer_name": "Seed Barn",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "status": "included",
+          "reason": "included",
+          "price": 409.99,
+          "offer_url": "https://seedbarn.com/products/mainspring-gnl-insecticide"
         },
         {
           "url": "https://seedbarn.com/products/mainspring-gnl-insecticide?variant=47315579633882",
@@ -17792,9 +17792,9 @@
           "retailer_name": "Seed Barn",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "reason": "duplicate retailer product-page offer",
+          "price": 409.99,
+          "offer_url": "https://seedbarn.com/products/mainspring-gnl-insecticide?variant=47315579633882"
         },
         {
           "url": "https://www.domyown.com/mainspring-gnl-insecticide-p-21927.html?utm_source=google&utm_medium=organic&utm_campaign=surfaces-across-google&utm_term=21927&srsltid=AfmBOopD-r6mCEMSs6X0e1WsT0mRsPRIOvNUGWcoccUSjHmAcdvytd-xGjo",
@@ -17872,9 +17872,9 @@
           "retailer_name": "Seed Barn",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "reason": "duplicate retailer product-page offer",
+          "price": 409.99,
+          "offer_url": "https://seedbarn.com/products/mainspring-gnl-insecticide?currency=USD&country=US&variant=47315579633882&stkn=fe2774b158dd&srsltid=AfmBOopa4Q1xp4UX8FYYFjF9utmnT-GNy-enVIdLfHEbfvG6sx-USdtMS8M"
         },
         {
           "url": "https://martinsproducesupplies.com/product/mainspring-insecticide-1-pt",
@@ -17937,8 +17937,8 @@
           "offer_url": "https://www.amazon.com/dp/B08L1L7KXQ?tag=lawndominator-20"
         }
       ],
-      "included_sources": 9,
-      "not_included_sources": 9,
+      "included_sources": 10,
+      "not_included_sources": 8,
       "invalid_sources": 0
     },
     {
@@ -18806,9 +18806,9 @@
           "retailer_name": "Seed Barn",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "reason": "above $300.00 maximum for this product",
+          "price": 649.95,
+          "offer_url": "https://seedbarn.com/products/tristar-8-5-sl-insecticide-1-gallon"
         },
         {
           "url": "https://www.sunspotsupply.com/products/tristar-8-5sl",
@@ -18846,9 +18846,9 @@
           "retailer_name": "Seed Barn",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "reason": "above $300.00 maximum for this product",
+          "price": 649.95,
+          "offer_url": "https://seedbarn.com/products/tristar-8-5-sl-insecticide-1-gallon?variant=47621438406874"
         },
         {
           "url": "https://www.sunspotsupply.com/products/tristar-8-5-sl-insecticide-gallon?variant=43994303561914",
@@ -21251,7 +21251,7 @@
           "retailer_name": "Gsplantfoods",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "package size is ambiguous for a size-sensitive product",
+          "reason": "price source is not independently quality-verified",
           "price": 42.95,
           "offer_url": "https://gsplantfoods.com/products/organic-liquid-humic-acid"
         }
@@ -22179,9 +22179,9 @@
           "retailer_name": "Seedbarn",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "reason": "duplicate retailer product-page offer",
+          "price": 47.77,
+          "offer_url": "https://seedbarn.com/products/sulfate-of-potash-0-0-50-granular-fertilizer-20-lbs?variant=47651332358362"
         },
         {
           "url": "https://www.themillstores.com/products/sulfate-of-potash-0-0-50-fertilizer?variant=47974179111151",
@@ -23097,8 +23097,8 @@
           "retailer": "coredepots",
           "retailer_name": "Coredepots",
           "manual_verified": true,
-          "status": "included",
-          "reason": "included",
+          "status": "not_included",
+          "reason": "duplicate retailer product-page offer",
           "price": 40.83,
           "offer_url": "https://coredepots.com/products/lesco-moisture-manager-liquid-surfactant-32-oz-hose-end-spray-bottle"
         },
@@ -23127,8 +23127,8 @@
           "retailer": "coredepots",
           "retailer_name": "Coredepots",
           "manual_verified": false,
-          "status": "not_included",
-          "reason": "duplicate retailer product-page offer",
+          "status": "included",
+          "reason": "included",
           "price": 40.83,
           "offer_url": "https://coredepots.com/products/lesco-moisture-manager-liquid-surfactant-32-oz-hose-end-spray-bottle?variant=50489188712612"
         },
@@ -23138,9 +23138,9 @@
           "retailer_name": "Seedbarn",
           "manual_verified": false,
           "status": "not_included",
-          "reason": "no_extracted_offer",
-          "price": null,
-          "offer_url": null
+          "reason": "duplicate retailer product-page offer",
+          "price": 42.95,
+          "offer_url": "https://seedbarn.com/products/lesco-moisture-manager-liquid?variant=42022911672538"
         },
         {
           "url": "/goto?url=CAESugIBxCJF1469xe-h4-tTrLmGufzeAgXkBtfI9r4gfzTVpLH3gOXYT6l8kBV240r7NCufcj-1evIJdTZMW_NzfG2PAYrfZ8_t0jeCnSbpx_4dqbw2l00lieMtCRSFYrZrqozBsWU2yO6kUHhI5Kh4rG64WJ6Xjc32f3XVUAOOOCe_kn1Ecv0Lmo4NAGqLQp_IGmBM2oCB_V5csozaPK2u_DCwRoF3_nN7UlzTGImMSH1-W4vzSpvhAl2x8HuRnl6edFySWa4-EmHsGsvwPzFSqgIOJ4w-P6wJHp7xF83BIIQmyvee_r8Z-mbp8_FYkv4t5do_Zer1qLIuLSzg8VSS-uYDDlyNMJngPmB_pqHgThPHl1NawKQ4mAIXm4FDKwUVAgW2dQOTxUWyRbhQZ1mXCYAKuC1_1MBV9X_NHg",
@@ -23209,7 +23209,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 204.95,
+          "price": 42.95,
           "offer_url": "https://seedbarn.com/products/lesco-moisture-manager-liquid?variant=42022911738074&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E9634_DkW4Rb20cuWtK8QJOE1o-twayZWDwXjTots0vY6xJqOW1ozrGs"
         },
         {
@@ -23219,7 +23219,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 204.95,
+          "price": 42.95,
           "offer_url": "https://seedbarn.com/products/lesco-moisture-manager-liquid?currency=USD&country=US&variant=42022911738074&stkn=fe2774b158dd&srsltid=AY6E960XXO7_0sIwnHbyUWWnnM8Tp4tyaMMQHe4EowjJ--HUt8gCU5RY27Q"
         },
         {
@@ -23229,7 +23229,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 85.95,
+          "price": 42.95,
           "offer_url": "https://seedbarn.com/products/lesco-moisture-manager-liquid?currency=USD&country=US&variant=42022911705306&stkn=fe2774b158dd&srsltid=AY6E960G73RRw9vwbfiraUB8u_siejMWg4USDbQUxLfR3j7hU07mA-UpnuQ"
         }
       ],
@@ -23452,7 +23452,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 44.99,
+          "price": 39.99,
           "offer_url": "https://lawnsynergy.com/products/21-0-0-ammonium-sulfate-fertilizer?currency=USD&country=US&variant=49484606374026&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=1f2000d86df6&srsltid=AY6E961dBWxfwzXhoFIM20mIKVKcZUUQuliCm7sURmn9N1SQlCjj1u5sibc"
         },
         {
@@ -24155,14 +24155,14 @@
           "retailer": "core-ranger",
           "retailer_name": "Core Ranger",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 18.39,
-          "offer_url": "https://shop.coreranger.com/product/scotts-handy-green-ii-2-lb-1-500-sq-ft-hand-held-broadcast-spreader-100066212?srsltid=AY6E961zVwZwUxybKZJClu9z63yEwoT4IOENA0-s9lRmo-ebGn9LJCbNQQA"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         }
       ],
-      "included_sources": 2,
-      "not_included_sources": 2,
+      "included_sources": 1,
+      "not_included_sources": 3,
       "invalid_sources": 9
     },
     {
@@ -24780,74 +24780,74 @@
           "retailer": "seed-world",
           "retailer_name": "Seed World",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 357.77,
-          "offer_url": "https://www.seedworldusa.com/products/lesco-push-ice-melt-spreader-carbon-steel-50-lb-hopper?variant=40363544379490&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E963MPUjiM5C48HY7E3da-Q8ozF4MZfKbrg3upfwH21eo9gGpLDkcjFc"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.siteone.com/092807-lesco-broadcast-spreader-w-50-lb-capacity/p/23988?store=484",
           "retailer": "siteone-landscape-supply",
           "retailer_name": "SiteOne Landscape Supply",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 409.0,
-          "offer_url": "https://www.siteone.com/092807-lesco-broadcast-spreader-w-50-lb-capacity/p/23988?store=484"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://lawnsynergy.com/products/lesco-spreader-50lb?currency=USD&country=US&variant=41701414699146&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=1f2000d86df6&srsltid=AY6E960slU0e0_KRLL74LSSVvT5tgf9BLtysh0gazqhYYalK0hz0QXAJCws",
           "retailer": "lawnsynergy-com",
           "retailer_name": "Lawn Synergy",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 445.0,
-          "offer_url": "https://lawnsynergy.com/products/lesco-spreader-50lb?currency=USD&country=US&variant=41701414699146&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=1f2000d86df6&srsltid=AY6E960slU0e0_KRLL74LSSVvT5tgf9BLtysh0gazqhYYalK0hz0QXAJCws"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.ebay.com/itm/127045509898?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E961g7vEO2Dgrw166UN_7f76JBKSmIWLnSBp134SHgB0xGtlWXl2xx70",
           "retailer": "ebay-datorpro",
           "retailer_name": "eBay - datorpro",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 579.0,
-          "offer_url": "https://www.ebay.com/itm/127045509898?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E961g7vEO2Dgrw166UN_7f76JBKSmIWLnSBp134SHgB0xGtlWXl2xx70"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://ggfleetsupply.com/products/lesco-spreader-50-lb-capacity-p-n-gg092807?variant=42790034178289&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E962JCcCYH3FuZ-mMIF1dJBI5P_adCdgeuoxHPVjZlQ56o2lIX474faM",
           "retailer": "g-g-fleet-supply",
           "retailer_name": "G&G Fleet Supply",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 410.35,
-          "offer_url": "https://ggfleetsupply.com/products/lesco-spreader-50-lb-capacity-p-n-gg092807?variant=42790034178289&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E962JCcCYH3FuZ-mMIF1dJBI5P_adCdgeuoxHPVjZlQ56o2lIX474faM"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://bigirrigation.com/shop-products/tools/lesco-50-lb-commercial-broadcast-spreader-092807/?srsltid=AY6E963fX_zS2D0GVVwVzTaoh8e25STjuIe87KHlwzUxUbT57ykPHDom6Sc",
           "retailer": "big-irrigation",
           "retailer_name": "Big Irrigation",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 584.95,
-          "offer_url": "https://bigirrigation.com/shop-products/tools/lesco-50-lb-commercial-broadcast-spreader-092807/?srsltid=AY6E963fX_zS2D0GVVwVzTaoh8e25STjuIe87KHlwzUxUbT57ykPHDom6Sc"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.seedworldusa.com/products/lesco-bulk-snow-spreader-w-50-lb-capacity-and-high-vis-deflector-095821?variant=60760956731762&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E961dwtyVXVRrcTSswdZ6opwsVHbVxD2FeZ7KH8QzIHMVM4ykLOL8wAc",
           "retailer": "seed-world",
           "retailer_name": "Seed World",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 429.77,
-          "offer_url": "https://www.seedworldusa.com/products/lesco-bulk-snow-spreader-w-50-lb-capacity-and-high-vis-deflector-095821?variant=60760956731762&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E961dwtyVXVRrcTSswdZ6opwsVHbVxD2FeZ7KH8QzIHMVM4ykLOL8wAc"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         }
       ],
-      "included_sources": 9,
-      "not_included_sources": 5,
+      "included_sources": 2,
+      "not_included_sources": 12,
       "invalid_sources": 3
     },
     {
@@ -25052,44 +25052,44 @@
           "retailer": "walmart-the-andersons",
           "retailer_name": "Walmart - The Andersons",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 419.88,
-          "offer_url": "https://www.walmart.com/ip/The-Andersons-Pacer-Pro-Walk-Behind-Broadcast-Spreader-for-Fertilizer-Grass-Seed-and-Salt-80-lb-Hopper-Capacity/16711163900?wmlspartner=wlpa&selectedSellerId=101049152&selectedOfferId=03EFD62A3F7D3374B325FD69FA690015&conditionGroupCode=1&veh=seo_fpl&cn=google"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.sears.com/thinkstar-ea5ehf22jhf1ue7-pacer-pro-walk-behind-broadcast-spreader-for-fertilizer-grass-seed-and-salt-80-lb-hopper-capacity/p-A137808636?sid=ISxMP3xSOxGGxDTxSURF&srsltid=AY6E961kFwz6SmuUGn_L33CRVERPJ9GRE_caiYkRD5FZdMJzNGmwW4XyY7g",
           "retailer": "sears",
           "retailer_name": "Sears",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 753.98,
-          "offer_url": "https://www.sears.com/thinkstar-ea5ehf22jhf1ue7-pacer-pro-walk-behind-broadcast-spreader-for-fertilizer-grass-seed-and-salt-80-lb-hopper-capacity/p-A137808636?sid=ISxMP3xSOxGGxDTxSURF&srsltid=AY6E961kFwz6SmuUGn_L33CRVERPJ9GRE_caiYkRD5FZdMJzNGmwW4XyY7g"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://shop.tiktok.com/us/pdp/pacer-pro-walk-behind-spreader-80-lb-capacity-precision-output-seasonal-use/1731241104803009192",
           "retailer": "tiktok-shop",
           "retailer_name": "TikTok Shop",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 419.88,
-          "offer_url": "https://shop.tiktok.com/us/pdp/pacer-pro-walk-behind-spreader-80-lb-capacity-precision-output-seasonal-use/1731241104803009192"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.target.com/p/the-andersons-pacer-pro-professional-broadcast-spreader-80-lb-capacity/-/A-1016382395?TCID=OGS&AFID=google&CPNG=Patio%2BGarden+-+Target+Plus&adgroup=84-16&srsltid=AY6E96171ogTLQITzOMc8DCfbemzfeaPf__QDcFWTv5r8a8PBa_gO1zZ4q0",
           "retailer": "target",
           "retailer_name": "Target",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 419.88,
-          "offer_url": "https://www.target.com/p/the-andersons-pacer-pro-professional-broadcast-spreader-80-lb-capacity/-/A-1016382395?TCID=OGS&AFID=google&CPNG=Patio%2BGarden+-+Target+Plus&adgroup=84-16&srsltid=AY6E96171ogTLQITzOMc8DCfbemzfeaPf__QDcFWTv5r8a8PBa_gO1zZ4q0"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         }
       ],
-      "included_sources": 5,
-      "not_included_sources": 2,
+      "included_sources": 1,
+      "not_included_sources": 6,
       "invalid_sources": 6
     },
     {
@@ -25565,64 +25565,64 @@
           "retailer": "msc-industrial-supply",
           "retailer_name": "MSC Industrial Supply",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 181.22,
-          "offer_url": "https://www.mscdirect.com/product/details/00983932?srsltid=AY6E960DHaztvwyKNqO2umCG5ODia0DolengspBRJA-MyXBL7guRIJXs9Ig"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.agcareproducts.com/products/spreader-push-earthway-2050su?variant=41431411327091&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E961YbFNHeEtV8HQxoW4aQcrvwyGrLTsv16Pvmy1SLiV5FaojUpV2G8w",
           "retailer": "agcare",
           "retailer_name": "AgCare",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 182.0,
-          "offer_url": "https://www.agcareproducts.com/products/spreader-push-earthway-2050su?variant=41431411327091&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E961YbFNHeEtV8HQxoW4aQcrvwyGrLTsv16Pvmy1SLiV5FaojUpV2G8w"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://dansdiscounttools.com/products/earthway-2050su-80-lb-walk-behind-broadcast-spreader-10-in-wheels?variant=68277974761687&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E961u4ACEXuSU77NArGC7SeWnAFTby7RwnMjQgC_lh1VY6IBAmyTKDzg",
           "retailer": "dan-s-discount-tools",
           "retailer_name": "Dan's Discount Tools",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 191.02,
-          "offer_url": "https://dansdiscounttools.com/products/earthway-2050su-80-lb-walk-behind-broadcast-spreader-10-in-wheels?variant=68277974761687&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E961u4ACEXuSU77NArGC7SeWnAFTby7RwnMjQgC_lh1VY6IBAmyTKDzg"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://earthway.com/product/2050su-deluxe-residential-broadcast-spreader/?utm_source=Google%20Shopping&utm_campaign=Google%20Merchant%20Center&utm_medium=cpc&utm_term=89&srsltid=AY6E960Q27mPYGz2VaLlBXmtWEmm2Kib4mUK7kfZvf9q74HVRd-AEpVEtOc",
           "retailer": "earthway",
           "retailer_name": "Earthway",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 176.99,
-          "offer_url": "https://earthway.com/product/2050su-deluxe-residential-broadcast-spreader/?utm_source=Google%20Shopping&utm_campaign=Google%20Merchant%20Center&utm_medium=cpc&utm_term=89&srsltid=AY6E960Q27mPYGz2VaLlBXmtWEmm2Kib4mUK7kfZvf9q74HVRd-AEpVEtOc"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.officecrave.com/earthway-2050su-walk-behind-landscape-spreader-80-lb-capacity-2050su_2050SU.html?utm_source=google&utm_medium=surfaces&utm_campaign=shopping_feed&utm_content=free_google_shopping_clicks&srsltid=AY6E961sU4ctl47vMUdrthZUeQk5s0TRR7fOmJjfSqXJdARw4LkV5oNAYvE",
           "retailer": "officecrave-com",
           "retailer_name": "OfficeCrave.com",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 195.4,
-          "offer_url": "https://www.officecrave.com/earthway-2050su-walk-behind-landscape-spreader-80-lb-capacity-2050su_2050SU.html?utm_source=google&utm_medium=surfaces&utm_campaign=shopping_feed&utm_content=free_google_shopping_clicks&srsltid=AY6E961sU4ctl47vMUdrthZUeQk5s0TRR7fOmJjfSqXJdARw4LkV5oNAYvE"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://voomisupply.com/products/earthway-2050p-walk-behind-landscape-spreader-80-lb?currency=USD&country=US&variant=51710949458226&stkn=5587a5a64bed&srsltid=AY6E960afWIIFcfCu_rz0wESegeCRJANXu13eJiRTStmxzbMEXcnMbHQuTo",
           "retailer": "voomi-supply",
           "retailer_name": "Voomi Supply",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 291.55,
-          "offer_url": "https://voomisupply.com/products/earthway-2050p-walk-behind-landscape-spreader-80-lb?currency=USD&country=US&variant=51710949458226&stkn=5587a5a64bed&srsltid=AY6E960afWIIFcfCu_rz0wESegeCRJANXu13eJiRTStmxzbMEXcnMbHQuTo"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         }
       ],
-      "included_sources": 11,
-      "not_included_sources": 10,
+      "included_sources": 5,
+      "not_included_sources": 16,
       "invalid_sources": 6
     },
     {
@@ -26639,34 +26639,34 @@
           "retailer": "ace-hardware",
           "retailer_name": "Ace Hardware",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 169.99,
-          "offer_url": "https://www.acehardware.com/p/7639321?store=03872"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.hardwarestore.com/p/elite-handheld-lawn-and-garden-spreader-for-even-fertilizer-and-seed-distribution-032247759021?ps=13826&srsltid=AY6E963muY7CtbUirftw9RYScKbBb4lf6YR59cpQ_o_qF-jP9wB93ImhkcA",
           "retailer": "hardwarestore-com",
           "retailer_name": "HardwareStore.com",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 169.99,
-          "offer_url": "https://www.hardwarestore.com/p/elite-handheld-lawn-and-garden-spreader-for-even-fertilizer-and-seed-distribution-032247759021?ps=13826&srsltid=AY6E963muY7CtbUirftw9RYScKbBb4lf6YR59cpQ_o_qF-jP9wB93ImhkcA"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.mccoys.com/shop/p/8384679-052303-30?srsltid=AY6E960-mj-80PuJ4AataUDiR0lg1yJi8nDwdv-EpeSLmmL_0YTveeWmJmQ",
           "retailer": "mccoy-s-building-supply",
           "retailer_name": "McCoy's Building Supply",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 186.99,
-          "offer_url": "https://www.mccoys.com/shop/p/8384679-052303-30?srsltid=AY6E960-mj-80PuJ4AataUDiR0lg1yJi8nDwdv-EpeSLmmL_0YTveeWmJmQ"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         }
       ],
-      "included_sources": 5,
-      "not_included_sources": 5,
+      "included_sources": 2,
+      "not_included_sources": 8,
       "invalid_sources": 9
     },
     {
@@ -26971,134 +26971,134 @@
           "retailer": "target",
           "retailer_name": "Target",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 299.0,
-          "offer_url": "https://www.target.com/p/agri-fab-130-lb-push-broadcast-spreader/-/A-1005877671?TCID=OGS&AFID=google&CPNG=Patio%2BGarden+-+Target+Plus&adgroup=84-19&srsltid=AY6E9608yHcgGHwX4c5aUvAKtQWkS5oRSXazvVel4xImwXorxz4VaJsHses"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.drpower.com/Power-Equipment/Lawn-and-Garden/Spreaders-%26-Sprayers/Spreaders/Agri-Fab-130-Lb-Push-Broadcast-Spreader/p/C00000000752?gsa=true&srsltid=AY6E9615YEfFaIcR4yfGHNm2PgMxS-7vN0WTNLTa9we-lT0mXxPpjfuP5wA",
           "retailer": "dr-power-equipment",
           "retailer_name": "DR Power Equipment",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 264.99,
-          "offer_url": "https://www.drpower.com/Power-Equipment/Lawn-and-Garden/Spreaders-%26-Sprayers/Spreaders/Agri-Fab-130-Lb-Push-Broadcast-Spreader/p/C00000000752?gsa=true&srsltid=AY6E9615YEfFaIcR4yfGHNm2PgMxS-7vN0WTNLTa9we-lT0mXxPpjfuP5wA"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://gemplers.com/products/agri-fab-130-lb-push-broadcast-spreader?currency=USD&country=US&variant=39529180889203&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=cef260d508aa&srsltid=AY6E960sMR4WOmQ6inHQATuyfqLoXzAEYN0D7-uUS3AYZgkVCvVz9bu2JSM",
           "retailer": "gemplers",
           "retailer_name": "Gemplers",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 259.99,
-          "offer_url": "https://gemplers.com/products/agri-fab-130-lb-push-broadcast-spreader?currency=USD&country=US&variant=39529180889203&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=cef260d508aa&srsltid=AY6E960sMR4WOmQ6inHQATuyfqLoXzAEYN0D7-uUS3AYZgkVCvVz9bu2JSM"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://southernstates.com/products/agri-fab-130lb-push-type-broadcast-smart-spreader-black-orange?variant=44973035421996&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E963NmSSVOYeoU1pp86w4mTnDrn8pngBrwNoH5e0Jc062SZRfxlJBC8E",
           "retailer": "southern-states-cooperative",
           "retailer_name": "Southern States Cooperative",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 269.99,
-          "offer_url": "https://southernstates.com/products/agri-fab-130lb-push-type-broadcast-smart-spreader-black-orange?variant=44973035421996&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E963NmSSVOYeoU1pp86w4mTnDrn8pngBrwNoH5e0Jc062SZRfxlJBC8E"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.doitbest.com/product/764793/agri-fab-130-lb-push-broadcast-spreader-764793/?srsltid=AY6E961Flmz_lhGrGQdjgtfcCLsnT80WT7CwTwVsSV5o5uoZf217Uk_Sqm8",
           "retailer": "do-it-best",
           "retailer_name": "Do it Best",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 259.99,
-          "offer_url": "https://www.doitbest.com/product/764793/agri-fab-130-lb-push-broadcast-spreader-764793/?srsltid=AY6E961Flmz_lhGrGQdjgtfcCLsnT80WT7CwTwVsSV5o5uoZf217Uk_Sqm8"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.tractorsupply.com/tsc/product/agri-fab-smartspreader-130-lb-push-broadcast-spreader-1079484?srsltid=AY6E963IuQckj3gr32cbTcZLJjnT4ipfWlODadtw5NEaHftCvoKP0fUhO38",
           "retailer": "tractor-supply-company",
           "retailer_name": "Tractor Supply Company",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 249.99,
-          "offer_url": "https://www.tractorsupply.com/tsc/product/agri-fab-smartspreader-130-lb-push-broadcast-spreader-1079484?srsltid=AY6E963IuQckj3gr32cbTcZLJjnT4ipfWlODadtw5NEaHftCvoKP0fUhO38"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.countryhomeproducts.com/Lawn-Care-%26-Maintenance/Spreaders-%26-Sprayers/Spreaders/Agri-Fab-130-Lb-Push-Broadcast-Spreader/p/C00000000752?gsa=true&srsltid=AY6E962RSMcugdHAluJrSBWvqkmaxBQ9pjLB1SduZ-Rvvr52qqstx4XxFjo",
           "retailer": "country-home-products",
           "retailer_name": "Country Home Products",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 264.99,
-          "offer_url": "https://www.countryhomeproducts.com/Lawn-Care-%26-Maintenance/Spreaders-%26-Sprayers/Spreaders/Agri-Fab-130-Lb-Push-Broadcast-Spreader/p/C00000000752?gsa=true&srsltid=AY6E962RSMcugdHAluJrSBWvqkmaxBQ9pjLB1SduZ-Rvvr52qqstx4XxFjo"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.ebay.com/itm/267790957002?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E961Xna3btahiPwgv0tbXr3por0o92wYsx5zcN63ZwXD693Q3xBkGleQ",
           "retailer": "ebay-nexusmartus",
           "retailer_name": "eBay - nexusmartus",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 357.89,
-          "offer_url": "https://www.ebay.com/itm/267790957002?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E961Xna3btahiPwgv0tbXr3por0o92wYsx5zcN63ZwXD693Q3xBkGleQ"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://southernstates.com/products/agri-fab-130-lb-push-spreader?variant=49232704045356&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E960HQeTY-7-v37Ny8Fa3MqRbv0-llzw3EqjD2x8ey4VCoqH8hOnP4gQ",
           "retailer": "southern-states-cooperative",
           "retailer_name": "Southern States Cooperative",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 269.99,
-          "offer_url": "https://southernstates.com/products/agri-fab-130-lb-push-spreader?variant=49232704045356&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E960HQeTY-7-v37Ny8Fa3MqRbv0-llzw3EqjD2x8ey4VCoqH8hOnP4gQ"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.ebay.com/itm/287536795109?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E963OV084Om14x4WHzW8v7EUBJ6via4Yo4Kkxzqgw4XyhK9yYOCvqb80",
           "retailer": "ebay-max-warehouse",
           "retailer_name": "eBay - max_warehouse",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 257.99,
-          "offer_url": "https://www.ebay.com/itm/287536795109?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E963OV084Om14x4WHzW8v7EUBJ6via4Yo4Kkxzqgw4XyhK9yYOCvqb80"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.maxwarehouse.com/products/agri-fab-broadcast-spreader-push-130-lbs-zinc-plated-hardware?variant=33547198918&utm_source=google&utm_medium=organic&utm_campaign=surfaces-across-google&utm_term=ACE-7215239&srsltid=AY6E962rddFK3zj8KrGPEQ71Q7PD1WpUgksUflsC8qbe95D7BF8NSwclJAQ",
           "retailer": "max-warehouse",
           "retailer_name": "Max Warehouse",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 249.99,
-          "offer_url": "https://www.maxwarehouse.com/products/agri-fab-broadcast-spreader-push-130-lbs-zinc-plated-hardware?variant=33547198918&utm_source=google&utm_medium=organic&utm_campaign=surfaces-across-google&utm_term=ACE-7215239&srsltid=AY6E962rddFK3zj8KrGPEQ71Q7PD1WpUgksUflsC8qbe95D7BF8NSwclJAQ"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://omnioutdoorliving.com/agrifab-130-lb-push-spreader-w-pneumatic-tires-1012-ft-450614/450614?utm_source=google&utm_medium=organic&utm_campaign=organicshopping&srsltid=AY6E9611OkaQ-bgt7dSVM9JY4c3vkpFGUfCDQffesnsQJp78Dp26jHOWof4",
           "retailer": "omni-outdoor-living",
           "retailer_name": "Omni Outdoor Living",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 244.99,
-          "offer_url": "https://omnioutdoorliving.com/agrifab-130-lb-push-spreader-w-pneumatic-tires-1012-ft-450614/450614?utm_source=google&utm_medium=organic&utm_campaign=organicshopping&srsltid=AY6E9611OkaQ-bgt7dSVM9JY4c3vkpFGUfCDQffesnsQJp78Dp26jHOWof4"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://woodardmercantile.com/products/agri-fab-130-lb-push-spreader?variant=43486274879566&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E961R8L1u8EerB0YV6e1L9VBenRvUbGXap-8CGkF_s3qr6GAq7rs2yV8",
           "retailer": "woodard-mercantile",
           "retailer_name": "Woodard Mercantile",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 249.99,
-          "offer_url": "https://woodardmercantile.com/products/agri-fab-130-lb-push-spreader?variant=43486274879566&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E961R8L1u8EerB0YV6e1L9VBenRvUbGXap-8CGkF_s3qr6GAq7rs2yV8"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         }
       ],
-      "included_sources": 13,
-      "not_included_sources": 6,
+      "included_sources": 0,
+      "not_included_sources": 19,
       "invalid_sources": 7
     },
     {
@@ -27172,94 +27172,94 @@
           "retailer": "ace-hardware",
           "retailer_name": "Ace Hardware",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 259.99,
-          "offer_url": "https://www.acehardware.com/p/7215247?x429=true&utm_source=google&utm_medium=organic-shopping&utm_campaign=organic-shopping"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.tractorsupply.com/tsc/product/agri-fab-130-lb-tow-broadcast-spreader-1121745?srsltid=AY6E962FVlIL2muq4JKU-kETnanh6_M0xzoEwJGe1dsUWALf3VeCwLY_f54",
           "retailer": "tractor-supply-company",
           "retailer_name": "Tractor Supply Company",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 299.99,
-          "offer_url": "https://www.tractorsupply.com/tsc/product/agri-fab-130-lb-tow-broadcast-spreader-1121745?srsltid=AY6E962FVlIL2muq4JKU-kETnanh6_M0xzoEwJGe1dsUWALf3VeCwLY_f54"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.walmart.com/ip/Agri-Fab-Inc-130-lb-Broadcast-Tow-Behind-Spreader-Model-45-04632/22260397?wmlspartner=wlpa&selectedSellerId=102891679&veh=seo_fpl&cn=google",
           "retailer": "walmart-agri-fab-inc",
           "retailer_name": "Walmart - Agri-Fab, Inc",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 210.0,
-          "offer_url": "https://www.walmart.com/ip/Agri-Fab-Inc-130-lb-Broadcast-Tow-Behind-Spreader-Model-45-04632/22260397?wmlspartner=wlpa&selectedSellerId=102891679&veh=seo_fpl&cn=google"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.target.com/p/agri-fab-130-lb-tow-behind-broadcast-spreader/-/A-1005877661?TCID=OGS&AFID=google&CPNG=Patio%2BGarden+-+Target+Plus&adgroup=84-19&srsltid=AY6E9629KdijJuxWVT93jWWglIEw-Pqsr69Keord1U4YU5RqwEeFNnaJBQ8",
           "retailer": "target",
           "retailer_name": "Target",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 296.99,
-          "offer_url": "https://www.target.com/p/agri-fab-130-lb-tow-behind-broadcast-spreader/-/A-1005877661?TCID=OGS&AFID=google&CPNG=Patio%2BGarden+-+Target+Plus&adgroup=84-19&srsltid=AY6E9629KdijJuxWVT93jWWglIEw-Pqsr69Keord1U4YU5RqwEeFNnaJBQ8"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.grainger.com/product/49XW60?gucid=N:N:FPL:Free:GGL:CSM-1946:tew63h3:20501231",
           "retailer": "grainger-industrial-supply",
           "retailer_name": "Grainger Industrial Supply",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 249.99,
-          "offer_url": "https://www.grainger.com/product/49XW60?gucid=N:N:FPL:Free:GGL:CSM-1946:tew63h3:20501231"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.farmandfleet.com/products/629412-agri-fab-130-lb-tow-spreader.html?blaintm_source=google&srsltid=AY6E961hCoFiKUIXReRWnxJfWpwDBQFYSo4BZ2GOc2TIVpekTeulmmqZGxc",
           "retailer": "blain-s-farm-fleet",
           "retailer_name": "Blain's Farm & Fleet",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 249.99,
-          "offer_url": "https://www.farmandfleet.com/products/629412-agri-fab-130-lb-tow-spreader.html?blaintm_source=google&srsltid=AY6E961hCoFiKUIXReRWnxJfWpwDBQFYSo4BZ2GOc2TIVpekTeulmmqZGxc"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.acmetools.com/agri-fab-130-lb-tow-broadcast-spreader-45-0463/052613102428.html",
           "retailer": "acme-tools",
           "retailer_name": "Acme Tools",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 229.99,
-          "offer_url": "https://www.acmetools.com/agri-fab-130-lb-tow-broadcast-spreader-45-0463/052613102428.html"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.northerntool.com/products/agri-fab-tow-behind-broadcast-spreader-130-lb-capacity-model-45-0463-61569?srsltid=AY6E963J8ayPCPxWM_kSdGeAVMyfRbsggGmqadxd7_PiPG5Y6nQttf7uEg0",
           "retailer": "northern-tool",
           "retailer_name": "Northern Tool",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 259.99,
-          "offer_url": "https://www.northerntool.com/products/agri-fab-tow-behind-broadcast-spreader-130-lb-capacity-model-45-0463-61569?srsltid=AY6E963J8ayPCPxWM_kSdGeAVMyfRbsggGmqadxd7_PiPG5Y6nQttf7uEg0"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://gemplers.com/products/agri-fab-130lb-tow-broadcast-spreader?currency=USD&country=US&variant=39529180921971&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=cef260d508aa&srsltid=AY6E962nR6mbjRFtlGzOmNH46oH8np-ioIuKQjQ0srsVUbA0xQgXzv4A96g",
           "retailer": "gemplers",
           "retailer_name": "Gemplers",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 259.99,
-          "offer_url": "https://gemplers.com/products/agri-fab-130lb-tow-broadcast-spreader?currency=USD&country=US&variant=39529180921971&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=cef260d508aa&srsltid=AY6E962nR6mbjRFtlGzOmNH46oH8np-ioIuKQjQ0srsVUbA0xQgXzv4A96g"
+          "status": "not_included",
+          "reason": "not_checked_saved_source_limit",
+          "price": null,
+          "offer_url": null
         }
       ],
-      "included_sources": 12,
-      "not_included_sources": 2,
+      "included_sources": 3,
+      "not_included_sources": 11,
       "invalid_sources": 1
     },
     {
@@ -29201,7 +29201,7 @@
           "status": "included",
           "reason": "included",
           "price": 162.18,
-          "offer_url": "https://www.solutionsstores.com/barricade-4fl-herbicide?sku=SYNG51&srsltid=AY6E963tOP74Bspj5Kkvv8tYK1SdJ_mCWCAp9O8YsUKK2Czuqt3edwapbXw#156=945"
+          "offer_url": "https://www.solutionsstores.com/barricade-4fl-herbicide?sku=SYNG51&srsltid=AY6E963tOP74Bspj5Kkvv8tYK1SdJ_mCWCAp9O8YsUKK2Czuqt3edwapbXw"
         },
         {
           "url": "https://www.forestrydistributing.com/barricade-4-fl-pre-emergent-herbicide-1-gal-syngenta?srsltid=AY6E962EWAdJ22sIxdDACDT-KyH1Yf8HSF5E8GC-hVjmHHI4Oi9ZVh50Q00",
@@ -29517,7 +29517,7 @@
           "status": "included",
           "reason": "included",
           "price": 16.99,
-          "offer_url": "https://lawndepotinc.com/product/nutsedge-killer-empero-q-pak-13-5-grams/"
+          "offer_url": "https://lawndepotinc.com/product/nutsedge-killer-empero-q-pak-13-5-grams"
         },
         {
           "url": "https://www.domyown.com/empero-qpak-herbicide-pack-p-25769.html?utm_source=google&utm_medium=organic&utm_campaign=surfaces-across-google&utm_term=25769&srsltid=AY6E962MlikAaGwS3B8ZIjp7IoLY7eWugZh8BXcdhu14vUy6vRx8uT45ZsM",
@@ -29575,9 +29575,9 @@
           "retailer": "al-s-garden-home",
           "retailer_name": "Al's Garden & Home",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 21.99,
+          "status": "not_included",
+          "reason": "below $10.00 minimum for this category",
+          "price": 9.99,
           "offer_url": "https://als-gardencenter.com/products/bayer-all-in-one-lawn-weed-and-crabgrass-killer?variant=39954287951918&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E962Ad1_07mUc7hV1W7xQ6BN4PyBCohUDHaywQ9HClUy9KnEZsNDYMCk"
         },
         {
@@ -29625,10 +29625,10 @@
           "retailer": "instacart",
           "retailer_name": "Instacart",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 13.98,
-          "offer_url": "https://www.instacart.com/products/17060073-bioadvanced-lawn-weed-crabgrass-killer-all-in-one-concentrate-40-oz?retailer_id=1756&product_id=17060073&utm_term=pbi-0&utm_campaign=bioadvanced-lawn-weed-%26-crabgrass-killer%2C-all-in-one%2C-concentrate---40-oz_lowes-home-improvement&utm_source=instacart_google&utm_medium=shopping_free_listing&utm_content=productid-17060073_retailerid=1756&region_id=44978337565"
+          "status": "not_included",
+          "reason": "no_extracted_offer",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://ellingtonagway.com/products/bioadvanced-all-in-one-lawn-weed-crabgrass-killer-32-oz-concentrate?currency=USD&country=US&variant=51772319629614&stkn=acb63ac857ff&srsltid=AY6E963nxqj6evuNXVgoOVz7hhA7EY89Kb2UtiM14iI69w3uLED8djpgWq4",
@@ -29645,10 +29645,10 @@
           "retailer": "grange-co-op",
           "retailer_name": "Grange Co-op",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 14.99,
-          "offer_url": "https://www.grangecoop.com/bioadvanced-all-in-one-lawn-weed-crabgrass-killer-i-concentrate-40-fl-oz/?utm_source=googleshopping&utm_medium=cse&srsltid=AY6E960_o_U5thlSNqoKW09pUd4G9zkTz0KfR0ICCpeEJ7_LQaACICnAEfE"
+          "status": "not_included",
+          "reason": "no_extracted_offer",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.homedepot.com/p/BIOADVANCED-32-oz-Ready-To-Spray-All-in-One-Lawn-Weed-and-Crabgrass-Killer-820189B/338311324?source=shoppingads&locale=en-US&fp=ggl&srsltid=AY6E963uvlU_7yhlg3bQAIxuAR9hp0-4SGynCXQSF3x6jkD56XW8UWuTyi8",
@@ -29681,8 +29681,8 @@
           "offer_url": "https://www.dbsupply.com/bioadvanced-704080a-weed-and-crabgrass-killer-liquid-black-brown-32-oz.html"
         }
       ],
-      "included_sources": 13,
-      "not_included_sources": 0,
+      "included_sources": 10,
+      "not_included_sources": 3,
       "invalid_sources": 0
     },
     {
@@ -29719,7 +29719,7 @@
           "status": "included",
           "reason": "included",
           "price": 160.99,
-          "offer_url": "https://soddepotflorida.com/shop/fertilizer/blindside-herbicide-0-5-lb/"
+          "offer_url": "https://soddepotflorida.com/shop/fertilizer/blindside-herbicide-0-5-lb"
         },
         {
           "url": "https://thelandscaperstore.com/products/blindside-wdg-herbicide-8-oz?variant=21196967673920&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E9639tvpVjulb0LqYZYRSCImKwiCon1SYR868aRH_pd6_5uPO33niSgE",
@@ -29788,7 +29788,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 132.0,
+          "price": 138.0,
           "offer_url": "https://chemicalwarehouse.com/products/blindside?variant=40755967557695&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E963jNhJsr3LM3LJABRzCzwSMLVvFE9Jod4E5Ag9ngvWjp0wze_wWS_4"
         },
         {
@@ -29837,9 +29837,9 @@
           "retailer": "master-landscape-supply",
           "retailer_name": "Master Landscape Supply",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 135.0,
+          "status": "not_included",
+          "reason": "below $10.00 minimum for this category",
+          "price": 0.0,
           "offer_url": "https://masterlandscapesupply.com/products/dismiss-nxt-herbicide-10-oz-bottle?variant=42065484513489&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E961C5NrkLaVA6QExZH2F0bMtje37zAivZZavBlsmLeQ0B-K_jUovk5g"
         },
         {
@@ -29860,7 +29860,7 @@
           "status": "included",
           "reason": "included",
           "price": 102.25,
-          "offer_url": "https://www.solutionsstores.com/dismiss-nxt-herbicide?sku=FMC59&srsltid=AY6E963sFTz9MR_TfsyY0hHjkl0ofDXGshjJVmaxsXlUsq_keNnLXG_azX0#156=915"
+          "offer_url": "https://www.solutionsstores.com/dismiss-nxt-herbicide?sku=FMC59&srsltid=AY6E963sFTz9MR_TfsyY0hHjkl0ofDXGshjJVmaxsXlUsq_keNnLXG_azX0"
         },
         {
           "url": "https://shop.advancedturf.com/product/dismiss-nxt-herbicide-10-fl-oz/01t2M000005MCZjQAO?srsltid=AY6E961s4cYPLKLZSZOA-whMEqRINJAOtLcv1-dPYflObblFlndOGxnNj1k",
@@ -29873,8 +29873,8 @@
           "offer_url": "https://shop.advancedturf.com/product/dismiss-nxt-herbicide-10-fl-oz/01t2M000005MCZjQAO?srsltid=AY6E961s4cYPLKLZSZOA-whMEqRINJAOtLcv1-dPYflObblFlndOGxnNj1k"
         }
       ],
-      "included_sources": 6,
-      "not_included_sources": 0,
+      "included_sources": 5,
+      "not_included_sources": 1,
       "invalid_sources": 0
     },
     {
@@ -29921,7 +29921,7 @@
           "status": "included",
           "reason": "included",
           "price": 294.38,
-          "offer_url": "https://www.solutionsstores.com/monument-75wg-herbicide?sku=SYNG39&srsltid=AY6E96011KuZTL_6D-fUDRDA_kMgAwSm26yh4W69JKm-YOt8akUmEzuikis#156=2962"
+          "offer_url": "https://www.solutionsstores.com/monument-75wg-herbicide?sku=SYNG39&srsltid=AY6E96011KuZTL_6D-fUDRDA_kMgAwSm26yh4W69JKm-YOt8akUmEzuikis"
         },
         {
           "url": "https://www.domyown.com/monument-75wg-herbicide-106-oz-p-26835.html?utm_source=google&utm_medium=organic&utm_campaign=surfaces-across-google&utm_term=26835&srsltid=AY6E961rbgG_bo7cqlUeZKCzlMr32CTYbaUjKsCJrXCA8xEitzwjiAK6rCQ",
@@ -30072,7 +30072,7 @@
           "status": "included",
           "reason": "included",
           "price": 36.99,
-          "offer_url": "https://www.solutionsstores.com/change-up-selective-herbicide?sku=NUFM47&srsltid=AY6E962wxrD4YvRMDbPud_klhGL0G_MIbkM3eTrlKPO82J_tj_Y-GErV3W0#156=895"
+          "offer_url": "https://www.solutionsstores.com/change-up-selective-herbicide?sku=NUFM47&srsltid=AY6E962wxrD4YvRMDbPud_klhGL0G_MIbkM3eTrlKPO82J_tj_Y-GErV3W0"
         },
         {
           "url": "https://www.domyown.com/change-up-selective-herbicide-quart-p-21294.html?utm_source=google&utm_medium=organic&utm_campaign=surfaces-across-google&utm_term=21294&srsltid=AY6E962dIWCXc-LBL1-9RJj1XGwy7WgPADg3kCV3YSyaoY-sfvVTlNc41Fw",
@@ -30162,7 +30162,7 @@
           "status": "included",
           "reason": "included",
           "price": 89.99,
-          "offer_url": "https://www.esbenshades.com/191662014303/"
+          "offer_url": "https://www.esbenshades.com/191662014303"
         },
         {
           "url": "https://bigirrigation.com/shop-products/turf-care/herbicides/nufarm-change-up-herbicide-2-5-gal-10555225/?srsltid=AY6E963u6cpmXU_rgbM7p8uWmLjFqSfU0eg_t8pMd2F-bCqb5i52Yj_xyU8",
@@ -30203,7 +30203,7 @@
           "status": "included",
           "reason": "included",
           "price": 260.95,
-          "offer_url": "https://www.solutionsstores.com/prime-source-quintessential-herbicide?sku=DISC119&srsltid=AY6E962xoYEwwuDr-ajx5u32lb3wu8gM50rMD9F47L-6t31JpaIPJsnletI#156=943"
+          "offer_url": "https://www.solutionsstores.com/prime-source-quintessential-herbicide?sku=DISC119&srsltid=AY6E962xoYEwwuDr-ajx5u32lb3wu8gM50rMD9F47L-6t31JpaIPJsnletI"
         },
         {
           "url": "https://www.intermountainturf.com/products/quintessential-turf-herbicide-64?currency=USD&country=US&variant=45348208410762&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=15c1c764e142&srsltid=AY6E962KJ8GutIMkvI7A-uPcIvrutsyn8WbGOeLS6TkuGocXBH-Vkye9cKA",
@@ -30240,10 +30240,10 @@
           "retailer": "a-to-z-lawn-supply",
           "retailer_name": "A to Z Lawn Supply",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 68.95,
-          "offer_url": "https://www.atozlawnsupply.com/products/quintessential-premium-crabgrass-killer-herbicide?currency=USD&country=US&variant=40223579537496&stkn=bed54e082313&srsltid=AY6E9607BsMc_Ce2G1hGmJQef5tZUwJSD_xjIyP9ANfr4RPQKRsJglYqKYc"
+          "status": "not_included",
+          "reason": "no_extracted_offer",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.ebay.com/itm/880113541221?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E962837Kp9LNW8duA5R90ulWYO4qbh4wOaiEyNFWs0i0_tPPPJkxjzCM",
@@ -30263,7 +30263,7 @@
           "status": "included",
           "reason": "included",
           "price": 17.78,
-          "offer_url": "https://www.solutionsstores.com/prime-source-quintessential-herbicide?sku=DISC117&srsltid=AY6E961pTLEJCMaIHxQFcMLk0ZnkPb5kTwAc7q-SBYN90KLiIFm-Dc2mNvg#156=3238"
+          "offer_url": "https://www.solutionsstores.com/prime-source-quintessential-herbicide?sku=DISC117&srsltid=AY6E961pTLEJCMaIHxQFcMLk0ZnkPb5kTwAc7q-SBYN90KLiIFm-Dc2mNvg"
         },
         {
           "url": "https://www.seedworldusa.com/products/quintessential-herbicide-for-crabgrass-and-turf-weeds-7-5-oz?variant=40427958009954&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E963XyScMJ5DaJSlocu1lKdwcHzBZDnDz27XADjC5gK-chfnYNGRnANU",
@@ -30290,10 +30290,10 @@
           "retailer": "sod-solutions",
           "retailer_name": "Sod Solutions",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 79.95,
-          "offer_url": "https://sodsolutions.com/shop/weed-control/quintessential-herbicide-1-2-gallon/?utm_source=google&utm_medium=google-shopping&srsltid=AY6E963o6X9bn9UhfMRTCRBHA3Fm6cZk7Glu-1i96NbFpB_X5ompgIijtKo"
+          "status": "not_included",
+          "reason": "no_extracted_offer",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.ebay.com/itm/257899728508?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item",
@@ -30340,14 +30340,14 @@
           "retailer": "a-to-z-lawn-supply",
           "retailer_name": "A to Z Lawn Supply",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 309.0,
-          "offer_url": "https://www.atozlawnsupply.com/products/quintessential-premium-crabgrass-killer-herbicide?variant=40223581929560&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E960CdA-d06NJR5DFd7hYIC4diPGxqD547pcO8yAp4cp3XXv8rwPhDcM"
+          "status": "not_included",
+          "reason": "no_extracted_offer",
+          "price": null,
+          "offer_url": null
         }
       ],
-      "included_sources": 16,
-      "not_included_sources": 0,
+      "included_sources": 13,
+      "not_included_sources": 3,
       "invalid_sources": 0
     },
     {
@@ -30374,7 +30374,7 @@
           "status": "included",
           "reason": "included",
           "price": 15.84,
-          "offer_url": "https://www.solutionsstores.com/msm-turf-herbicide-manor?sku=QUAL39&srsltid=AY6E960Zm3oO6E8C1mL79e6xvr5t6U6DP6rBJlvMhUddYi7AR0pf57_sJMg#156=949"
+          "offer_url": "https://www.solutionsstores.com/msm-turf-herbicide-manor?sku=QUAL39&srsltid=AY6E960Zm3oO6E8C1mL79e6xvr5t6U6DP6rBJlvMhUddYi7AR0pf57_sJMg"
         },
         {
           "url": "https://www.ebay.com/itm/134845221641?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E961MsC09ADHQDvROnoCjzfG-0bGeqiDUA9mY6eBaIt1IUi4xv0oFlP4",
@@ -30505,7 +30505,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 14.39,
+          "price": 17.99,
           "offer_url": "https://www.countrymax.com/rm18-fast-acting-weed-grass-killer-32-oz/?setCurrencyId=1&sku=016875&srsltid=AY6E962Hm8Wp_-Pyn_vvOPrnrHcjYK7NptMlogXKMiSBZUT91DPApCitM_E"
         },
         {
@@ -30564,10 +30564,10 @@
           "retailer": "garoppos-com",
           "retailer_name": "garoppos.com",
           "manual_verified": false,
-          "status": "included",
-          "reason": "included",
-          "price": 199.99,
-          "offer_url": "https://garoppos.com/products/rm43-total-vegetation-control?variant=52721429479716"
+          "status": "not_included",
+          "reason": "no_extracted_offer",
+          "price": null,
+          "offer_url": null
         },
         {
           "url": "https://www.hartvillehardware.com/products/rm43-2-5-gal-concentrate-total-vegetation-control?currency=USD&country=US&variant=47878331662499&stkn=9d381a45635a&srsltid=AY6E963cFan0rXEZj5gsipqoVfhAI0mSbNGH-KxtqVFTdy4faCp8soLlJ90",
@@ -30596,7 +30596,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 159.99,
+          "price": 89.99,
           "offer_url": "https://www.fleetfarm.com/detail/rm43-total-vegetation-control-weed-killer-preventer/0000000296905?variant=101036369&srsltid=AY6E961ofxTGpH-m6O7JZ2yQyOohVduyVQpNITGbxzIXxIDfnv8ZcVoKlS8"
         },
         {
@@ -30660,8 +30660,8 @@
           "offer_url": "https://www.theisens.com/products/ragan-and-massey-rm43-total-vegetation-control32-oz?srsltid=AY6E963AOV8NI1UhOqG11i-CQhAr4OR-4weqR7_sqqoB3KBEjOlD9NxSFvw"
         }
       ],
-      "included_sources": 12,
-      "not_included_sources": 0,
+      "included_sources": 11,
+      "not_included_sources": 1,
       "invalid_sources": 0
     },
     {
@@ -31548,7 +31548,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 36.31,
+          "price": 35.3,
           "offer_url": "https://www.amazon.com/dp/B005UJN4ZE?tag=lawndominator-20"
         }
       ],
@@ -32155,14 +32155,14 @@
           "retailer": "amazon",
           "retailer_name": "Amazon",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_price",
-          "price": null,
+          "status": "included",
+          "reason": "included",
+          "price": 22.58,
           "offer_url": "https://www.amazon.com/dp/B00AN8TNQQ?tag=lawndominator-20"
         }
       ],
-      "included_sources": 0,
-      "not_included_sources": 1,
+      "included_sources": 1,
+      "not_included_sources": 0,
       "invalid_sources": 0
     },
     {
