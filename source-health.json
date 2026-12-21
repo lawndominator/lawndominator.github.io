@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T16:23:37.532373+00:00",
+  "generated_at": "2026-12-21T19:58:42.077746+00:00",
   "saved_source_limit": 12,
   "totals": {
     "sources": 2952,
     "manual_verified_sources": 706,
-    "included_sources": 1614,
-    "not_included_sources": 730,
+    "included_sources": 1616,
+    "not_included_sources": 728,
     "invalid_sources": 608
   },
   "reason_counts": {
-    "included": 1614,
+    "included": 1616,
     "product_identity_mismatch": 595,
     "no_extracted_offer": 320,
     "not_checked_saved_source_limit": 154,
     "duplicate retailer product-page offer": 138,
     "price source is not independently quality-verified": 24,
-    "no_price": 23,
     "package size is ambiguous for a size-sensitive product": 22,
+    "no_price": 21,
     "implausible same-package price outlier": 16,
     "below $10.00 minimum for this category": 10,
     "above $500.00 maximum for this product": 7,
@@ -4678,7 +4678,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 95.84,
+          "price": 109.78,
           "offer_url": "https://www.amazon.com/dp/B006LBBHE0?tag=lawndominator-20"
         },
         {
@@ -11310,7 +11310,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 172.77,
+          "price": 168.46,
           "offer_url": "https://www.amazon.com/dp/B082BB3R17?tag=lawndominator-20"
         }
       ],
@@ -20756,7 +20756,7 @@
           "manual_verified": false,
           "status": "not_included",
           "reason": "price source is not independently quality-verified",
-          "price": 50.04,
+          "price": 50.09,
           "offer_url": "https://www.amazon.com/dp/B0DYCVW2SN?tag=lawndominator-20"
         },
         {
@@ -30855,7 +30855,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 21.05,
+          "price": 21.02,
           "offer_url": "https://www.amazon.com/dp/B076HW6S9K?tag=lawndominator-20"
         }
       ],
@@ -30981,7 +30981,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 24.79,
+          "price": 24.78,
           "offer_url": "https://www.amazon.com/dp/B08KSN2MMG?tag=lawndominator-20"
         }
       ],
@@ -31170,7 +31170,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 91.07,
+          "price": 91.25,
           "offer_url": "https://www.amazon.com/dp/B000BX4VHE?tag=lawndominator-20"
         }
       ],
@@ -31987,14 +31987,14 @@
           "retailer": "amazon",
           "retailer_name": "Amazon",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_price",
-          "price": null,
+          "status": "included",
+          "reason": "included",
+          "price": 86.98,
           "offer_url": "https://www.amazon.com/dp/B0CZ6VYKD1?tag=lawndominator-20"
         }
       ],
-      "included_sources": 0,
-      "not_included_sources": 1,
+      "included_sources": 1,
+      "not_included_sources": 0,
       "invalid_sources": 0
     },
     {
@@ -32094,7 +32094,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 19.91,
+          "price": 19.94,
           "offer_url": "https://www.amazon.com/dp/B000COBUQC?tag=lawndominator-20"
         }
       ],
@@ -32155,14 +32155,14 @@
           "retailer": "amazon",
           "retailer_name": "Amazon",
           "manual_verified": true,
-          "status": "not_included",
-          "reason": "no_price",
-          "price": null,
+          "status": "included",
+          "reason": "included",
+          "price": 22.58,
           "offer_url": "https://www.amazon.com/dp/B00AN8TNQQ?tag=lawndominator-20"
         }
       ],
-      "included_sources": 0,
-      "not_included_sources": 1,
+      "included_sources": 1,
+      "not_included_sources": 0,
       "invalid_sources": 0
     },
     {
