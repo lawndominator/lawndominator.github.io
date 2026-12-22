@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T10:05:05.742981+00:00",
+  "generated_at": "2026-12-22T10:56:09.757576+00:00",
   "min_drop_percent": 5.0,
   "retention_days": 7,
   "current_alert_count": 0,
-  "alert_count": 11,
+  "alert_count": 10,
   "alerts": [
     {
       "id": "hydretain:best_price_drop:pestrong:29.99:27.95",
@@ -39,23 +39,6 @@
       "in_stock": true,
       "quality_verified": true,
       "created_at": "2026-12-21T20:56:14.632092+00:00"
-    },
-    {
-      "id": "zoecon-extinguish-plus:major_price_drop:amazon:48.46:42.05",
-      "type": "major_price_drop",
-      "product_id": 449,
-      "product_slug": "zoecon-extinguish-plus",
-      "product_name": "Extinguish Plus Fire Ant Bait",
-      "category": "insecticide",
-      "old_price": 48.46,
-      "new_price": 42.05,
-      "drop_percent": 13.2,
-      "old_retailer": "Amazon",
-      "new_retailer": "Amazon",
-      "url": "https://www.amazon.com/dp/B07YZPF9YP?tag=lawndominator-20",
-      "in_stock": true,
-      "quality_verified": true,
-      "created_at": "2026-12-21T14:59:38.934335+00:00"
     },
     {
       "id": "tekko-pro:best_price_drop:amazon:66.02:60.91",
