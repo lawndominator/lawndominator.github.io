@@ -1,21 +1,21 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T01:53:02.808377+00:00",
+  "generated_at": "2026-12-23T02:54:27.182035+00:00",
   "saved_source_limit": 12,
   "totals": {
     "sources": 2952,
     "manual_verified_sources": 706,
-    "included_sources": 1589,
-    "not_included_sources": 755,
+    "included_sources": 1586,
+    "not_included_sources": 758,
     "invalid_sources": 608
   },
   "reason_counts": {
-    "included": 1589,
+    "included": 1586,
     "product_identity_mismatch": 595,
     "no_extracted_offer": 292,
     "not_checked_saved_source_limit": 154,
     "duplicate retailer product-page offer": 153,
-    "no_price": 41,
+    "no_price": 44,
     "price source is not independently quality-verified": 29,
     "package size is ambiguous for a size-sensitive product": 22,
     "implausible same-package price outlier": 19,
@@ -11310,7 +11310,7 @@
           "manual_verified": false,
           "status": "included",
           "reason": "included",
-          "price": 166.76,
+          "price": 172.75,
           "offer_url": "https://www.amazon.com/dp/B082BB3R17?tag=lawndominator-20"
         }
       ],
@@ -21412,9 +21412,9 @@
           "retailer": "amazon",
           "retailer_name": "Amazon",
           "manual_verified": true,
-          "status": "included",
-          "reason": "included",
-          "price": 86.95,
+          "status": "not_included",
+          "reason": "no_price",
+          "price": null,
           "offer_url": "https://www.amazon.com/dp/B01JEPEH9Q?tag=lawndominator-20"
         },
         {
@@ -21448,8 +21448,8 @@
           "offer_url": "https://shop.mirimichigreen.com/products/carbonizpn%e2%84%a2-soil-enhancer"
         }
       ],
-      "included_sources": 5,
-      "not_included_sources": 0,
+      "included_sources": 4,
+      "not_included_sources": 1,
       "invalid_sources": 0
     },
     {
@@ -31170,7 +31170,7 @@
           "manual_verified": true,
           "status": "included",
           "reason": "included",
-          "price": 91.17,
+          "price": 91.25,
           "offer_url": "https://www.amazon.com/dp/B000BX4VHE?tag=lawndominator-20"
         }
       ],
@@ -32134,14 +32134,14 @@
           "retailer": "amazon",
           "retailer_name": "Amazon",
           "manual_verified": true,
-          "status": "included",
-          "reason": "included",
-          "price": 56.94,
+          "status": "not_included",
+          "reason": "no_price",
+          "price": null,
           "offer_url": "https://www.amazon.com/dp/B0H4HXNCVQ?tag=lawndominator-20"
         }
       ],
-      "included_sources": 1,
-      "not_included_sources": 0,
+      "included_sources": 0,
+      "not_included_sources": 1,
       "invalid_sources": 0
     },
     {
@@ -32239,14 +32239,14 @@
           "retailer": "amazon",
           "retailer_name": "Amazon",
           "manual_verified": true,
-          "status": "included",
-          "reason": "included",
-          "price": 99.99,
+          "status": "not_included",
+          "reason": "no_price",
+          "price": null,
           "offer_url": "https://www.amazon.com/dp/B0H96CJ4SJ?tag=lawndominator-20"
         }
       ],
-      "included_sources": 1,
-      "not_included_sources": 0,
+      "included_sources": 0,
+      "not_included_sources": 1,
       "invalid_sources": 0
     },
     {
