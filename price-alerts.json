@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T14:07:02.020590+00:00",
+  "generated_at": "2026-12-27T16:39:25.956160+00:00",
   "min_drop_percent": 5.0,
   "retention_days": 7,
   "current_alert_count": 0,
-  "alert_count": 10,
+  "alert_count": 6,
   "alerts": [
     {
       "id": "hydretain:best_price_drop:pestrong:29.99:27.95",
@@ -107,74 +107,6 @@
       "in_stock": true,
       "quality_verified": true,
       "created_at": "2026-12-24T10:10:26.956415+00:00"
-    },
-    {
-      "id": "dismiss-nxt-herbicide:major_price_drop:advanced-turf-solutions:125.94:94.30",
-      "type": "major_price_drop",
-      "product_id": 410,
-      "product_slug": "dismiss-nxt-herbicide",
-      "product_name": "Dismiss NXT Herbicide",
-      "category": "post-emergent",
-      "old_price": 125.94,
-      "new_price": 94.3,
-      "drop_percent": 25.1,
-      "old_retailer": "Amazon",
-      "new_retailer": "Advanced Turf Solutions",
-      "url": "https://shop.advancedturf.com/product/dismiss-nxt-herbicide-10-fl-oz/01t2M000005MCZjQAO?srsltid=AY6E961s4cYPLKLZSZOA-whMEqRINJAOtLcv1-dPYflObblFlndOGxnNj1k",
-      "in_stock": null,
-      "quality_verified": true,
-      "created_at": "2026-12-20T16:01:48.129858+00:00"
-    },
-    {
-      "id": "dismiss-nxt-herbicide:new_lowest_retailer:advanced-turf-solutions:125.94:94.30",
-      "type": "new_lowest_retailer",
-      "product_id": 410,
-      "product_slug": "dismiss-nxt-herbicide",
-      "product_name": "Dismiss NXT Herbicide",
-      "category": "post-emergent",
-      "old_price": 125.94,
-      "new_price": 94.3,
-      "drop_percent": 25.1,
-      "old_retailer": "Amazon",
-      "new_retailer": "Advanced Turf Solutions",
-      "url": "https://shop.advancedturf.com/product/dismiss-nxt-herbicide-10-fl-oz/01t2M000005MCZjQAO?srsltid=AY6E961s4cYPLKLZSZOA-whMEqRINJAOtLcv1-dPYflObblFlndOGxnNj1k",
-      "in_stock": null,
-      "quality_verified": true,
-      "created_at": "2026-12-20T16:01:48.129858+00:00"
-    },
-    {
-      "id": "nufarm-change-up:major_price_drop:solutions-pest-lawn:47.70:36.99",
-      "type": "major_price_drop",
-      "product_id": 412,
-      "product_slug": "nufarm-change-up",
-      "product_name": "Change Up Selective Herbicide",
-      "category": "post-emergent",
-      "old_price": 47.7,
-      "new_price": 36.99,
-      "drop_percent": 22.5,
-      "old_retailer": "Amazon",
-      "new_retailer": "Solutions Pest & Lawn",
-      "url": "https://www.solutionsstores.com/change-up-selective-herbicide?sku=NUFM47&srsltid=AY6E962wxrD4YvRMDbPud_klhGL0G_MIbkM3eTrlKPO82J_tj_Y-GErV3W0#156=895",
-      "in_stock": null,
-      "quality_verified": true,
-      "created_at": "2026-12-20T16:01:48.129858+00:00"
-    },
-    {
-      "id": "nufarm-change-up:new_lowest_retailer:solutions-pest-lawn:47.70:36.99",
-      "type": "new_lowest_retailer",
-      "product_id": 412,
-      "product_slug": "nufarm-change-up",
-      "product_name": "Change Up Selective Herbicide",
-      "category": "post-emergent",
-      "old_price": 47.7,
-      "new_price": 36.99,
-      "drop_percent": 22.5,
-      "old_retailer": "Amazon",
-      "new_retailer": "Solutions Pest & Lawn",
-      "url": "https://www.solutionsstores.com/change-up-selective-herbicide?sku=NUFM47&srsltid=AY6E962wxrD4YvRMDbPud_klhGL0G_MIbkM3eTrlKPO82J_tj_Y-GErV3W0#156=895",
-      "in_stock": null,
-      "quality_verified": true,
-      "created_at": "2026-12-20T16:01:48.129858+00:00"
     }
   ]
 }
